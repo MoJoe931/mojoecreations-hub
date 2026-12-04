@@ -14,6 +14,20 @@ DESCRIPTION = (
     "Tennessee-themed art, ugly Christmas sweaters, and books like Beautiful Tennessee. "
     "Made by Mojoe D, a Tennessee truck driver."
 )
+GA_MEASUREMENT_ID = "G-E5HN730LGJ"
+
+
+def gtag_snippet() -> str:
+    mid = GA_MEASUREMENT_ID
+    return f"""  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={mid}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{mid}');
+  </script>
+"""
 
 
 def load(name: str):
@@ -108,6 +122,7 @@ def build_index(stores, sweaters) -> str:
         ],
     }
     ld = json.dumps(json_ld, indent=2, ensure_ascii=False)
+    gtag = gtag_snippet()
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -142,7 +157,7 @@ def build_index(stores, sweaters) -> str:
   <script type="application/ld+json">
 {ld}
   </script>
-</head>
+{gtag}</head>
 <body>
   <a class="skip" href="#stores">Skip to shops</a>
 
@@ -207,7 +222,7 @@ def build_index(stores, sweaters) -> str:
 
 
 def build_404() -> str:
-    return """<!DOCTYPE html>
+    return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -216,7 +231,7 @@ def build_404() -> str:
   <meta name="robots" content="noindex" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-</head>
+{gtag_snippet()}</head>
 <body>
   <header class="hero">
     <div class="wrap">
