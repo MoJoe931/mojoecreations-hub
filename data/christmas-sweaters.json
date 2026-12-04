@@ -1,0 +1,169 @@
+{
+  "updated": "2026-12-04",
+  "how_to_add": "When a remaining design goes live on TeePublic, set live to true, fill in slug (the part after /t-shirt/), then run: python3 build.py",
+  "product_url_pattern": "https://www.teepublic.com/t-shirt/{slug}",
+  "designs": [
+    {
+      "id": "merry-cryptid",
+      "number": 1,
+      "title": "Merry Cryptid",
+      "slug": "103043429-merry-cryptid",
+      "live": true,
+      "source": "01-merry-cryptid-v1.jpg",
+      "alt": "Ugly Christmas sweater design with Bigfoot in a Santa hat and the words Merry Cryptid"
+    },
+    {
+      "id": "mothman-joy-to-the-world",
+      "number": 2,
+      "title": "Mothman Joy to the World",
+      "slug": "103042148-mothman-joy-to-the-world",
+      "live": true,
+      "source": "10-mothman-joy-v1.jpg",
+      "alt": "Ugly Christmas sweater design of Mothman with the words Joy to the World"
+    },
+    {
+      "id": "nessie-the-season",
+      "number": 3,
+      "title": "Nessie the Season",
+      "slug": "103049607-nessie-the-season",
+      "live": true,
+      "source": "13-nessie-the-season-v1.jpg",
+      "alt": "Ugly Christmas sweater design of the Loch Ness Monster with the words Nessie the Season"
+    },
+    {
+      "id": "the-bell-witch-is-coming-to-town",
+      "number": 4,
+      "title": "The Bell Witch Is Coming to Town",
+      "slug": "103049757-the-bell-witch-is-coming-to-town",
+      "live": true,
+      "source": "12-bell-witch-v1.jpg",
+      "alt": "Ugly Christmas sweater design inspired by the Bell Witch, with holiday lettering"
+    },
+    {
+      "id": "greetings-earthlings",
+      "number": 5,
+      "title": "Greetings Earthlings",
+      "slug": "103049844-greetings-earthlings",
+      "live": true,
+      "source": "15-flatwoods-holiday-v1.jpg",
+      "alt": "Ugly Christmas sweater design of a Flatwoods holiday visitor with the words Greetings Earthlings"
+    },
+    {
+      "id": "hyperspace-holidays",
+      "number": 6,
+      "title": "Hyperspace Holidays",
+      "slug": "103049904-hyperspace-holidays",
+      "live": true,
+      "source": "18-hyperspace-holidays-v1.jpg",
+      "alt": "Ugly Christmas sweater design of Santa riding a retro rocket with the words Hyperspace Holidays"
+    },
+    {
+      "id": "holiday-hunt",
+      "number": 7,
+      "title": "Holiday Hunt",
+      "slug": "103049969-holiday-hunt",
+      "live": true,
+      "source": "02-holiday-hunt-v2.jpg",
+      "alt": "Ugly Christmas sweater design with a jackalope, Mothman in a Santa hat, and a chupacabra under three UFOs"
+    },
+    {
+      "id": "roll-for-holly",
+      "number": 8,
+      "title": "Roll for Holly",
+      "slug": "103050045-roll-for-holly",
+      "live": true,
+      "source": "03-roll-for-holly-v2.jpg",
+      "alt": "Ugly Christmas sweater design with holiday dice and the words Roll for Holly"
+    },
+    {
+      "id": "merry-christmas-final-boss",
+      "number": 9,
+      "title": "Merry Christmas Final Boss",
+      "slug": "103050126-merry-christmas-final-boss",
+      "live": true,
+      "source": "04-boss-fight-v1.jpg",
+      "alt": "Ugly Christmas sweater design with a festive final-boss scene and the words Merry Christmas Final Boss"
+    },
+    {
+      "id": "critical-hit",
+      "number": 10,
+      "title": "Critical Hit",
+      "slug": "103050197-critical-hit",
+      "live": true,
+      "source": "05-critical-hit-v1.jpg",
+      "alt": "Ugly Christmas sweater design with a festive critical-hit graphic"
+    },
+    {
+      "id": "festive-squad",
+      "number": 11,
+      "title": "Festive Squad",
+      "slug": "103050243-festive-squad",
+      "live": true,
+      "source": "06-festive-squad-v1.jpg",
+      "alt": "Ugly Christmas sweater design of a holiday cryptid squad"
+    },
+    {
+      "id": "natural-1-ugly-roll",
+      "number": 12,
+      "title": "Natural 1 Ugly Roll",
+      "slug": "",
+      "live": false,
+      "source": "07-natural-1-v2.jpg",
+      "alt": "Ugly Christmas sweater design with the words Natural 1 Ugly Roll"
+    },
+    {
+      "id": "game-over-you-have-died",
+      "number": 13,
+      "title": "Game Over You Have Died",
+      "slug": "",
+      "live": false,
+      "source": "08-game-over-v1.jpg",
+      "alt": "Ugly Christmas sweater design with the words Game Over You Have Died"
+    },
+    {
+      "id": "sasquatch-your-step",
+      "number": 14,
+      "title": "Sasquatch Your Step",
+      "slug": "",
+      "live": false,
+      "source": "09-sasquatch-your-step-v1.jpg",
+      "alt": "Ugly Christmas sweater design with the words Sasquatch Your Step"
+    },
+    {
+      "id": "silent-night-bigfoot-sighting",
+      "number": 15,
+      "title": "Silent Night Bigfoot Sighting",
+      "slug": "",
+      "live": false,
+      "source": "11-silent-night-v1.jpg",
+      "alt": "Ugly Christmas sweater design of a silent-night Bigfoot sighting"
+    },
+    {
+      "id": "feliz-chupacabra",
+      "number": 16,
+      "title": "Feliz Chupacabra",
+      "slug": "",
+      "live": false,
+      "source": "14-feliz-chupacabra-v1.jpg",
+      "alt": "Ugly Christmas sweater design with the words Feliz Chupacabra"
+    },
+    {
+      "id": "achievement-unlocked-survived-the-holidays",
+      "number": 17,
+      "title": "Achievement Unlocked Survived the Holidays",
+      "slug": "",
+      "live": false,
+      "source": "16-achievement-unlocked-v1.jpg",
+      "alt": "Ugly Christmas sweater design with the words Achievement Unlocked Survived the Holidays"
+    },
+    {
+      "id": "potion-of-eggnog",
+      "number": 18,
+      "title": "Potion of Eggnog",
+      "slug": "",
+      "live": false,
+      "source": "17-potion-of-eggnog-v1.jpg",
+      "alt": "Ugly Christmas sweater design of a holiday potion labeled Potion of Eggnog"
+    }
+  ]
+}

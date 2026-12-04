@@ -1,0 +1,108 @@
+{
+  "updated": "2026-12-04",
+  "notes": "Only include live store or product URLs. Never substitute a hub URL for a product page. Printify button uses the default printify.me shop so mojoecreations.com can become this hub. After DNS is approved, change the Printify url to https://shop.mojoecreations.com (see DOMAIN-PLAN.md).",
+  "stores": [
+    {
+      "id": "teepublic",
+      "name": "TeePublic",
+      "blurb": "Shirts, hoodies, and more",
+      "url": "https://www.teepublic.com/user/mojoe-creations",
+      "verified": "403 (bot challenge); shop is live and previously returned 200",
+      "kind": "store"
+    },
+    {
+      "id": "printify",
+      "name": "Merch Shop",
+      "blurb": "Printify Pop-Up — more apparel and merch",
+      "url": "https://mojoe-creations.printify.me/",
+      "verified": "200, same catalog as the current mojoecreations.com Pop-Up",
+      "kind": "store",
+      "future_url": "https://shop.mojoecreations.com/"
+    },
+    {
+      "id": "payhip",
+      "name": "Payhip",
+      "blurb": "Digital books, guides, and printable art",
+      "url": "https://payhip.com/mojoecreations",
+      "verified": "403 (bot challenge); shop is the live Payhip storefront used in listings",
+      "kind": "store"
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "blurb": "Digital downloads and field prints",
+      "url": "https://mojoecreations.gumroad.com/",
+      "verified": "200, title Mojoe Creations",
+      "kind": "store"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "blurb": "Haunted Tennessee paperback, in stock",
+      "url": "https://www.amazon.com/dp/B0HRSXHFL4",
+      "verified": "200, In Stock, paperback of Haunted Tennessee: A Field Guide",
+      "kind": "store"
+    }
+  ],
+  "books": [
+    {
+      "id": "haunted-tennessee-paperback",
+      "title": "Haunted Tennessee: A Field Guide",
+      "blurb": "Famous ghosts, legends, and historic places — paperback",
+      "url": "https://www.amazon.com/dp/B0HRSXHFL4",
+      "where": "Amazon"
+    },
+    {
+      "id": "beautiful-tennessee-digital",
+      "title": "Beautiful Tennessee",
+      "blurb": "Thirty-eight scenic places, west to east — digital guide",
+      "url": "https://payhip.com/b/4uiw6",
+      "where": "Payhip"
+    },
+    {
+      "id": "cryptid-country-journal",
+      "title": "Cryptid Country Sighting Journal",
+      "blurb": "A printable sighting journal",
+      "url": "https://payhip.com/b/0Ovcb",
+      "where": "Payhip"
+    }
+  ],
+  "social": [
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "url": "https://www.pinterest.com/mojoecreations/",
+      "verified": "200, profile Mojoe Creations (mojoecreations)"
+    },
+    {
+      "id": "tumblr",
+      "name": "Tumblr",
+      "url": "https://www.tumblr.com/mojoecreations",
+      "verified": "200, @mojoecreations"
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "url": "https://x.com/mojoe931",
+      "verified": "200, @mojoe931"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Lulu",
+      "reason": "No live public shop or product URL found in the workspace; listing files are prep only."
+    },
+    {
+      "name": "Barnes & Noble",
+      "reason": "A Haunted Tennessee product URL exists but was previously sold out; not re-verified as buyable."
+    },
+    {
+      "name": "Amazon hardcover (B0HRT4VZQT)",
+      "reason": "Could not re-verify the live product page (bot block). Add later if confirmed in stock."
+    },
+    {
+      "name": "Facebook, Instagram, TikTok",
+      "reason": "Printify footer links are generic homepage URLs, not Mojoe Creations profiles. No Page was available for posting."
+    }
+  ]
+}
