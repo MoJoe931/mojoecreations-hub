@@ -135,6 +135,7 @@ def build_index(stores, sweaters) -> str:
   <meta name="theme-color" content="#133249" />
   <link rel="canonical" href="{SITE}/" />
 
+  <meta name="google-site-verification" content="DWoXRtWZLIh3gU4fiVzgtWda3dy-JZQvwA-jHTWsIMQ" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Mojoe Creations" />
   <meta property="og:title" content="{esc(TITLE)}" />
