@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-04",
-  "notes": "Only include live store or product URLs. Never substitute a hub URL for a product page. Printify button uses the default printify.me shop so mojoecreations.com can become this hub. After DNS is approved, change the Printify url to https://shop.mojoecreations.com (see DOMAIN-PLAN.md).",
+  "notes": "Only include live store or product URLs. Never substitute a hub URL for a product page. Printify button uses https://shop.mojoecreations.com/.",
   "stores": [
     {
       "id": "teepublic",
@@ -13,11 +13,10 @@
     {
       "id": "printify",
       "name": "Merch Shop",
-      "blurb": "Printify Pop-Up — more apparel and merch",
-      "url": "https://mojoe-creations.printify.me/",
-      "verified": "200, same catalog as the current mojoecreations.com Pop-Up",
-      "kind": "store",
-      "future_url": "https://shop.mojoecreations.com/"
+      "blurb": "Printify Pop-Up \u2014 more apparel and merch",
+      "url": "https://shop.mojoecreations.com/",
+      "verified": "200, https://shop.mojoecreations.com/ serves the Printify store as of Dec 4 3:35 PM ET",
+      "kind": "store"
     },
     {
       "id": "payhip",
@@ -48,14 +47,14 @@
     {
       "id": "haunted-tennessee-paperback",
       "title": "Haunted Tennessee: A Field Guide",
-      "blurb": "Famous ghosts, legends, and historic places — paperback",
+      "blurb": "Famous ghosts, legends, and historic places \u2014 paperback",
       "url": "https://www.amazon.com/dp/B0HRSXHFL4",
       "where": "Amazon"
     },
     {
       "id": "beautiful-tennessee-digital",
       "title": "Beautiful Tennessee",
-      "blurb": "Thirty-eight scenic places, west to east — digital guide",
+      "blurb": "Thirty-eight scenic places, west to east \u2014 digital guide",
       "url": "https://payhip.com/b/4uiw6",
       "where": "Payhip"
     },
