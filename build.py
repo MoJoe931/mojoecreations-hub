@@ -156,7 +156,7 @@ def build_index(stores, sweaters) -> str:
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="holiday.css" />
+  <link rel="stylesheet" href="holiday.css?v=2" />
 
   <script type="application/ld+json">
 {ld}
@@ -235,7 +235,7 @@ def build_404() -> str:
   <meta name="robots" content="noindex" />
   <link rel="stylesheet" href="styles.css" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="holiday.css" />
+  <link rel="stylesheet" href="holiday.css?v=2" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 {gtag_snippet()}</head>
 <body>
