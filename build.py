@@ -136,6 +136,7 @@ def build_index(stores, sweaters) -> str:
   <link rel="canonical" href="{SITE}/" />
 
   <meta name="google-site-verification" content="DWoXRtWZLIh3gU4fiVzgtWda3dy-JZQvwA-jHTWsIMQ" />
+  <meta name="p:domain_verify" content="9c6b79dd0eca15c027de91debbe2626f"/>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Mojoe Creations" />
   <meta property="og:title" content="{esc(TITLE)}" />
@@ -154,6 +155,8 @@ def build_index(stores, sweaters) -> str:
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
+  <link rel="stylesheet" href="holiday.css" />
 
   <script type="application/ld+json">
 {ld}
@@ -231,6 +234,8 @@ def build_404() -> str:
   <title>Page not found | Mojoe Creations</title>
   <meta name="robots" content="noindex" />
   <link rel="stylesheet" href="styles.css" />
+  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
+  <link rel="stylesheet" href="holiday.css" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 {gtag_snippet()}</head>
 <body>
