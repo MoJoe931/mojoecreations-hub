@@ -77,6 +77,41 @@
   ],
   "books": [
     {
+      "id": "winter-trucker-guide-gumroad",
+      "title": "The Winter Trucker Survival & Cab Readiness Guide",
+      "blurb": "93-page winter survival handbook for working drivers by Mojoe D — digital PDF, $4.99. Paperback coming to Amazon KDP.",
+      "url": "https://mojoecreations.gumroad.com/l/hdhhnp",
+      "where": "Gumroad"
+    },
+    {
+      "id": "winter-trucker-guide-payhip",
+      "title": "The Winter Trucker Survival & Cab Readiness Guide",
+      "blurb": "93-page winter survival handbook for working drivers by Mojoe D — digital PDF, $4.99. Paperback coming to Amazon KDP.",
+      "url": "https://payhip.com/b/wKJme",
+      "where": "Payhip"
+    },
+    {
+      "id": "winter-trucker-guide-books2read",
+      "title": "The Winter Trucker Survival & Cab Readiness Guide",
+      "blurb": "Ebook for Apple Books, Barnes & Noble, Kobo, and libraries — $4.99",
+      "url": "https://books2read.com/u/Or10BW",
+      "where": "Books2Read"
+    },
+    {
+      "id": "winter-cab-checklist-gumroad",
+      "title": "Winter Cab Packing Checklist (1-Page Printable)",
+      "blurb": "Free printable US Letter checklist to tape inside your sleeper cabinet door — companion to the Winter Trucker Survival & Cab Readiness Guide",
+      "url": "https://mojoecreations.gumroad.com/l/ocluml",
+      "where": "Gumroad (free)"
+    },
+    {
+      "id": "winter-cab-checklist-payhip",
+      "title": "Winter Cab Packing Checklist (1-Page Printable)",
+      "blurb": "Free printable US Letter checklist to tape inside your sleeper cabinet door — companion to the Winter Trucker Survival & Cab Readiness Guide",
+      "url": "https://payhip.com/b/KFLoU",
+      "where": "Payhip (free)"
+    },
+    {
       "id": "haunted-tennessee-paperback",
       "title": "Haunted Tennessee: A Field Guide",
       "blurb": "Famous ghosts, legends, and historic places — paperback",
