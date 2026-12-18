@@ -40,3 +40,10 @@ This folder is ready for GitHub Pages or any free static host (Cloudflare Pages,
 - go/ is the tracked marketing redirector. go/links.json holds the slugs. After editing it run: python3 go/sync_pages.py. Link format: https://mojoecreations.com/go/<slug>?src=<platform> (see /workspace/marketing/TRACKING-LINKS.md).
 - 404.html forwards old mojoecreations.com/product/<id> links to shop.mojoecreations.com/product/<id> and serves /go/<slug> links that have no folder yet.
 - build.py regenerates index.html and 404.html; edit build.py, not those files.
+
+## SEO collection pages (added Dec 18, 2026)
+
+- data/seo-collections.json lists the products and copy for /tennessee-folklore/, /cryptid-shirts/, /gamer-shirts/, /trucker-shirts/ and /printable-wall-art/.
+- python3 build.py rebuilds the home page, the collection pages, robots.txt, sitemap.xml, and adds GA + canonical tags to the privacy/terms pages.
+- Every product card links through its tracked https://mojoecreations.com/go/<slug>/ link. Product images are local copies in assets/products/.
+- Update prices in data/seo-collections.json when store prices change, then rebuild, commit, and push.
