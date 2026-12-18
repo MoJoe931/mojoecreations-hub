@@ -145,3 +145,12 @@ footer {
 footer a { color: var(--hol-gold); }
 footer a:hover, footer a:focus-visible { color: #fff; }
 .contact, .copy { color: #d6e0e8; }
+
+/* SEO collections (added Dec 18, 2026) — holiday styling */
+.coll-list a, .coll-current {
+  background: rgba(10, 26, 38, 0.72); color: var(--hol-gold); border-color: var(--hol-gold);
+}
+.coll-list a:hover, .coll-list a:focus-visible { background: var(--hol-gold); color: #133249; }
+.crumbs, .crumbs span { color: var(--hol-ice); }
+.crumbs a { color: var(--hol-gold); }
+.faq .section-title { color: var(--hol-snow); }

@@ -475,6 +475,180 @@
       "store": "Printful Shop",
       "url": "https://mojoecreations.printful.me/product/galactic-hoa-dyson-sphere-violation-notice-tee",
       "group": "shirts"
+    },
+    "bell-witch-coming-to-town-teepublic": {
+      "item": "The Bell Witch Is Coming to Town ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103049757-the-bell-witch-is-coming-to-town",
+      "group": "bell-witch"
+    },
+    "chapel-hill-lights-shirt-teepublic": {
+      "item": "The Chapel Hill Lights T-shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103008091-the-chapel-hill-lights",
+      "group": "chapel-hill-lights"
+    },
+    "fog-two-lane-shirt-teepublic": {
+      "item": "Fog on the Two-Lane T-shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103007983-fog-on-the-two-lane",
+      "group": "fog-two-lane"
+    },
+    "bigfoot-too-hard-to-hide-teepublic": {
+      "item": "Bigfoot It's Too Hard To Hide When You're This Fat",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102246462-bigfoot-its-too-hard-to-hide-when-youre-this-fat",
+      "group": "bigfoot"
+    },
+    "mothman-joy-to-the-world-teepublic": {
+      "item": "Mothman Joy to the World ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103042148-mothman-joy-to-the-world",
+      "group": "mothman"
+    },
+    "krampus-and-chill-printful": {
+      "item": "Krampus and Chill: Alpine Winter Folklore Society",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/krampus-and-chill-alpine-winter-folklore-society",
+      "group": "krampus"
+    },
+    "cryptid-hunter-86-teepublic": {
+      "item": "Cryptid Hunter 86",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103006049-cryptid-hunter-86",
+      "group": "cryptid-hunter-86"
+    },
+    "respect-the-local-cryptids-teepublic": {
+      "item": "Respect the Local Cryptids",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583295-respect-the-local-cryptids",
+      "group": "cryptids"
+    },
+    "cryptids-hide-and-seek-tour-teepublic": {
+      "item": "Cryptids Hide and Seek Tour",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583381-cryptids-hide-and-seek-tour",
+      "group": "cryptids"
+    },
+    "1974-sasquatch-trail-recovery-teepublic": {
+      "item": "1974 Sasquatch Trail Recovery",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103006230-1974-sasquatch-trail-recovery",
+      "group": "sasquatch"
+    },
+    "sasquatch-your-step-printful": {
+      "item": "Sasquatch Your Step Ugly Sweater Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/sasquatch-your-step-ugly-sweater-tee",
+      "group": "sasquatch"
+    },
+    "nessie-the-season-teepublic": {
+      "item": "Nessie the Season ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103049607-nessie-the-season",
+      "group": "nessie"
+    },
+    "michigan-dogman-teepublic": {
+      "item": "Michigan Dogman Manistee River Watch",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101928993-michigan-dogman-manistee-river-watch",
+      "group": "dogman"
+    },
+    "pennsylvania-squonk-teepublic": {
+      "item": "Pennsylvania Squonk Too Shy To Be Seen",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103612552-pennsylvania-squonk-too-shy-to-be-seen",
+      "group": "squonk"
+    },
+    "dice-jail-printful": {
+      "item": "Dice Jail: Serving Life Without Parole",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/dice-jail-serving-life-without-parole",
+      "group": "dice-jail"
+    },
+    "natural-1-pet-the-cat-printful": {
+      "item": "Natural 1 - I Just Wanted to Pet the Cat Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/natural-1-i-just-wanted-to-pet-the-cat-tee",
+      "group": "natural-1"
+    },
+    "forever-game-master-teepublic": {
+      "item": "Forever Game Master Local 20",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103006328-forever-game-master-local-20",
+      "group": "game-master"
+    },
+    "roll-for-holly-printful": {
+      "item": "Roll for Holly Ugly Sweater Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/roll-for-holly-ugly-sweater-tee",
+      "group": "roll-for-holly"
+    },
+    "critical-hit-printful": {
+      "item": "Critical Hit Ugly Sweater Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/critical-hit-ugly-sweater-tee",
+      "group": "critical-hit"
+    },
+    "game-over-printful": {
+      "item": "Game Over Ugly Sweater Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/game-over-ugly-sweater-tee",
+      "group": "game-over"
+    },
+    "natural-1-ugly-roll-printful": {
+      "item": "Natural 1 Ugly Sweater Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/natural-1-ugly-sweater-tee",
+      "group": "natural-1"
+    },
+    "i-need-a-long-rest-teepublic": {
+      "item": "I Need a Long Rest",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103006274-i-need-a-long-rest",
+      "group": "long-rest"
+    },
+    "protected-by-plot-armor-teepublic": {
+      "item": "Protected by Plot Armor",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103006301-protected-by-plot-armor",
+      "group": "plot-armor"
+    },
+    "support-your-local-cleric-teepublic": {
+      "item": "Support Your Local Cleric",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103229609-support-your-local-cleric-we-heal-stupidity",
+      "group": "cleric"
+    },
+    "cryptids-dont-scare-me-teepublic": {
+      "item": "Cryptids Don't Scare Me Scratching on the Sleeper",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102204270-cryptids-dont-scare-me-scratching-on-the-sleeper",
+      "group": "cryptids-dont-scare-me"
+    },
+    "cryptids-dont-scare-me-printify": {
+      "item": "Cryptids Don't Scare Me",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35482488/cryptids-dont-scare-me-t-shirt-funny-trucker-mothman-gift-by-mojoe-d",
+      "group": "cryptids-dont-scare-me"
+    },
+    "heavy-equipment-operator-printful": {
+      "item": "Heavy Equipment Operator: The Hole Was Fine Until You Helped",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/heavy-equipment-operator-the-hole-was-fine-until-you-helped",
+      "group": "heavy-equipment"
+    },
+    "driving-away-from-my-problems-teepublic": {
+      "item": "Driving Away From My Problems",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008449-driving-away-from-my-problems",
+      "group": "driving-away"
+    },
+    "classically-trained-teepublic": {
+      "item": "Classically Trained",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008415-classically-trained",
+      "group": "classically-trained"
     }
   }
 }

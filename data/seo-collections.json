@@ -1,0 +1,1096 @@
+{
+ "updated": "2026-12-18",
+ "note": "SEO collection pages. Every product links through its tracked https://mojoecreations.com/go/<slug>/ link. Prices were checked live on the store page on Dec 18, 2026. Never add unlisted items or anything on /workspace/marketing/DO-NOT-POST.md.",
+ "products": {
+  "bell-witch-gum": {
+   "slug": "bell-witch",
+   "name": "The Bell Witch — Adams, Tennessee Legend (printable poster)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/untxne",
+   "price": 6.99,
+   "kind": "poster",
+   "format": "Printable download",
+   "img_src": "https://public-files.gumroad.com/73d29bugr1tjev3qffov9zwotkow",
+   "meta_key": "bell-witch",
+   "image": "/assets/products/bell-witch-gum.webp",
+   "w": 600,
+   "h": 800
+  },
+  "bell-witch-poster-printify": {
+   "slug": "bell-witch-printify",
+   "name": "The Bell Witch — Adams, Tennessee Legend (matte poster)",
+   "store": "Merch Shop (Printify)",
+   "dest": "https://shop.mojoecreations.com/product/35925854/the-bell-witch-adams-tennessee-legend-poster",
+   "price": 24.99,
+   "kind": "poster",
+   "format": "Printed matte poster",
+   "img_src": "https://images-api.printify.com/mockup/6b1b4278d547ab7e5e0b5cad/43144/94696/the-bell-witch-adams-tennessee-legend-poster.jpg?camera_label=front&revision=1796948706973",
+   "meta_key": "bell-witch-printify",
+   "image": "/assets/products/bell-witch-poster-printify.webp",
+   "w": 640,
+   "h": 640
+  },
+  "bell-witch-shirt": {
+   "slug": "bell-witch-shirt-teepublic",
+   "name": "The Bell Witch T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103008041-the-bell-witch",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103008041_0/1796352436/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "bell-witch-shirt-teepublic",
+   "image": "/assets/products/bell-witch-shirt.webp",
+   "w": 630,
+   "h": 630
+  },
+  "bell-witch-ugly-pf": {
+   "slug": "bell-witch-ugly-sweater-printful",
+   "name": "Bell Witch Ugly Sweater Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/bell-witch-ugly-sweater-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "Ugly sweater tee",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd4e5a3313",
+   "meta_key": "bell-witch-ugly-sweater-printful",
+   "image": "/assets/products/bell-witch-ugly-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "bell-witch-coming-tp": {
+   "slug": "bell-witch-coming-to-town-teepublic",
+   "name": "The Bell Witch Is Coming to Town ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103049757-the-bell-witch-is-coming-to-town",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103049757_0/1796407270/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-bell-witch-coming",
+   "image": "/assets/products/bell-witch-coming-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "ridge-walker-gum": {
+   "slug": "ridge-walker",
+   "name": "Ridge Walker — Tennessee Cryptid Travel Poster (printable)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/ujtif",
+   "price": 6.99,
+   "kind": "poster",
+   "format": "Printable download",
+   "img_src": "https://public-files.gumroad.com/kwgpl0dyrs8b71bbhu79zk9njs8q",
+   "meta_key": "ridge-walker",
+   "image": "/assets/products/ridge-walker-gum.webp",
+   "w": 600,
+   "h": 800
+  },
+  "ridge-walker-shirt": {
+   "slug": "ridge-walker-shirt-teepublic",
+   "name": "Ridge Walker Tennessee T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103007844-ridge-walker",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103007844_0/1796352172/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "ridge-walker-shirt-teepublic",
+   "image": "/assets/products/ridge-walker-shirt.webp",
+   "w": 630,
+   "h": 630
+  },
+  "chapel-hill-gum": {
+   "slug": "chapel-hill-lights",
+   "name": "The Chapel Hill Lights — Tennessee Ghost Light Poster (printable)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/fknlvi",
+   "price": 6.99,
+   "kind": "poster",
+   "format": "Printable download",
+   "img_src": "https://public-files.gumroad.com/08mltr7reaixitzw0ygcq3fq9rnc",
+   "meta_key": "chapel-hill-lights",
+   "image": "/assets/products/chapel-hill-gum.webp",
+   "w": 600,
+   "h": 800
+  },
+  "chapel-hill-shirt-tp": {
+   "slug": "chapel-hill-lights-shirt-teepublic",
+   "name": "The Chapel Hill Lights T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103008091-the-chapel-hill-lights",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103008091_0/1796352481/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-chapel-hill-shirt",
+   "image": "/assets/products/chapel-hill-shirt-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "chapel-hill-poster-printify": {
+   "slug": "chapel-hill-lights-printify",
+   "name": "The Chapel Hill Lights — Tennessee Ghost Light (matte poster)",
+   "store": "Merch Shop (Printify)",
+   "dest": "https://shop.mojoecreations.com/product/35926119/the-chapel-hill-lights-tennessee-ghost-light-poster",
+   "price": 24.99,
+   "kind": "poster",
+   "format": "Printed matte poster",
+   "img_src": "https://images-api.printify.com/mockup/6b1b43ee53a560b56e0d8bb0/43144/94696/the-chapel-hill-lights-tennessee-ghost-light-poster.jpg?camera_label=front&revision=1796949041126",
+   "meta_key": "chapel-hill-lights-printify",
+   "image": "/assets/products/chapel-hill-poster-printify.webp",
+   "w": 640,
+   "h": 640
+  },
+  "fog-gum": {
+   "slug": "fog-two-lane",
+   "name": "Fog on the Two-Lane — Tennessee Back Country Poster (printable)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/fjhpzm",
+   "price": 6.99,
+   "kind": "poster",
+   "format": "Printable download",
+   "img_src": "https://public-files.gumroad.com/e4569g1g08lv9kt3v00qic0aszla",
+   "meta_key": "fog-two-lane",
+   "image": "/assets/products/fog-gum.webp",
+   "w": 600,
+   "h": 800
+  },
+  "back-roads-gum": {
+   "slug": "back-roads",
+   "name": "Tennessee Back Roads — Golden Hour Travel Poster (printable)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/wuospq",
+   "price": 6.99,
+   "kind": "poster",
+   "format": "Printable download",
+   "img_src": "https://public-files.gumroad.com/t4e3rxzcvzbwafk43g9xfiaqr9wx",
+   "meta_key": "back-roads",
+   "image": "/assets/products/back-roads-gum.webp",
+   "w": 600,
+   "h": 800
+  },
+  "fog-shirt-tp": {
+   "slug": "fog-two-lane-shirt-teepublic",
+   "name": "Fog on the Two-Lane Tennessee T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103007983-fog-on-the-two-lane",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103007983_0/1796352353/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-fog-shirt",
+   "image": "/assets/products/fog-shirt-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "haunted-amazon": {
+   "slug": "haunted-tennessee-amazon",
+   "name": "Haunted Tennessee: A Field Guide (paperback)",
+   "store": "Amazon",
+   "dest": "https://www.amazon.com/dp/B0HRSXHFL4",
+   "price": 14.99,
+   "kind": "book",
+   "format": "Paperback",
+   "img_src": "https://m.media-amazon.com/images/I/71Mjxa76-RL._SL1293_.jpg",
+   "meta_key": "haunted-tennessee-amazon",
+   "image": "/assets/products/haunted-amazon.webp",
+   "w": 619,
+   "h": 800
+  },
+  "haunted-hardcover": {
+   "slug": "haunted-tennessee-hardcover-amazon",
+   "name": "Haunted Tennessee: Expanded Edition (hardcover)",
+   "store": "Amazon",
+   "dest": "https://www.amazon.com/dp/B0HRT4VZQT",
+   "price": 27.99,
+   "kind": "book",
+   "format": "Hardcover",
+   "img_src": "https://m.media-amazon.com/images/I/71DzTMyCzbL._SL1329_.jpg",
+   "meta_key": "haunted-tennessee-hardcover-amazon",
+   "image": "/assets/products/haunted-hardcover.webp",
+   "w": 602,
+   "h": 800
+  },
+  "haunted-gum": {
+   "slug": "haunted-tennessee-gumroad",
+   "name": "Haunted Tennessee: A Field Guide (printable PDF)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/lwmhuu",
+   "price": 9.99,
+   "kind": "book",
+   "format": "Printable PDF",
+   "img_src": "https://public-files.gumroad.com/39iifpkac0zwz63jr78pw0kiik39",
+   "meta_key": "haunted-tennessee-gumroad",
+   "image": "/assets/products/haunted-gum.webp",
+   "w": 618,
+   "h": 800
+  },
+  "haunted-gplay": {
+   "slug": "haunted-tennessee-google-play",
+   "name": "Haunted Tennessee (ebook, Google Play Books)",
+   "store": "Google Play Books",
+   "dest": "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ",
+   "price": 6.99,
+   "kind": "book",
+   "format": "Ebook",
+   "img_src": "https://play.google.com/books/publisher/content/images/frontcover/Y-ctEgAAQBAJ?fife",
+   "meta_key": "haunted-tennessee-google-play",
+   "image": "/assets/products/haunted-gplay.webp",
+   "w": 500,
+   "h": 800
+  },
+  "haunted-lulu": {
+   "slug": "haunted-tennessee-lulu",
+   "name": "Haunted Tennessee: A Field Guide (paperback, Lulu)",
+   "store": "Lulu",
+   "dest": "https://www.lulu.com/shop/mojoe-d/haunted-tennessee/paperback/product-rmqn9z4.html",
+   "price": 12.99,
+   "kind": "book",
+   "format": "Paperback",
+   "img_src": "https://assets.lulu.com/cover_thumbs/r/m/rmqn9z4-front-shortedge-384.jpg",
+   "meta_key": "haunted-tennessee-lulu",
+   "image": "/assets/products/haunted-lulu.webp",
+   "w": 384,
+   "h": 497
+  },
+  "beautiful-gum": {
+   "slug": "beautiful-tennessee-gumroad",
+   "name": "Beautiful Tennessee: Field Guide & Reflection Journal, Expanded Edition (printable PDF)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/isqfkz",
+   "price": 9.99,
+   "kind": "book",
+   "format": "Printable PDF",
+   "img_src": "https://public-files.gumroad.com/0ezzky10qz6r3sjbx2395ld3o53k",
+   "meta_key": "beautiful-tennessee-gumroad",
+   "image": "/assets/products/beautiful-gum.webp",
+   "w": 640,
+   "h": 480
+  },
+  "bigfoot-tp": {
+   "slug": "bigfoot-too-hard-to-hide-teepublic",
+   "name": "Bigfoot: It's Too Hard to Hide When You're This Fat T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102246462-bigfoot-its-too-hard-to-hide-when-youre-this-fat",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102246462_1/1796944847/i_p:c_ffffff,s_630,q_90.jpg",
+   "meta_key": "tp-bigfoot",
+   "image": "/assets/products/bigfoot-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "skunk-ape-tp": {
+   "slug": "skunk-ape-teepublic",
+   "name": "Florida Skunk Ape Everglades Field Unit T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101928955-florida-skunk-ape-everglades-field-unit",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101928955_1/1796950453/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "skunk-ape-teepublic",
+   "image": "/assets/products/skunk-ape-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "skunk-ape-pf": {
+   "slug": "skunk-ape-printful",
+   "name": "Florida Skunk Ape Cryptid Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/florida-skunk-ape-cryptid-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd1efc7179",
+   "meta_key": "skunk-ape-printful",
+   "image": "/assets/products/skunk-ape-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "mothman-joy-tp": {
+   "slug": "mothman-joy-to-the-world-teepublic",
+   "name": "Mothman Joy to the World ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103042148-mothman-joy-to-the-world",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103042148_0/1796398098/i_p:c_6e2229,s_630,q_90.jpg",
+   "meta_key": "tp-mothman-joy",
+   "image": "/assets/products/mothman-joy-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "krampus-pf": {
+   "slug": "krampus-and-chill-printful",
+   "name": "Krampus and Chill: Alpine Winter Folklore Society T-shirt",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/krampus-and-chill-alpine-winter-folklore-society",
+   "price": 20.5,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-586-6b1ef226f155f",
+   "meta_key": "pf-krampus",
+   "image": "/assets/products/krampus-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "cryptid-hunter-tp": {
+   "slug": "cryptid-hunter-86-teepublic",
+   "name": "Cryptid Hunter '86 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103006049-cryptid-hunter-86",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103006049_0/1796349662/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-cryptid-hunter-86",
+   "image": "/assets/products/cryptid-hunter-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "merry-cryptid-tp": {
+   "slug": "merry-cryptid-teepublic",
+   "name": "Merry Cryptid ugly Christmas sweater tee (Bigfoot in a Santa hat)",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103041959-merry-cryptid",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103041959_0/1796397890/i_p:c_262c3a,s_630,q_90.jpg",
+   "meta_key": "merry-cryptid-teepublic",
+   "image": "/assets/products/merry-cryptid-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "respect-cryptids-tp": {
+   "slug": "respect-the-local-cryptids-teepublic",
+   "name": "Respect the Local Cryptids T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583295-respect-the-local-cryptids",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583295_0/1795739915/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-respect-cryptids",
+   "image": "/assets/products/respect-cryptids-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "hide-seek-tp": {
+   "slug": "cryptids-hide-and-seek-tour-teepublic",
+   "name": "Cryptids Hide and Seek Tour T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583381-cryptids-hide-and-seek-tour",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583381_0/1795740045/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-hide-seek",
+   "image": "/assets/products/hide-seek-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "sasquatch-1974-tp": {
+   "slug": "1974-sasquatch-trail-recovery-teepublic",
+   "name": "1974 Sasquatch Trail Recovery T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103006230-1974-sasquatch-trail-recovery",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103006230_0/1796349933/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-sasquatch-1974",
+   "image": "/assets/products/sasquatch-1974-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "sasquatch-step-pf": {
+   "slug": "sasquatch-your-step-printful",
+   "name": "Sasquatch Your Step Ugly Sweater Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/sasquatch-your-step-ugly-sweater-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "Ugly sweater tee",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd5230a859",
+   "meta_key": "pf-sasquatch-step",
+   "image": "/assets/products/sasquatch-step-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "nessie-tp": {
+   "slug": "nessie-the-season-teepublic",
+   "name": "Nessie the Season ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103049607-nessie-the-season",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103049607_0/1796407097/i_p:c_262c3a,s_630,q_90.jpg",
+   "meta_key": "tp-nessie",
+   "image": "/assets/products/nessie-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "dogman-tp": {
+   "slug": "michigan-dogman-teepublic",
+   "name": "Michigan Dogman Manistee River Watch T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101928993-michigan-dogman-manistee-river-watch",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101928993_1/1796950526/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-dogman",
+   "image": "/assets/products/dogman-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "squonk-tp": {
+   "slug": "pennsylvania-squonk-teepublic",
+   "name": "Pennsylvania Squonk: Too Shy To Be Seen T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103612552-pennsylvania-squonk-too-shy-to-be-seen",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103612552_0/1797186422/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-squonk",
+   "image": "/assets/products/squonk-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "cryptid-journal-gum": {
+   "slug": "cryptid-journal-gumroad",
+   "name": "Cryptid Country Sighting Journal (printable 6x9 PDF)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/yedis",
+   "price": 4.99,
+   "kind": "book",
+   "format": "Printable PDF",
+   "img_src": "https://public-files.gumroad.com/9tp6wpprtxyneqi1qdf2ap9a9jfu",
+   "meta_key": "cryptid-journal-gumroad",
+   "image": "/assets/products/cryptid-journal-gum.webp",
+   "w": 541,
+   "h": 800
+  },
+  "rules-lawyer-tp": {
+   "slug": "tabletop-rules-lawyer-teepublic",
+   "name": "Tabletop Rules Lawyer: I'm The Man T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102245288-tabletop-rules-lawyer-im-the-man",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102245288_1/1796944970/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tabletop-rules-lawyer-teepublic",
+   "image": "/assets/products/rules-lawyer-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "mimic-pf": {
+   "slug": "adopt-a-mimic-printful",
+   "name": "Adopt a Mimic RPG Tee (house-trained, eats burglars)",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/adopt-a-mimic-rpg-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd1307f2f8",
+   "meta_key": "adopt-a-mimic-printful",
+   "image": "/assets/products/mimic-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "chaotic-stupid-tp": {
+   "slug": "chaotic-stupid-teepublic",
+   "name": "Chaotic Stupid Alignment T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583340-chaotic-stupid-alignment",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583340_0/1795739978/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "chaotic-stupid-teepublic",
+   "image": "/assets/products/chaotic-stupid-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "light-up-dark-tp": {
+   "slug": "light-up-the-dark-teepublic",
+   "name": "Light Up the Dark goblin T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102582871-light-up-the-dark",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102582871_0/1795739314/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "light-up-the-dark-teepublic",
+   "image": "/assets/products/light-up-dark-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "dice-jail-pf": {
+   "slug": "dice-jail-printful",
+   "name": "Dice Jail: Serving Life Without Parole T-shirt",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/dice-jail-serving-life-without-parole",
+   "price": 20.5,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-586-6b1ef2c2eaf64",
+   "meta_key": "pf-dice-jail",
+   "image": "/assets/products/dice-jail-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "natural-1-cat-pf": {
+   "slug": "natural-1-pet-the-cat-printful",
+   "name": "Natural 1: I Just Wanted to Pet the Cat Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/natural-1-i-just-wanted-to-pet-the-cat-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd194515b0",
+   "meta_key": "pf-natural-1-cat",
+   "image": "/assets/products/natural-1-cat-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "forever-gm-tp": {
+   "slug": "forever-game-master-teepublic",
+   "name": "Forever Game Master Local 20 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103006328-forever-game-master-local-20",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103006328_0/1796350081/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-forever-gm",
+   "image": "/assets/products/forever-gm-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "roll-holly-pf": {
+   "slug": "roll-for-holly-printful",
+   "name": "Roll for Holly Ugly Sweater Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/roll-for-holly-ugly-sweater-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd47502ef0",
+   "meta_key": "pf-roll-for-holly",
+   "image": "/assets/products/roll-holly-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "critical-hit-pf": {
+   "slug": "critical-hit-printful",
+   "name": "Critical Hit Ugly Sweater Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/critical-hit-ugly-sweater-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd409af7cb",
+   "meta_key": "pf-critical-hit",
+   "image": "/assets/products/critical-hit-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "game-over-pf": {
+   "slug": "game-over-printful",
+   "name": "Game Over: You Have Died Ugly Sweater Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/game-over-ugly-sweater-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd4a8771aa",
+   "meta_key": "pf-game-over",
+   "image": "/assets/products/game-over-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "natural-1-ugly-pf": {
+   "slug": "natural-1-ugly-roll-printful",
+   "name": "Natural 1 Ugly Roll Sweater Tee",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/natural-1-ugly-sweater-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "Ugly Christmas sweater tee",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd437960f1",
+   "meta_key": "pf-natural-1-ugly",
+   "image": "/assets/products/natural-1-ugly-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "long-rest-tp": {
+   "slug": "i-need-a-long-rest-teepublic",
+   "name": "I Need a Long Rest T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103006274-i-need-a-long-rest",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103006274_0/1796350010/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-long-rest",
+   "image": "/assets/products/long-rest-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "plot-armor-tp": {
+   "slug": "protected-by-plot-armor-teepublic",
+   "name": "Protected by Plot Armor T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103006301-protected-by-plot-armor",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103006301_0/1796350045/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-plot-armor",
+   "image": "/assets/products/plot-armor-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "cleric-tp": {
+   "slug": "support-your-local-cleric-teepublic",
+   "name": "Support Your Local Cleric: We Heal Stupidity T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103229609-support-your-local-cleric-we-heal-stupidity",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103229609_0/1796666158/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-cleric",
+   "image": "/assets/products/cleric-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "trucker-pf": {
+   "slug": "im-a-trucker-printful",
+   "name": "I'm a Trucker, We've Seen It All Tee (Bigfoot trucker)",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/im-a-trucker-tee",
+   "price": 15.5,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-71-6b1dd250ce1dd",
+   "meta_key": "im-a-trucker-printful",
+   "image": "/assets/products/trucker-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "trucker-tp": {
+   "slug": "im-a-trucker-teepublic",
+   "name": "I'm a Trucker, We've Seen It All T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102204170-im-a-trucker-weve-seen-it-all",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102204170_1/1796950496/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "im-a-trucker-teepublic",
+   "image": "/assets/products/trucker-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "sleeper-tp": {
+   "slug": "cryptids-dont-scare-me-teepublic",
+   "name": "Cryptids Don't Scare Me: Scratching on the Sleeper T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102204270-cryptids-dont-scare-me-scratching-on-the-sleeper",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102204270_0/1795142117/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-cryptids-sleeper",
+   "image": "/assets/products/sleeper-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "sleeper-sh": {
+   "slug": "cryptids-dont-scare-me-printify",
+   "name": "Cryptids Don't Scare Me T-shirt (Mothman trucker gift)",
+   "store": "Merch Shop (Printify)",
+   "dest": "https://shop.mojoecreations.com/product/35482488/cryptids-dont-scare-me-t-shirt-funny-trucker-mothman-gift-by-mojoe-d",
+   "price": 20.68,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images-api.printify.com/mockup/6b11fc7f04085129d102e456/73204/98445/cryptids-dont-scare-me-t-shirt-funny-trucker-mothman-gift-by-mojoe-d.jpg?camera_label=front&revision=1796343401117",
+   "meta_key": "sh-cryptids-sleeper",
+   "image": "/assets/products/sleeper-sh.webp",
+   "w": 640,
+   "h": 640
+  },
+  "heavy-equip-pf": {
+   "slug": "heavy-equipment-operator-printful",
+   "name": "Heavy Equipment Operator: The Hole Was Fine Until You Helped T-shirt",
+   "store": "Printful Shop",
+   "dest": "https://mojoecreations.printful.me/product/heavy-equipment-operator-the-hole-was-fine-until-you-helped",
+   "price": 20.5,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://cdn.printful.me/t/quick-stores/products/19228550-586-6b1ef4b2a8fab",
+   "meta_key": "pf-heavy-equip",
+   "image": "/assets/products/heavy-equip-pf.webp",
+   "w": 640,
+   "h": 640
+  },
+  "driving-away-tp": {
+   "slug": "driving-away-from-my-problems-teepublic",
+   "name": "Driving Away From My Problems T-shirt (retro station wagon)",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102008449-driving-away-from-my-problems",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102008449_0/1794846568/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-driving-away",
+   "image": "/assets/products/driving-away-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "classically-tp": {
+   "slug": "classically-trained-teepublic",
+   "name": "Classically Trained manual transmission T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102008415-classically-trained",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102008415_0/1794846517/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "tp-classically-trained",
+   "image": "/assets/products/classically-tp.webp",
+   "w": 630,
+   "h": 630
+  },
+  "bundle-gum": {
+   "slug": "field-prints-bundle",
+   "name": "Tennessee Field Prints — 5 Vintage Digital Posters (bundle)",
+   "store": "Gumroad",
+   "dest": "https://mojoecreations.gumroad.com/l/kcvexy",
+   "price": 19.99,
+   "kind": "poster",
+   "format": "Printable bundle",
+   "img_src": "https://public-files.gumroad.com/jcpbm9z18f8lf30fbvnj1og1yz3u",
+   "meta_key": "field-prints-bundle",
+   "image": "/assets/products/bundle-gum.webp",
+   "w": 640,
+   "h": 173
+  },
+  "ridge-walker-poster-printify": {
+   "slug": "ridge-walker-printify",
+   "name": "Ridge Walker — Tennessee Bigfoot Travel Poster (matte poster)",
+   "store": "Merch Shop (Printify)",
+   "dest": "https://shop.mojoecreations.com/product/35926005/ridge-walker-tennessee-bigfoot-travel-poster",
+   "price": 24.99,
+   "kind": "poster",
+   "format": "Printed matte poster",
+   "img_src": "https://images-api.printify.com/mockup/6b1b43266ec91bc83b00acb9/43144/94696/ridge-walker-tennessee-bigfoot-travel-poster.jpg?camera_label=front&revision=1796948905911",
+   "meta_key": "ridge-walker-printify",
+   "image": "/assets/products/ridge-walker-poster-printify.webp",
+   "w": 640,
+   "h": 640
+  },
+  "back-roads-printify": {
+   "slug": "back-roads-printify",
+   "name": "Tennessee Back Roads — Golden Hour (matte poster)",
+   "store": "Merch Shop (Printify)",
+   "dest": "https://shop.mojoecreations.com/product/35926087/tennessee-back-roads-golden-hour-travel-poster",
+   "price": 24.99,
+   "kind": "poster",
+   "format": "Printed matte poster",
+   "img_src": "https://images-api.printify.com/mockup/6b1b439c082d11382f08def9/43144/94696/tennessee-back-roads-golden-hour-travel-poster.jpg?camera_label=front&revision=1796949030527",
+   "meta_key": "back-roads-printify",
+   "image": "/assets/products/back-roads-printify.webp",
+   "w": 640,
+   "h": 640
+  }
+ },
+ "collections": [
+  {
+   "slug": "tennessee-folklore",
+   "nav": "Tennessee Folklore",
+   "title": "Tennessee Folklore Gifts: Bell Witch, Haunted Tennessee Books & Posters",
+   "description": "Tennessee folklore gifts from Mojoe Creations: Bell Witch of Adams posters and tees, Chapel Hill Lights, Ridge Walker, and Haunted Tennessee books, from $6.99.",
+   "h1": "Tennessee Folklore: The Bell Witch, Ghost Lights & Haunted Tennessee",
+   "intro": "Tennessee is full of stories that locals still tell on back roads: the Bell Witch haunting in Adams, the mysterious Chapel Hill Lights, and the bigfoot-like Ridge Walker of the hills. Mojoe D, a Tennessee truck driver, turns those legends into vintage-style printable posters, tees, ugly Christmas sweater designs, and his book Haunted Tennessee: A Field Guide.",
+   "sections": [
+    {
+     "h2": "The Bell Witch of Adams, Tennessee",
+     "text": "Printable and printed Bell Witch posters, the Bell Witch tee, and two Bell Witch ugly Christmas sweater shirts.",
+     "products": [
+      "bell-witch-gum",
+      "bell-witch-poster-printify",
+      "bell-witch-shirt",
+      "bell-witch-ugly-pf",
+      "bell-witch-coming-tp"
+     ]
+    },
+    {
+     "h2": "Ridge Walker and the Chapel Hill Lights",
+     "text": "Tennessee cryptid and ghost-light art, as printable posters, shirts, and a printed matte poster.",
+     "products": [
+      "ridge-walker-gum",
+      "ridge-walker-shirt",
+      "chapel-hill-gum",
+      "chapel-hill-shirt-tp",
+      "chapel-hill-poster-printify"
+     ]
+    },
+    {
+     "h2": "Haunted Tennessee books and field guides",
+     "text": "Haunted Tennessee: A Field Guide covers famous ghosts, legends, and historic places. Beautiful Tennessee covers thirty-eight scenic places from west to east.",
+     "products": [
+      "haunted-amazon",
+      "haunted-hardcover",
+      "haunted-lulu",
+      "haunted-gum",
+      "haunted-gplay",
+      "beautiful-gum"
+     ]
+    },
+    {
+     "h2": "More Tennessee back-road art",
+     "text": "Moody Tennessee road posters and the five-poster Tennessee Field Prints bundle.",
+     "products": [
+      "fog-gum",
+      "back-roads-gum",
+      "fog-shirt-tp",
+      "bundle-gum"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "Where is the Bell Witch legend from?",
+     "The Bell Witch story comes from Adams, in Robertson County, Tennessee, and is one of the best-known hauntings in the state."
+    ],
+    [
+     "Are the Tennessee posters printable downloads?",
+     "Yes. Posters marked as printable downloads are digital files you buy once and print at home or at a local print shop. Printed matte posters are shipped to you."
+    ]
+   ]
+  },
+  {
+   "slug": "cryptid-shirts",
+   "nav": "Cryptid Shirts",
+   "title": "Cryptid Shirts: Bigfoot, Skunk Ape, Mothman & Krampus Tees | Mojoe Creations",
+   "description": "Funny cryptid shirts and ugly Christmas sweater tees: Bigfoot, Florida Skunk Ape, Mothman, Krampus, Nessie, and Cryptid Hunter '86. Designed by a Tennessee truck driver.",
+   "h1": "Cryptid Shirts: Bigfoot, Skunk Ape, Mothman, Krampus & More",
+   "intro": "Cryptid shirts for people who believe something is out there in the woods. This collection gathers Mojoe Creations designs for Bigfoot and Sasquatch, the Florida Skunk Ape, Mothman, Krampus, Nessie, the Michigan Dogman, and the Pennsylvania Squonk, plus retro Cryptid Hunter '86 gear and ugly Christmas sweater tees.",
+   "sections": [
+    {
+     "h2": "Bigfoot, Sasquatch and Skunk Ape shirts",
+     "text": "Bigfoot humor, vintage Sasquatch trail art, and the Florida Skunk Ape Everglades Field Unit.",
+     "products": [
+      "bigfoot-tp",
+      "skunk-ape-tp",
+      "skunk-ape-pf",
+      "sasquatch-1974-tp",
+      "sasquatch-step-pf",
+      "ridge-walker-shirt"
+     ]
+    },
+    {
+     "h2": "Mothman, Krampus, Nessie and other cryptids",
+     "text": "Holiday cryptid sweaters and field-unit designs for Mothman, Krampus, Nessie, the Michigan Dogman, and the Squonk.",
+     "products": [
+      "mothman-joy-tp",
+      "krampus-pf",
+      "nessie-tp",
+      "dogman-tp",
+      "squonk-tp",
+      "merry-cryptid-tp"
+     ]
+    },
+    {
+     "h2": "Cryptid hunter gear and gifts",
+     "text": "Retro Cryptid Hunter '86, Respect the Local Cryptids, the Hide and Seek Tour, and a printable sighting journal.",
+     "products": [
+      "cryptid-hunter-tp",
+      "respect-cryptids-tp",
+      "hide-seek-tp",
+      "cryptid-journal-gum"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What is a cryptid?",
+     "A cryptid is an animal whose existence is claimed but not proven, such as Bigfoot, the Skunk Ape, or Mothman."
+    ],
+    [
+     "Do these shirts make good gifts?",
+     "Yes. Cryptid shirts are popular gifts for hikers, campers, paranormal fans, and anyone who loves strange creatures."
+    ]
+   ]
+  },
+  {
+   "slug": "gamer-shirts",
+   "nav": "Gamer Shirts",
+   "title": "Gamer Shirts & Tabletop RPG Tees: Rules Lawyer, Dice Jail, Mimic | Mojoe Creations",
+   "description": "Gamer shirts and tabletop RPG humor tees: Tabletop Rules Lawyer, Adopt a Mimic, Dice Jail, Chaotic Stupid, Natural 1, and ugly Christmas sweater gaming designs.",
+   "h1": "Gamer Shirts and Tabletop RPG Humor Tees",
+   "intro": "Shirts for tabletop role-players, dice hoarders, game masters, and video gamers. Expect rules lawyers, mimics, dice jail, natural 1 disasters, long rests, and ugly Christmas sweater designs like Roll for Holly and Critical Hit.",
+   "sections": [
+    {
+     "h2": "Tabletop RPG humor shirts",
+     "text": "Rules lawyers, mimics, alignment jokes, goblins, and dice trouble.",
+     "products": [
+      "rules-lawyer-tp",
+      "mimic-pf",
+      "chaotic-stupid-tp",
+      "light-up-dark-tp",
+      "dice-jail-pf",
+      "natural-1-cat-pf",
+      "forever-gm-tp"
+     ]
+    },
+    {
+     "h2": "Ugly Christmas sweater gaming tees",
+     "text": "Holiday sweater-style shirts for gamers: Roll for Holly, Critical Hit, Natural 1, and Game Over.",
+     "products": [
+      "roll-holly-pf",
+      "critical-hit-pf",
+      "natural-1-ugly-pf",
+      "game-over-pf"
+     ]
+    },
+    {
+     "h2": "More shirts for adventurers",
+     "text": "Long rests, plot armor, and clerics who heal stupidity.",
+     "products": [
+      "long-rest-tp",
+      "plot-armor-tp",
+      "cleric-tp"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What is a rules lawyer?",
+     "A rules lawyer is a player who knows the rulebook inside out and loves to quote it at the table, which is exactly the joke on the Tabletop Rules Lawyer shirt."
+    ],
+    [
+     "Are ugly Christmas sweater tees actual sweaters?",
+     "No. They are t-shirts printed with an ugly Christmas sweater style design, so they work for holiday parties without the bulk of a knit sweater."
+    ]
+   ]
+  },
+  {
+   "slug": "trucker-shirts",
+   "nav": "Trucker Shirts",
+   "title": "Funny Trucker Shirts & Truck Driver Gift Tees | Mojoe Creations",
+   "description": "Funny trucker shirts and road humor tees designed by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, Cryptids Don't Scare Me, and blue-collar designs.",
+   "h1": "Funny Trucker Shirts and Road Humor Tees",
+   "intro": "Mojoe Creations is run by Mojoe D, a working Tennessee truck driver, so the trucker shirts come from real miles on the road. Start with I'm a Trucker, We've Seen It All, add the sleeper-cab cryptid joke, and browse blue-collar and driving humor for drivers, mechanics, and equipment operators.",
+   "sections": [
+    {
+     "h2": "Trucker shirts",
+     "text": "Bigfoot-themed trucker humor and the cryptid scratching on the sleeper.",
+     "products": [
+      "trucker-pf",
+      "trucker-tp",
+      "sleeper-tp",
+      "sleeper-sh"
+     ]
+    },
+    {
+     "h2": "Blue-collar and driving humor",
+     "text": "Heavy equipment operators, manual transmissions, and driving away from your problems.",
+     "products": [
+      "heavy-equip-pf",
+      "classically-tp",
+      "driving-away-tp"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What makes a good gift for a truck driver?",
+     "Something that jokes about life on the road, like long hauls, sleeper cabs, and everything drivers see, tends to land well with truckers."
+    ],
+    [
+     "Who designs Mojoe Creations trucker shirts?",
+     "Mojoe D, a Tennessee truck driver who draws and writes the designs himself."
+    ]
+   ]
+  },
+  {
+   "slug": "printable-wall-art",
+   "nav": "Printable Wall Art",
+   "title": "Printable Tennessee Wall Art: Instant Download Posters & Field Prints",
+   "description": "Instant-download printable wall art from Mojoe Creations: the Tennessee Field Prints bundle of 5 vintage posters for $19.99, plus Bell Witch, Ridge Walker, and ghost-light prints.",
+   "h1": "Printable Tennessee Wall Art and Instant-Download Posters",
+   "intro": "Need a last-minute gift or new wall art tonight? These printable posters are instant downloads: buy, download, and print at home or at a local print shop. The Tennessee Field Prints bundle includes five vintage-style digital posters, and single prints cover the Bell Witch, Ridge Walker, the Chapel Hill Lights, and Tennessee back roads.",
+   "sections": [
+    {
+     "h2": "Tennessee Field Prints bundle",
+     "text": "Five vintage digital posters in one instant download.",
+     "products": [
+      "bundle-gum"
+     ]
+    },
+    {
+     "h2": "Single printable posters",
+     "text": "Vintage-style Tennessee travel, legend, and back-road posters, $6.99 each.",
+     "products": [
+      "ridge-walker-gum",
+      "bell-witch-gum",
+      "chapel-hill-gum",
+      "back-roads-gum",
+      "fog-gum"
+     ]
+    },
+    {
+     "h2": "Printable books and journals",
+     "text": "Printable PDF editions of the Tennessee field guides and a cryptid sighting journal.",
+     "products": [
+      "haunted-gum",
+      "beautiful-gum",
+      "cryptid-journal-gum"
+     ]
+    },
+    {
+     "h2": "Prefer a printed poster?",
+     "text": "Matte posters printed and shipped to you.",
+     "products": [
+      "ridge-walker-poster-printify",
+      "bell-witch-poster-printify",
+      "chapel-hill-poster-printify",
+      "back-roads-printify"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "How do printable posters work?",
+     "After checkout on Gumroad you download the files and print them yourself or at a print shop. Nothing is shipped."
+    ],
+    [
+     "What is in the Tennessee Field Prints bundle?",
+     "Five vintage-style digital posters with Tennessee themes, sold together as one instant download."
+    ]
+   ]
+  }
+ ],
+ "homepage_featured": [
+  "bundle-gum",
+  "bell-witch-gum",
+  "skunk-ape-tp",
+  "rules-lawyer-tp",
+  "trucker-pf",
+  "bigfoot-tp",
+  "haunted-amazon",
+  "ridge-walker-gum"
+ ]
+}

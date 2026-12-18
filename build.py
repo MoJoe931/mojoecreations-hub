@@ -8,12 +8,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 SITE = "https://mojoecreations.com"
-TITLE = "Mojoe Creations | Shirts, Prints, and Tennessee Books"
+TITLE = "Mojoe Creations | Cryptid & Gamer Shirts, Tennessee Folklore Books and Prints"
 DESCRIPTION = (
-    "Shop Mojoe Creations — cryptid and paranormal tees, retro gaming designs, "
-    "Tennessee-themed art, ugly Christmas sweaters, and books like Beautiful Tennessee. "
-    "Made by Mojoe D, a Tennessee truck driver."
+    "Shop Mojoe Creations: cryptid, gamer, and trucker shirts, ugly Christmas sweater tees, "
+    "printable Tennessee wall art, and Tennessee folklore books like Haunted Tennessee. "
+    "Designed by Mojoe D, a Tennessee truck driver."
 )
+TODAY = "2026-12-18"
+STATIC_PAGES = [
+    # (file, canonical path, description or None to leave as is)
+    ("privacy.html", "/privacy.html", "Privacy policy for the Mojoe Creations website and Zoe, a private home assistant app run by Mojoe D."),
+    ("terms.html", "/terms.html", "Terms of service for the Mojoe Creations website, which points visitors to the Mojoe Creations stores."),
+    ("sunday-drive-privacy.html", "/sunday-drive-privacy.html", None),
+    ("vehicle-retriever-privacy.html", "/vehicle-retriever-privacy.html", None),
+]
 GA_MEASUREMENT_ID = "G-E5HN730LGJ"
 
 
@@ -45,7 +53,7 @@ def esc(text: str) -> str:
     )
 
 
-def build_index(stores, sweaters) -> str:
+def build_index(stores, sweaters, seo=None) -> str:
     store_btns = []
     for s in stores["stores"]:
         store_btns.append(
@@ -113,6 +121,15 @@ def build_index(stores, sweaters) -> str:
                 "sameAs": same_as,
             },
             {
+                "@type": "WebSite",
+                "@id": f"{SITE}/#website",
+                "url": f"{SITE}/",
+                "name": "Mojoe Creations",
+                "description": DESCRIPTION,
+                "inLanguage": "en-US",
+                "publisher": {"@id": f"{SITE}/#organization"},
+            },
+            {
                 "@type": "Store",
                 "@id": f"{SITE}/#store",
                 "name": "Mojoe Creations",
@@ -123,6 +140,22 @@ def build_index(stores, sweaters) -> str:
             },
         ],
     }
+    collections_nav = ""
+    featured_section = ""
+    footer_collections = ""
+    hero_collections = ""
+    if seo:
+        json_ld["@graph"].append(homepage_itemlist(seo))
+        collections_nav = collections_nav_html(seo, heading="Browse the collections")
+        featured_section = featured_html(seo)
+        footer_collections = footer_collections_html(seo)
+        items = "".join(
+            f'<li><a href="/{c["slug"]}/">{esc(c["nav"])}</a></li>' for c in seo["collections"]
+        )
+        hero_collections = (
+            '      <nav class="collections hero-collections" aria-label="Shop collections">'
+            f'<ul class="coll-list">{items}</ul></nav>' + chr(10)
+        )
     ld = json.dumps(json_ld, indent=2, ensure_ascii=False)
     gtag = gtag_snippet()
 
@@ -157,6 +190,7 @@ def build_index(stores, sweaters) -> str:
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="collections.css?v=1" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="holiday.css?v=2" />
 
@@ -174,7 +208,7 @@ def build_index(stores, sweaters) -> str:
       <p class="intro">Art and designs from a Tennessee truck driver. Cryptid and paranormal tees, retro gaming humor, Tennessee field guides, and ugly Christmas sweaters — all in one place.</p>
       <p class="byline">Made by <strong>Mojoe D</strong></p>
       <hr class="rule" />
-    </div>
+{hero_collections}    </div>
   </header>
 
   <main>
@@ -198,6 +232,10 @@ def build_index(stores, sweaters) -> str:
       </div>
     </section>
 
+{collections_nav}
+
+{featured_section}
+
     <section id="christmas" aria-labelledby="xmas-title">
       <div class="wrap-wide">
         <div class="xmas-head">
@@ -218,7 +256,9 @@ def build_index(stores, sweaters) -> str:
       <ul class="social">
         {"".join(social)}
       </ul>
+      {footer_collections}
       <p class="contact">Say hello at <a href="mailto:hellomojoe@mojoecreations.com">hellomojoe@mojoecreations.com</a></p>
+      <p class="legal"><a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></p>
       <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D.</p>
     </div>
   </footer>
@@ -313,29 +353,352 @@ def build_404() -> str:
 """
 
 
+# ---------------------------------------------------------------------------
+# SEO collection pages (added Dec 18, 2026). Data: data/seo-collections.json
+# ---------------------------------------------------------------------------
+
+def go_href(slug: str) -> str:
+    return f"{SITE}/go/{slug}/"
+
+
+def price_str(price) -> str:
+    return f"{float(price):.2f}"
+
+
+def product_schema(p: dict) -> dict:
+    node = {
+        "@type": "Product" if p["kind"] != "book" else ["Product", "Book"],
+        "name": p["name"],
+        "image": f"{SITE}{p['image']}",
+        "brand": {"@type": "Brand", "name": "Mojoe Creations"},
+        "category": p["format"],
+    }
+    if p["kind"] == "book":
+        node["author"] = {"@type": "Person", "name": "Mojoe D"}
+    if p.get("price") is not None:
+        node["offers"] = {
+            "@type": "Offer",
+            "url": go_href(p["slug"]),
+            "price": price_str(p["price"]),
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "seller": {"@type": "Organization", "name": p["store"]},
+        }
+    return node
+
+
+def product_card(pid: str, seo: dict) -> str:
+    p = seo["products"][pid]
+    price = f'<span class="price">${price_str(p["price"])}</span>' if p.get("price") is not None else ""
+    return (
+        '        <a class="card seo-card" href="{url}" data-store="{store}" data-item="{name}">'
+        '<span class="thumb"><img src="{img}" width="{w}" height="{h}" alt="{name}" loading="lazy" /></span>'
+        '<span class="caption">{name}</span>'
+        '<span class="meta">{fmt} &middot; {store} {price}</span>'
+        '<span class="shop-link">Shop it &rarr;</span></a>'.format(
+            url=esc(go_href(p["slug"])),
+            store=esc(p["store"]),
+            name=esc(p["name"]),
+            img=esc(p["image"]),
+            w=p.get("w", 640),
+            h=p.get("h", 640),
+            fmt=esc(p["format"]),
+            price=price,
+        )
+    )
+
+
+def collections_nav_html(seo: dict, heading: str, current: str | None = None) -> str:
+    items = []
+    for c in seo["collections"]:
+        if c["slug"] == current:
+            items.append(f'        <li><span class="coll-current" aria-current="page">{esc(c["nav"])}</span></li>')
+        else:
+            items.append(f'        <li><a href="/{c["slug"]}/">{esc(c["nav"])}</a></li>')
+    return f"""    <nav class="collections" aria-label="Shop collections">
+      <div class="wrap">
+        <h2 class="section-title">{esc(heading)}</h2>
+        <ul class="coll-list">
+{chr(10).join(items)}
+        </ul>
+      </div>
+    </nav>"""
+
+
+def footer_collections_html(seo: dict) -> str:
+    links = [f'<a href="/{c["slug"]}/">{esc(c["nav"])}</a>' for c in seo["collections"]]
+    return '<p class="footer-collections"><a href="/">Home</a> &middot; ' + " &middot; ".join(links) + "</p>"
+
+
+def featured_html(seo: dict) -> str:
+    cards = "\n".join(product_card(pid, seo) for pid in seo["homepage_featured"])
+    return f"""    <section id="featured" aria-labelledby="featured-title">
+      <div class="wrap-wide">
+        <h2 class="section-title" id="featured-title">Featured designs and prints</h2>
+        <p class="section-lede">Popular picks across cryptid, gamer, and trucker shirts, Tennessee folklore, and printable wall art.</p>
+        <div class="grid seo-grid">
+{cards}
+        </div>
+      </div>
+    </section>"""
+
+
+def homepage_itemlist(seo: dict) -> dict:
+    elements = []
+    for i, pid in enumerate(seo["homepage_featured"], start=1):
+        elements.append({"@type": "ListItem", "position": i, "item": product_schema(seo["products"][pid])})
+    return {
+        "@type": "ItemList",
+        "@id": f"{SITE}/#featured",
+        "name": "Featured Mojoe Creations designs and prints",
+        "numberOfItems": len(elements),
+        "itemListElement": elements,
+    }
+
+
+def build_collection(c: dict, seo: dict, stores: dict) -> str:
+    url = f"{SITE}/{c['slug']}/"
+    title = c["title"]
+    desc = c["description"]
+    pids = [pid for sec in c["sections"] for pid in sec["products"]]
+    first = seo["products"][pids[0]]
+    og_image = f"{SITE}/assets/og-image.jpg"
+
+    sections = []
+    for n, sec in enumerate(c["sections"], start=1):
+        cards = "\n".join(product_card(pid, seo) for pid in sec["products"])
+        sections.append(
+            f"""    <section aria-labelledby="sec-{n}">
+      <div class="wrap-wide">
+        <h2 class="section-title" id="sec-{n}">{esc(sec['h2'])}</h2>
+        <p class="section-lede">{esc(sec['text'])}</p>
+        <div class="grid seo-grid">
+{cards}
+        </div>
+      </div>
+    </section>"""
+        )
+
+    faq_html = ""
+    faq_schema = None
+    if c.get("faq"):
+        qs = "\n".join(
+            f"        <details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in c["faq"]
+        )
+        faq_html = f"""    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <h2 class="section-title" id="faq-title">Quick answers</h2>
+{qs}
+      </div>
+    </section>"""
+        faq_schema = {
+            "@type": "FAQPage",
+            "@id": f"{url}#faq",
+            "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                for q, a in c["faq"]
+            ],
+        }
+
+    item_list = {
+        "@type": "ItemList",
+        "@id": f"{url}#items",
+        "name": c["h1"],
+        "numberOfItems": len(pids),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "item": product_schema(seo["products"][pid])}
+            for i, pid in enumerate(pids, start=1)
+        ],
+    }
+    graph = [
+        {
+            "@type": "Organization",
+            "@id": f"{SITE}/#organization",
+            "name": "Mojoe Creations",
+            "url": f"{SITE}/",
+            "logo": f"{SITE}/assets/logo.webp",
+        },
+        {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": "Mojoe Creations"},
+        {
+            "@type": "CollectionPage",
+            "@id": f"{url}#webpage",
+            "url": url,
+            "name": title,
+            "description": desc,
+            "inLanguage": "en-US",
+            "isPartOf": {"@id": f"{SITE}/#website"},
+            "about": {"@id": f"{SITE}/#organization"},
+            "primaryImageOfPage": og_image,
+            "mainEntity": {"@id": f"{url}#items"},
+            "breadcrumb": {"@id": f"{url}#breadcrumb"},
+        },
+        item_list,
+        {
+            "@type": "BreadcrumbList",
+            "@id": f"{url}#breadcrumb",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Mojoe Creations", "item": f"{SITE}/"},
+                {"@type": "ListItem", "position": 2, "name": c["nav"], "item": url},
+            ],
+        },
+    ]
+    if faq_schema:
+        graph.append(faq_schema)
+    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=2, ensure_ascii=False)
+
+    social = "".join(
+        f'<li><a href="{esc(s["url"])}" rel="noopener noreferrer me">{esc(s["name"])}</a></li>'
+        for s in stores["social"]
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{esc(title)}</title>
+  <meta name="description" content="{esc(desc)}" />
+  <meta name="author" content="Mojoe D" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#133249" />
+  <link rel="canonical" href="{url}" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mojoe Creations" />
+  <meta property="og:title" content="{esc(title)}" />
+  <meta property="og:description" content="{esc(desc)}" />
+  <meta property="og:url" content="{url}" />
+  <meta property="og:image" content="{og_image}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mojoe Creations logo" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{esc(title)}" />
+  <meta name="twitter:description" content="{esc(desc)}" />
+  <meta name="twitter:image" content="{og_image}" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/collections.css?v=1" />
+  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
+  <link rel="stylesheet" href="/holiday.css?v=2" />
+
+  <script type="application/ld+json">
+{ld}
+  </script>
+{gtag_snippet()}</head>
+<body>
+  <a class="skip" href="#collection">Skip to products</a>
+
+  <header class="hero coll-hero">
+    <div class="wrap">
+      <a class="logo-link" href="/" aria-label="Mojoe Creations home"><img class="logo" src="/assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" /></a>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <span>{esc(c['nav'])}</span></nav>
+      <h1 class="tag">{esc(c['h1'])}</h1>
+      <p class="intro">{esc(c['intro'])}</p>
+      <p class="byline">Designs by <strong>Mojoe D</strong>, a Tennessee truck driver</p>
+      <hr class="rule" />
+    </div>
+  </header>
+
+  <main id="collection">
+{chr(10).join(sections)}
+
+{faq_html}
+
+{collections_nav_html(seo, "More collections", current=c['slug'])}
+
+    <section aria-labelledby="stores-title">
+      <div class="wrap">
+        <h2 class="section-title" id="stores-title">All Mojoe Creations shops</h2>
+        <p class="section-lede"><a href="/#stores">See every live store on the home page</a>, or browse <a href="/go/store-gumroad/">printable downloads on Gumroad</a> and <a href="/go/store-printful/">the Printful shop</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <ul class="social">
+        {social}
+      </ul>
+      {footer_collections_html(seo)}
+      <p class="contact">Say hello at <a href="mailto:hellomojoe@mojoecreations.com">hellomojoe@mojoecreations.com</a></p>
+      <p class="legal"><a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></p>
+      <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D. Prices were checked on December 18, 2026 and can change on each store.</p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
+def upgrade_static_page(html: str, path: str) -> str:
+    """Add GA, canonical, description, and social tags to hand-written pages (idempotent)."""
+    head_add = []
+    if 'rel="canonical"' not in html:
+        head_add.append(f'<link rel="canonical" href="{SITE}{path}">')
+    for fname, p, desc in STATIC_PAGES:
+        if p == path and desc and 'name="description"' not in html:
+            head_add.append(f'<meta name="description" content="{esc(desc)}">')
+    if "googletagmanager.com/gtag/js" not in html:
+        head_add.append(gtag_snippet().rstrip("\n"))
+    if not head_add:
+        return html
+    marker = "</head>"
+    i = html.lower().index(marker)
+    return html[:i] + "\n".join(head_add) + "\n" + html[i:]
+
+
+
 def main() -> None:
     stores = load("stores.json")
     sweaters = load("christmas-sweaters.json")
-    (ROOT / "index.html").write_text(build_index(stores, sweaters), encoding="utf-8")
+    seo = load("seo-collections.json") if (DATA / "seo-collections.json").exists() else None
+    (ROOT / "index.html").write_text(build_index(stores, sweaters, seo), encoding="utf-8")
     (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n",
         encoding="utf-8",
     )
+    pages = [(f"{SITE}/", "1.0")]
+    if seo:
+        links = json.loads((ROOT / "go" / "links.json").read_text())["links"]
+        for c in seo["collections"]:
+            for sec in c["sections"]:
+                for pid in sec["products"]:
+                    slug = seo["products"][pid]["slug"]
+                    if slug not in links:
+                        raise SystemExit(f"SEO product {pid} uses unknown /go/ slug {slug}")
+            d = ROOT / c["slug"]
+            d.mkdir(exist_ok=True)
+            (d / "index.html").write_text(build_collection(c, seo, stores), encoding="utf-8")
+            pages.append((f"{SITE}/{c['slug']}/", "0.8"))
+    for fname, path, _desc in STATIC_PAGES:
+        f = ROOT / fname
+        if f.exists():
+            f.write_text(upgrade_static_page(f.read_text(encoding="utf-8"), path), encoding="utf-8")
+    urls = "".join(
+        f"""  <url>
+    <loc>{loc}</loc>
+    <lastmod>{TODAY}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>{pri}</priority>
+  </url>
+"""
+        for loc, pri in pages
+    )
     (ROOT / "sitemap.xml").write_text(
         f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>{SITE}/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-</urlset>
+{urls}</urlset>
 """,
         encoding="utf-8",
     )
     live = sum(1 for d in sweaters["designs"] if d.get("live"))
-    print(f"Built index.html with {len(stores['stores'])} stores, {len(stores['books'])} books, {live} live sweaters.")
+    ncols = len(seo["collections"]) if seo else 0
+    print(f"Built index.html with {len(stores['stores'])} stores, {len(stores['books'])} books, {live} live sweaters, {ncols} SEO collection pages.")
 
 
 if __name__ == "__main__":

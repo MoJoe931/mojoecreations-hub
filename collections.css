@@ -1,0 +1,43 @@
+/* SEO collection pages + homepage collection links (added Dec 18, 2026).
+   Uses the same palette variables as styles.css; holiday.css still themes the page. */
+
+.logo-link { display: inline-block; }
+.coll-hero .logo { max-width: 320px; margin: 0 auto; }
+.crumbs { margin: 0.6rem 0 0.2rem; font-size: 0.95rem; }
+.crumbs a { font-weight: 650; }
+.coll-hero h1.tag { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.2; }
+
+.collections { padding: 1.6rem 0 0.4rem; }
+.coll-list {
+  list-style: none; margin: 0.8rem 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center;
+}
+.coll-list a, .coll-current {
+  display: inline-block; padding: 0.55rem 1rem; border-radius: 999px;
+  border: 2px solid var(--navy); background: var(--cream, #f7f1e3);
+  color: var(--navy); font-weight: 700; text-decoration: none;
+}
+.coll-list a:hover, .coll-list a:focus-visible { background: var(--navy); color: #fff; }
+.coll-current { opacity: 0.6; }
+
+.seo-grid { align-items: stretch; }
+.seo-card { display: flex; flex-direction: column; text-decoration: none; }
+.seo-card .thumb {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 1 / 1; background: #fff; overflow: hidden;
+}
+.seo-card .thumb img { width: 100%; height: 100%; object-fit: contain; }
+.seo-card .caption { font-weight: 700; }
+.seo-card .meta { display: block; padding: 0 0.6rem 0.3rem; font-size: 0.9rem; color: #3f5563; }
+.seo-card .price { font-weight: 750; color: #133249; }
+.seo-card .shop-link { display: block; padding: 0 0.6rem 0.7rem; font-weight: 700; margin-top: auto; }
+
+.faq details {
+  background: var(--cream, #f7f1e3); color: #133249; border-radius: 10px;
+  padding: 0.7rem 1rem; margin: 0.6rem 0; border: 1px solid rgba(19, 50, 73, 0.2);
+}
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details p { margin: 0.5rem 0 0; }
+
+.footer-collections, .legal { margin: 0.5rem 0; }
+.footer-collections a, .legal a { margin: 0 0.15rem; }
