@@ -47,3 +47,9 @@ This folder is ready for GitHub Pages or any free static host (Cloudflare Pages,
 - python3 build.py rebuilds the home page, the collection pages, robots.txt, sitemap.xml, and adds GA + canonical tags to the privacy/terms pages.
 - Every product card links through its tracked https://mojoecreations.com/go/<slug>/ link. Product images are local copies in assets/products/.
 - Update prices in data/seo-collections.json when store prices change, then rebuild, commit, and push.
+
+## Free Stuff page and newsletter box (added Dec 18, 2026)
+
+- /free/ is the Free Stuff page (free Winter Cab Packing Checklist, preview image, links to the full $4.99 guide). The gold "Free Stuff" badge in the top-left of the home page, collection pages, and /free/ links there.
+- The newsletter box on the home page and /free/ posts to Gumroad's subscribe page (https://mojoecreations.gumroad.com/subscribe). Gumroad currently refuses its embeddable subscribe form for this account until the account is reviewed, so the box sends visitors to that page instead (assets/newsletter.js).
+- Styles: free.css. build.py generates /free/ and adds it to sitemap.xml.

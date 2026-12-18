@@ -193,6 +193,7 @@ def build_index(stores, sweaters, seo=None) -> str:
   <link rel="stylesheet" href="collections.css?v=1" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="holiday.css?v=2" />
+  <link rel="stylesheet" href="free.css?v=1" />
 
   <script type="application/ld+json">
 {ld}
@@ -200,6 +201,8 @@ def build_index(stores, sweaters, seo=None) -> str:
 {gtag}</head>
 <body>
   <a class="skip" href="#stores">Skip to shops</a>
+
+{free_badge_html()}
 
   <header class="hero">
     <div class="wrap">
@@ -232,6 +235,8 @@ def build_index(stores, sweaters, seo=None) -> str:
       </div>
     </section>
 
+{newsletter_html()}
+
 {collections_nav}
 
 {featured_section}
@@ -262,6 +267,7 @@ def build_index(stores, sweaters, seo=None) -> str:
       <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D.</p>
     </div>
   </footer>
+  <script src="/assets/newsletter.js" defer></script>
 </body>
 </html>
 """
@@ -427,6 +433,7 @@ def collections_nav_html(seo: dict, heading: str, current: str | None = None) ->
 
 def footer_collections_html(seo: dict) -> str:
     links = [f'<a href="/{c["slug"]}/">{esc(c["nav"])}</a>' for c in seo["collections"]]
+    links.append('<a href="/free/">Free Stuff</a>')
     return '<p class="footer-collections"><a href="/">Home</a> &middot; ' + " &middot; ".join(links) + "</p>"
 
 
@@ -584,6 +591,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="stylesheet" href="/collections.css?v=1" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=2" />
+  <link rel="stylesheet" href="/free.css?v=1" />
 
   <script type="application/ld+json">
 {ld}
@@ -591,6 +599,8 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
 {gtag_snippet()}</head>
 <body>
   <a class="skip" href="#collection">Skip to products</a>
+
+{free_badge_html()}
 
   <header class="hero coll-hero">
     <div class="wrap">
@@ -651,12 +661,193 @@ def upgrade_static_page(html: str, path: str) -> str:
     return html[:i] + "\n".join(head_add) + "\n" + html[i:]
 
 
+# ---------------------------------------------------------------------------
+# Free Stuff + newsletter (added Dec 18, 2026)
+# ---------------------------------------------------------------------------
+GUMROAD_SUBSCRIBE = "https://mojoecreations.gumroad.com/subscribe"
+CHECKLIST_GUMROAD = "https://mojoecreations.gumroad.com/l/ocluml"
+CHECKLIST_PAYHIP = "https://payhip.com/b/KFLoU"
+GUIDE_GUMROAD = "https://mojoecreations.gumroad.com/l/hdhhnp"
+
+
+def free_badge_html() -> str:
+    return (
+        '  <div class="free-topbar">'
+        '<a class="free-badge" href="/free/" data-item="Free Stuff">'
+        '<span class="gift" aria-hidden="true">&#127873;</span>'
+        '<span>Free Stuff</span>'
+        '<span class="free-badge-sub">Free downloads</span>'
+        "</a></div>"
+    )
+
+
+def newsletter_html(section_id: str = "newsletter") -> str:
+    return f"""    <section id="{section_id}" class="newsletter" aria-labelledby="{section_id}-title">
+      <div class="wrap">
+        <div class="newsletter-box">
+          <h2 id="{section_id}-title">Join the Mojoe Creations newsletter</h2>
+          <p>Free printables, new books, and new designs from Mojoe D, sent now and then. No spam, and you can unsubscribe anytime.</p>
+          <form class="newsletter-form" action="{GUMROAD_SUBSCRIBE}" method="get">
+            <label class="visually-hidden" for="{section_id}-email">Email address</label>
+            <input id="{section_id}-email" type="email" placeholder="Your email address" autocomplete="email" required />
+            <button type="submit">Subscribe free</button>
+          </form>
+          <p class="newsletter-status" role="status" aria-live="polite"></p>
+          <p class="newsletter-note">Sign-ups go to the free Mojoe Creations subscriber list on Gumroad. The button opens Gumroad's subscribe page, where you confirm your email.</p>
+        </div>
+      </div>
+    </section>"""
+
+
+def build_free(stores: dict, seo: dict | None) -> str:
+    url = f"{SITE}/free/"
+    title = "Free Stuff & Free Downloads | Mojoe Creations"
+    desc = (
+        "Free printables from Mojoe Creations, starting with the free Winter Cab Packing Checklist "
+        "by Mojoe D, a one-page printable for truck drivers getting ready for winter."
+    )
+    social = "".join(
+        f'<li><a href="{esc(x["url"])}" rel="noopener noreferrer me">{esc(x["name"])}</a></li>'
+        for x in stores["social"]
+    )
+    footer_collections = footer_collections_html(seo) if seo else ""
+    ld = json.dumps({
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Mojoe Creations", "url": f"{SITE}/"},
+            {
+                "@type": "WebPage",
+                "@id": f"{url}#webpage",
+                "url": url,
+                "name": title,
+                "description": desc,
+                "isPartOf": {"@id": f"{SITE}/#website"},
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Mojoe Creations", "item": f"{SITE}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Free Stuff", "item": url},
+                ],
+            },
+        ],
+    }, indent=2, ensure_ascii=False)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{esc(title)}</title>
+  <meta name="description" content="{esc(desc)}" />
+  <meta name="author" content="Mojoe D" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#133249" />
+  <link rel="canonical" href="{url}" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mojoe Creations" />
+  <meta property="og:title" content="{esc(title)}" />
+  <meta property="og:description" content="{esc(desc)}" />
+  <meta property="og:url" content="{url}" />
+  <meta property="og:image" content="{SITE}/assets/products/winter-cab-checklist-preview.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{esc(title)}" />
+  <meta name="twitter:description" content="{esc(desc)}" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/collections.css?v=1" />
+  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
+  <link rel="stylesheet" href="/holiday.css?v=2" />
+  <link rel="stylesheet" href="/free.css?v=1" />
+
+  <script type="application/ld+json">
+{ld}
+  </script>
+{gtag_snippet()}</head>
+<body>
+  <a class="skip" href="#free-checklist">Skip to free downloads</a>
+{free_badge_html()}
+
+  <header class="hero coll-hero free-hero">
+    <div class="wrap">
+      <a class="logo-link" href="/" aria-label="Mojoe Creations home"><img class="logo" src="/assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" /></a>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <span>Free Stuff</span></nav>
+      <span class="free-pill">Free downloads</span>
+      <h1 class="tag">Free Stuff from Mojoe Creations</h1>
+      <p class="intro">Free printables to download and use. No purchase needed.</p>
+      <p class="byline">From <strong>Mojoe D</strong>, a Tennessee truck driver</p>
+      <hr class="rule" />
+    </div>
+  </header>
+
+  <main id="free-checklist">
+    <section aria-labelledby="checklist-title">
+      <div class="wrap-wide">
+        <div class="free-feature">
+          <figure class="free-preview">
+            <a href="{CHECKLIST_GUMROAD}" rel="noopener noreferrer" data-store="Gumroad (free)" data-item="Winter Cab Packing Checklist preview">
+              <img src="/assets/products/winter-cab-checklist-preview.webp" width="850" height="1100" alt="Preview of the free one-page Winter Cab Packing Checklist with sections for truck check, food, clothes and boots, warmth and sleep, water, safety, light and power, and traction" />
+            </a>
+            <figcaption>Preview of the one-page checklist (US Letter)</figcaption>
+          </figure>
+          <div class="free-copy">
+            <h2 id="checklist-title">Free Winter Cab Packing Checklist</h2>
+            <p>A one-page printable checklist to pack your cab before the freeze and check it monthly all winter. Print it on US Letter paper and tape it inside your sleeper cabinet door.</p>
+            <ul>
+              <li>Truck check, water, and safety, including the CO detector</li>
+              <li>Food for 3 days with no kitchen</li>
+              <li>Warmth and sleep, clothes and boots</li>
+              <li>Light, power, first aid, traction and recovery</li>
+              <li>Blank lines for your own extra items</li>
+            </ul>
+            <div class="free-actions">
+              <a class="free-btn free-btn-primary" href="{CHECKLIST_GUMROAD}" rel="noopener noreferrer" data-store="Gumroad (free)" data-item="Winter Cab Packing Checklist (1-Page Printable)">Download free on Gumroad <small>$0 &middot; PDF printable</small></a>
+              <a class="free-btn free-btn-secondary" href="{CHECKLIST_PAYHIP}" rel="noopener noreferrer" data-store="Payhip (free)" data-item="Winter Cab Packing Checklist (1-Page Printable)">Or download free on Payhip</a>
+            </div>
+            <p class="free-email-note">Gumroad and Payhip ask for an email address to deliver the free download.</p>
+          </div>
+        </div>
+
+        <div class="free-upsell">
+          <h3>Want the full winter handbook?</h3>
+          <p>The checklist comes from <strong>The Winter Trucker Survival &amp; Cab Readiness Guide</strong> by Mojoe D, a 93-page guide to staying warm, driving ice and mountain grades, chaining up, and keeping cab logs.</p>
+          <a class="free-btn free-btn-secondary" href="{GUIDE_GUMROAD}" rel="noopener noreferrer" data-store="Gumroad" data-item="The Winter Trucker Survival &amp; Cab Readiness Guide">Get the guide on Gumroad &middot; $4.99</a>
+        </div>
+
+        <p class="free-soon"><strong>More free printables coming soon.</strong> Next up: getting ready for winter power outages and planning to be stuck at home for a few days.</p>
+      </div>
+    </section>
+
+{newsletter_html()}
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <ul class="social">
+        {social}
+      </ul>
+      {footer_collections}
+      <p class="contact">Say hello at <a href="mailto:hellomojoe@mojoecreations.com">hellomojoe@mojoecreations.com</a></p>
+      <p class="legal"><a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></p>
+      <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D.</p>
+    </div>
+  </footer>
+  <script src="/assets/newsletter.js" defer></script>
+</body>
+</html>
+"""
+
 
 def main() -> None:
     stores = load("stores.json")
     sweaters = load("christmas-sweaters.json")
     seo = load("seo-collections.json") if (DATA / "seo-collections.json").exists() else None
     (ROOT / "index.html").write_text(build_index(stores, sweaters, seo), encoding="utf-8")
+    (ROOT / "free").mkdir(exist_ok=True)
+    (ROOT / "free" / "index.html").write_text(build_free(stores, seo), encoding="utf-8")
     (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n",
@@ -675,6 +866,7 @@ def main() -> None:
             d.mkdir(exist_ok=True)
             (d / "index.html").write_text(build_collection(c, seo, stores), encoding="utf-8")
             pages.append((f"{SITE}/{c['slug']}/", "0.8"))
+        pages.append((f"{SITE}/free/", "0.8"))
     for fname, path, _desc in STATIC_PAGES:
         f = ROOT / fname
         if f.exists():

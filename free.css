@@ -1,0 +1,212 @@
+/* ============================================================
+   Mojoe Creations — Free Stuff badge, /free/ page, newsletter box
+   Added Dec 18, 2026. Loaded after styles.css and holiday.css.
+   ============================================================ */
+
+/* Top-left "Free Stuff" badge */
+.free-topbar {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0.6rem 0.75rem 0;
+  position: relative;
+  z-index: 5;
+}
+.free-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #133249;
+  background: linear-gradient(180deg, #f6e3a8 0%, #e2c58a 55%, #c9a45f 100%);
+  border: 2px solid #fff4d6;
+  border-radius: 999px;
+  padding: 0.5rem 1rem 0.5rem 0.8rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 0 0 0 3px rgba(161, 45, 58, 0.85), 0 0 22px rgba(240, 220, 168, 0.55);
+  transform-origin: left center;
+  animation: free-pop 2.6s ease-in-out 3;
+}
+.free-badge:hover,
+.free-badge:focus-visible { color: #0c2230; filter: brightness(1.06); }
+.free-badge .gift { font-size: 1.15rem; line-height: 1; }
+.free-badge .free-badge-sub {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: #6f1a25;
+}
+@keyframes free-pop {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+@media (prefers-reduced-motion: reduce) { .free-badge { animation: none; } }
+@media (min-width: 900px) {
+  .free-topbar {
+    position: absolute;
+    top: 8px; /* below the holiday ribbon */
+    left: 0;
+    right: 0;
+    padding: 0.9rem 1.25rem 0;
+    pointer-events: none;
+  }
+  .free-topbar .free-badge { pointer-events: auto; font-size: 1.02rem; }
+}
+
+/* Free page layout */
+.free-hero .free-pill {
+  display: inline-block;
+  background: #8e2330;
+  color: #fff;
+  border: 1px solid #c9a45f;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+.free-feature {
+  display: grid;
+  gap: 1.25rem;
+  align-items: start;
+  background: #fbf7ec;
+  color: #133249;
+  border: 2px solid #c9a45f;
+  border-radius: 1.1rem;
+  padding: 1.1rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+.free-preview { margin: 0; text-align: center; }
+.free-preview img {
+  width: 100%;
+  max-width: 22rem;
+  margin: 0 auto;
+  border: 1px solid #d9cfb8;
+  border-radius: 0.4rem;
+  box-shadow: 0 6px 18px rgba(19, 50, 73, 0.18);
+  background: #fff;
+}
+.free-preview figcaption { margin-top: 0.45rem; font-size: 0.82rem; color: #3f5563; }
+.free-copy h2 {
+  margin: 0 0 0.4rem;
+  font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-size: 1.45rem;
+  color: #133249;
+}
+.free-copy p { margin: 0 0 0.7rem; color: #2f4553; }
+.free-copy ul { margin: 0 0 0.9rem; padding-left: 1.2rem; color: #2f4553; }
+.free-copy li { margin: 0.15rem 0; }
+.free-actions { display: grid; gap: 0.6rem; }
+.free-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 0.8rem 1.1rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.free-btn small { font-weight: 600; font-size: 0.8rem; opacity: 0.92; }
+.free-btn-primary {
+  color: #fff;
+  background: linear-gradient(180deg, #1f7a4d 0%, #17603c 100%);
+  border: 2px solid #c9a45f;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  font-size: 1.1rem;
+}
+.free-btn-primary:hover, .free-btn-primary:focus-visible { color: #fff; filter: brightness(1.08); }
+.free-btn-secondary {
+  color: #133249;
+  background: #fff;
+  border: 2px solid #133249;
+  font-size: 0.98rem;
+}
+.free-btn-secondary:hover, .free-btn-secondary:focus-visible { color: #133249; border-color: #c9a45f; }
+.free-email-note { margin: 0.2rem 0 0; font-size: 0.82rem; color: #3f5563; text-align: center; }
+.free-upsell {
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  border-radius: 0.9rem;
+  border: 1px dashed #c9a45f;
+  background: rgba(10, 26, 38, 0.72);
+  color: #e2e8f0;
+  text-align: center;
+}
+.free-upsell h3 { margin: 0 0 0.35rem; font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif; color: #f8fafc; }
+.free-upsell p { margin: 0 0 0.7rem; }
+.free-upsell .free-btn-secondary { display: inline-flex; padding: 0.6rem 1.2rem; }
+.free-soon {
+  text-align: center;
+  margin: 1.4rem 0 0;
+  color: #d6e0e8;
+  font-size: 1rem;
+}
+.free-soon strong { color: #f0dca8; }
+
+@media (min-width: 760px) {
+  .free-feature { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); padding: 1.5rem; gap: 1.75rem; }
+}
+
+/* Newsletter signup box */
+.newsletter-box {
+  background: #fbf7ec;
+  color: #133249;
+  border: 2px solid #c9a45f;
+  border-radius: 1.1rem;
+  padding: 1.25rem 1.1rem 1.2rem;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.38);
+}
+.newsletter-box h2 {
+  margin: 0 0 0.35rem;
+  font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-size: 1.35rem;
+  color: #133249;
+}
+.newsletter-box p { margin: 0 auto 0.9rem; max-width: 32rem; color: #2f4553; font-size: 0.97rem; }
+.newsletter-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+}
+.newsletter-form input[type="email"] {
+  flex: 1 1 14rem;
+  min-width: 0;
+  max-width: 22rem;
+  font: inherit;
+  padding: 0.7rem 0.95rem;
+  border: 2px solid #133249;
+  border-radius: 999px;
+  background: #fff;
+  color: #133249;
+}
+.newsletter-form button {
+  flex: 0 0 auto;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  border: 2px solid #c9a45f;
+  color: #fff;
+  background: linear-gradient(180deg, #9a2836 0%, #8e2330 55%, #6f1a25 100%);
+}
+.newsletter-form button:hover, .newsletter-form button:focus-visible { filter: brightness(1.08); }
+.newsletter-note { margin: 0.7rem 0 0 !important; font-size: 0.8rem !important; color: #4a6170 !important; }
+.newsletter-status { margin: 0.6rem 0 0 !important; font-weight: 700; color: #17603c !important; }
+.newsletter-status:empty { display: none; }
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
