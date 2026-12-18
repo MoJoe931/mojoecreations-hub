@@ -649,6 +649,30 @@
       "store": "TeePublic",
       "url": "https://www.teepublic.com/t-shirt/102008415-classically-trained",
       "group": "classically-trained"
+    },
+    "winter-trucker-guide-gumroad": {
+      "to": "https://mojoecreations.gumroad.com/l/hdhhnp",
+      "item": "The Winter Trucker Survival & Cab Readiness Guide (PDF)",
+      "store": "Gumroad",
+      "group": "winter-trucker-guide"
+    },
+    "winter-cab-checklist-gumroad": {
+      "to": "https://mojoecreations.gumroad.com/l/ocluml",
+      "item": "Winter Cab Packing Checklist (Free 1-Page Printable)",
+      "store": "Gumroad",
+      "group": "winter-cab-checklist"
+    },
+    "driving-away-mug-printify": {
+      "to": "https://shop.mojoecreations.com/product/31088395/color-changing-mug-retro-station-wagon-driving-away-from-my-problems-11oz",
+      "item": "Driving Away From My Problems Color-Changing Mug",
+      "store": "Merch Shop (Printify)",
+      "group": "driving-away-from-my-problems"
+    },
+    "classically-trained-hoodie-printify": {
+      "to": "https://shop.mojoecreations.com/product/31096303/classically-trained-hoodie-manual-transmission-stick-shift-pedals",
+      "item": "Classically Trained Manual Transmission Hoodie",
+      "store": "Merch Shop (Printify)",
+      "group": "classically-trained"
     }
   }
 }
