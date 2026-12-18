@@ -33,3 +33,10 @@ This folder is ready for GitHub Pages or any free static host (Cloudflare Pages,
 - Contact email: hellomojoe@mojoecreations.com
 - Do not publish a legal name, home address, or phone number.
 - Follow the standing listing-copy rules in public text (no trademarked game or reader-device brand names).
+
+## Tracking links and redirects (added Dec 17, 2026)
+
+- assets/outbound-clicks.js sends a GA4 outbound_store_click event for every store, book, product, and social link click on the home page.
+- go/ is the tracked marketing redirector. go/links.json holds the slugs. After editing it run: python3 go/sync_pages.py. Link format: https://mojoecreations.com/go/<slug>?src=<platform> (see /workspace/marketing/TRACKING-LINKS.md).
+- 404.html forwards old mojoecreations.com/product/<id> links to shop.mojoecreations.com/product/<id> and serves /go/<slug> links that have no folder yet.
+- build.py regenerates index.html and 404.html; edit build.py, not those files.

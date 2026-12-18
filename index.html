@@ -56,7 +56,10 @@
         "https://shop.mojoecreations.com",
         "https://payhip.com/mojoecreations",
         "https://mojoecreations.gumroad.com",
-        "https://www.amazon.com/dp/B0HRSXHFL4"
+        "https://www.amazon.com/dp/B0HRSXHFL4",
+        "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ",
+        "https://books.apple.com/us/book/haunted-tennessee/id6841460978",
+        "https://www.lulu.com/search?q=Mojoe+D"
       ]
     },
     {
@@ -81,6 +84,8 @@
     gtag('js', new Date());
     gtag('config', 'G-E5HN730LGJ');
   </script>
+  <!-- Outbound store/product click tracking -->
+  <script src="/assets/outbound-clicks.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#stores">Skip to shops</a>
@@ -101,12 +106,15 @@
         <h2 class="section-title" id="stores-title">Shop the stores</h2>
         <p class="section-lede">Every live shop, one tap away.</p>
         <div class="stores">
-      <a class="store-btn" href="https://www.teepublic.com/user/mojoe-creations" rel="noopener noreferrer"><span class="name">TeePublic</span><span class="blurb">Shirts, hoodies, and more</span></a>
-      <a class="store-btn" href="https://mojoecreations.printful.me" rel="noopener noreferrer"><span class="name">Printful Shop</span><span class="blurb">Direct Bella+Canvas tees &amp; winter sweaters</span></a>
-      <a class="store-btn" href="https://shop.mojoecreations.com/" rel="noopener noreferrer"><span class="name">Merch Shop</span><span class="blurb">Printify Pop-Up — more apparel and merch</span></a>
-      <a class="store-btn" href="https://payhip.com/mojoecreations" rel="noopener noreferrer"><span class="name">Payhip</span><span class="blurb">Digital books, guides, and printable art</span></a>
-      <a class="store-btn" href="https://mojoecreations.gumroad.com/" rel="noopener noreferrer"><span class="name">Gumroad</span><span class="blurb">Digital downloads and field prints</span></a>
-      <a class="store-btn" href="https://www.amazon.com/dp/B0HRSXHFL4" rel="noopener noreferrer"><span class="name">Amazon</span><span class="blurb">Haunted Tennessee paperback, in stock</span></a>
+      <a class="store-btn" href="https://www.teepublic.com/user/mojoe-creations" rel="noopener noreferrer" data-store="TeePublic" data-item="TeePublic store"><span class="name">TeePublic</span><span class="blurb">Shirts, hoodies, and more</span></a>
+      <a class="store-btn" href="https://mojoecreations.printful.me" rel="noopener noreferrer" data-store="Printful Shop" data-item="Printful Shop store"><span class="name">Printful Shop</span><span class="blurb">Direct Bella+Canvas tees &amp; winter sweaters</span></a>
+      <a class="store-btn" href="https://shop.mojoecreations.com/" rel="noopener noreferrer" data-store="Merch Shop" data-item="Merch Shop store"><span class="name">Merch Shop</span><span class="blurb">Printify Pop-Up — more apparel and merch</span></a>
+      <a class="store-btn" href="https://payhip.com/mojoecreations" rel="noopener noreferrer" data-store="Payhip" data-item="Payhip store"><span class="name">Payhip</span><span class="blurb">Digital books, guides, and printable art</span></a>
+      <a class="store-btn" href="https://mojoecreations.gumroad.com/" rel="noopener noreferrer" data-store="Gumroad" data-item="Gumroad store"><span class="name">Gumroad</span><span class="blurb">Digital downloads and field prints</span></a>
+      <a class="store-btn" href="https://www.amazon.com/dp/B0HRSXHFL4" rel="noopener noreferrer" data-store="Amazon" data-item="Amazon store"><span class="name">Amazon</span><span class="blurb">Haunted Tennessee paperback, in stock</span></a>
+      <a class="store-btn" href="https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ" rel="noopener noreferrer" data-store="Google Play Books" data-item="Google Play Books store"><span class="name">Google Play Books</span><span class="blurb">Haunted Tennessee and Beautiful Tennessee ebooks</span></a>
+      <a class="store-btn" href="https://books.apple.com/us/book/haunted-tennessee/id6841460978" rel="noopener noreferrer" data-store="Apple Books" data-item="Apple Books store"><span class="name">Apple Books</span><span class="blurb">Haunted Tennessee and Beautiful Tennessee ebooks</span></a>
+      <a class="store-btn" href="https://www.lulu.com/search?q=Mojoe+D" rel="noopener noreferrer" data-store="Lulu" data-item="Lulu store"><span class="name">Lulu</span><span class="blurb">Haunted Tennessee and Beautiful Tennessee paperbacks</span></a>
         </div>
       </div>
     </section>
@@ -116,9 +124,18 @@
         <h2 class="section-title" id="books-title">Books</h2>
         <p class="section-lede">Field guides and journals by Mojoe D.</p>
         <div class="books">
-      <a class="book-card" href="https://www.amazon.com/dp/B0HRSXHFL4" rel="noopener noreferrer"><h3>Haunted Tennessee: A Field Guide</h3><p>Famous ghosts, legends, and historic places — paperback</p><span class="where">Amazon</span></a>
-      <a class="book-card" href="https://payhip.com/b/4uiw6" rel="noopener noreferrer"><h3>Beautiful Tennessee</h3><p>Thirty-eight scenic places, west to east — digital guide</p><span class="where">Payhip</span></a>
-      <a class="book-card" href="https://payhip.com/b/0Ovcb" rel="noopener noreferrer"><h3>Cryptid Country Sighting Journal</h3><p>A printable sighting journal</p><span class="where">Payhip</span></a>
+      <a class="book-card" href="https://www.amazon.com/dp/B0HRSXHFL4" rel="noopener noreferrer" data-store="Amazon" data-item="Haunted Tennessee: A Field Guide"><h3>Haunted Tennessee: A Field Guide</h3><p>Famous ghosts, legends, and historic places — paperback</p><span class="where">Amazon</span></a>
+      <a class="book-card" href="https://payhip.com/b/4uiw6" rel="noopener noreferrer" data-store="Payhip" data-item="Beautiful Tennessee"><h3>Beautiful Tennessee</h3><p>Thirty-eight scenic places, west to east — digital guide</p><span class="where">Payhip</span></a>
+      <a class="book-card" href="https://payhip.com/b/0Ovcb" rel="noopener noreferrer" data-store="Payhip" data-item="Cryptid Country Sighting Journal"><h3>Cryptid Country Sighting Journal</h3><p>A printable sighting journal</p><span class="where">Payhip</span></a>
+      <a class="book-card" href="https://www.amazon.com/dp/B0HRT4VZQT" rel="noopener noreferrer" data-store="Amazon" data-item="Haunted Tennessee: Expanded Edition"><h3>Haunted Tennessee: Expanded Edition</h3><p>Famous ghosts, legends, and historic places — hardcover</p><span class="where">Amazon</span></a>
+      <a class="book-card" href="https://www.amazon.com/dp/B0HRT8JLRJ" rel="noopener noreferrer" data-store="Amazon Kindle" data-item="Haunted Tennessee"><h3>Haunted Tennessee</h3><p>Famous ghosts, legends, and historic places — Kindle ebook</p><span class="where">Amazon Kindle</span></a>
+      <a class="book-card" href="https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ" rel="noopener noreferrer" data-store="Google Play Books" data-item="Haunted Tennessee"><h3>Haunted Tennessee</h3><p>Famous ghosts, legends, and historic places — ebook</p><span class="where">Google Play Books</span></a>
+      <a class="book-card" href="https://books.apple.com/us/book/haunted-tennessee/id6841460978" rel="noopener noreferrer" data-store="Apple Books" data-item="Haunted Tennessee"><h3>Haunted Tennessee</h3><p>Famous ghosts, legends, and historic places — ebook</p><span class="where">Apple Books</span></a>
+      <a class="book-card" href="https://www.lulu.com/shop/mojoe-d/haunted-tennessee/paperback/product-rmqn9z4.html" rel="noopener noreferrer" data-store="Lulu" data-item="Haunted Tennessee: A Field Guide"><h3>Haunted Tennessee: A Field Guide</h3><p>Roadside field guide to twenty haunted places — paperback</p><span class="where">Lulu</span></a>
+      <a class="book-card" href="https://www.amazon.com/dp/B0HRT966KX" rel="noopener noreferrer" data-store="Amazon Kindle" data-item="Beautiful Tennessee"><h3>Beautiful Tennessee</h3><p>Thirty-eight scenic places, west to east — Kindle ebook</p><span class="where">Amazon Kindle</span></a>
+      <a class="book-card" href="https://play.google.com/store/books/details?id=R-ctEgAAQBAJ" rel="noopener noreferrer" data-store="Google Play Books" data-item="Beautiful Tennessee"><h3>Beautiful Tennessee</h3><p>Thirty-eight scenic places, west to east — ebook</p><span class="where">Google Play Books</span></a>
+      <a class="book-card" href="https://books.apple.com/us/book/beautiful-tennessee/id6841460235" rel="noopener noreferrer" data-store="Apple Books" data-item="Beautiful Tennessee"><h3>Beautiful Tennessee</h3><p>Thirty-eight scenic places, west to east — ebook</p><span class="where">Apple Books</span></a>
+      <a class="book-card" href="https://www.lulu.com/shop/mojoe-d/beautiful-tennessee/paperback/product-q64rv2v.html" rel="noopener noreferrer" data-store="Lulu" data-item="Beautiful Tennessee: A Field Guide &amp; Reflection Journal"><h3>Beautiful Tennessee: A Field Guide &amp; Reflection Journal</h3><p>Scenic places with reflection pages — paperback</p><span class="where">Lulu</span></a>
         </div>
       </div>
     </section>
@@ -131,17 +148,17 @@
           <p class="section-lede">Live on TeePublic now. Tap a design to shop it.</p>
         </div>
         <div class="grid">
-        <a class="card" href="https://www.teepublic.com/t-shirt/103041959-merry-cryptid" rel="noopener noreferrer"><img src="assets/sweaters/merry-cryptid.webp" width="480" height="639" alt="Ugly Christmas sweater design with Bigfoot in a Santa hat and the words Merry Cryptid" loading="lazy" /><span class="caption">Merry Cryptid</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103042148-mothman-joy-to-the-world" rel="noopener noreferrer"><img src="assets/sweaters/mothman-joy-to-the-world.webp" width="480" height="639" alt="Ugly Christmas sweater design of Mothman with the words Joy to the World" loading="lazy" /><span class="caption">Mothman Joy to the World</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103049607-nessie-the-season" rel="noopener noreferrer"><img src="assets/sweaters/nessie-the-season.webp" width="480" height="639" alt="Ugly Christmas sweater design of the Loch Ness Monster with the words Nessie the Season" loading="lazy" /><span class="caption">Nessie the Season</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103049757-the-bell-witch-is-coming-to-town" rel="noopener noreferrer"><img src="assets/sweaters/the-bell-witch-is-coming-to-town.webp" width="480" height="639" alt="Ugly Christmas sweater design inspired by the Bell Witch, with holiday lettering" loading="lazy" /><span class="caption">The Bell Witch Is Coming to Town</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103049844-greetings-earthlings" rel="noopener noreferrer"><img src="assets/sweaters/greetings-earthlings.webp" width="480" height="639" alt="Ugly Christmas sweater design of a Flatwoods holiday visitor with the words Greetings Earthlings" loading="lazy" /><span class="caption">Greetings Earthlings</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103049904-hyperspace-holidays" rel="noopener noreferrer"><img src="assets/sweaters/hyperspace-holidays.webp" width="480" height="639" alt="Ugly Christmas sweater design of Santa riding a retro rocket with the words Hyperspace Holidays" loading="lazy" /><span class="caption">Hyperspace Holidays</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103049969-holiday-hunt" rel="noopener noreferrer"><img src="assets/sweaters/holiday-hunt.webp" width="480" height="639" alt="Ugly Christmas sweater design with a jackalope, Mothman in a Santa hat, and a chupacabra under three UFOs" loading="lazy" /><span class="caption">Holiday Hunt</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103050045-roll-for-holly" rel="noopener noreferrer"><img src="assets/sweaters/roll-for-holly.webp" width="480" height="639" alt="Ugly Christmas sweater design with holiday dice and the words Roll for Holly" loading="lazy" /><span class="caption">Roll for Holly</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103050126-merry-christmas-final-boss" rel="noopener noreferrer"><img src="assets/sweaters/merry-christmas-final-boss.webp" width="480" height="639" alt="Ugly Christmas sweater design with a festive final-boss scene and the words Merry Christmas Final Boss" loading="lazy" /><span class="caption">Merry Christmas Final Boss</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103050197-critical-hit" rel="noopener noreferrer"><img src="assets/sweaters/critical-hit.webp" width="480" height="639" alt="Ugly Christmas sweater design with a festive critical-hit graphic" loading="lazy" /><span class="caption">Critical Hit</span></a>
-        <a class="card" href="https://www.teepublic.com/t-shirt/103050243-festive-squad" rel="noopener noreferrer"><img src="assets/sweaters/festive-squad.webp" width="480" height="639" alt="Ugly Christmas sweater design of a holiday cryptid squad" loading="lazy" /><span class="caption">Festive Squad</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103041959-merry-cryptid" rel="noopener noreferrer" data-store="TeePublic" data-item="Merry Cryptid"><img src="assets/sweaters/merry-cryptid.webp" width="480" height="639" alt="Ugly Christmas sweater design with Bigfoot in a Santa hat and the words Merry Cryptid" loading="lazy" /><span class="caption">Merry Cryptid</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103042148-mothman-joy-to-the-world" rel="noopener noreferrer" data-store="TeePublic" data-item="Mothman Joy to the World"><img src="assets/sweaters/mothman-joy-to-the-world.webp" width="480" height="639" alt="Ugly Christmas sweater design of Mothman with the words Joy to the World" loading="lazy" /><span class="caption">Mothman Joy to the World</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103049607-nessie-the-season" rel="noopener noreferrer" data-store="TeePublic" data-item="Nessie the Season"><img src="assets/sweaters/nessie-the-season.webp" width="480" height="639" alt="Ugly Christmas sweater design of the Loch Ness Monster with the words Nessie the Season" loading="lazy" /><span class="caption">Nessie the Season</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103049757-the-bell-witch-is-coming-to-town" rel="noopener noreferrer" data-store="TeePublic" data-item="The Bell Witch Is Coming to Town"><img src="assets/sweaters/the-bell-witch-is-coming-to-town.webp" width="480" height="639" alt="Ugly Christmas sweater design inspired by the Bell Witch, with holiday lettering" loading="lazy" /><span class="caption">The Bell Witch Is Coming to Town</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103049844-greetings-earthlings" rel="noopener noreferrer" data-store="TeePublic" data-item="Greetings Earthlings"><img src="assets/sweaters/greetings-earthlings.webp" width="480" height="639" alt="Ugly Christmas sweater design of a Flatwoods holiday visitor with the words Greetings Earthlings" loading="lazy" /><span class="caption">Greetings Earthlings</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103049904-hyperspace-holidays" rel="noopener noreferrer" data-store="TeePublic" data-item="Hyperspace Holidays"><img src="assets/sweaters/hyperspace-holidays.webp" width="480" height="639" alt="Ugly Christmas sweater design of Santa riding a retro rocket with the words Hyperspace Holidays" loading="lazy" /><span class="caption">Hyperspace Holidays</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103049969-holiday-hunt" rel="noopener noreferrer" data-store="TeePublic" data-item="Holiday Hunt"><img src="assets/sweaters/holiday-hunt.webp" width="480" height="639" alt="Ugly Christmas sweater design with a jackalope, Mothman in a Santa hat, and a chupacabra under three UFOs" loading="lazy" /><span class="caption">Holiday Hunt</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103050045-roll-for-holly" rel="noopener noreferrer" data-store="TeePublic" data-item="Roll for Holly"><img src="assets/sweaters/roll-for-holly.webp" width="480" height="639" alt="Ugly Christmas sweater design with holiday dice and the words Roll for Holly" loading="lazy" /><span class="caption">Roll for Holly</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103050126-merry-christmas-final-boss" rel="noopener noreferrer" data-store="TeePublic" data-item="Merry Christmas Final Boss"><img src="assets/sweaters/merry-christmas-final-boss.webp" width="480" height="639" alt="Ugly Christmas sweater design with a festive final-boss scene and the words Merry Christmas Final Boss" loading="lazy" /><span class="caption">Merry Christmas Final Boss</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103050197-critical-hit" rel="noopener noreferrer" data-store="TeePublic" data-item="Critical Hit"><img src="assets/sweaters/critical-hit.webp" width="480" height="639" alt="Ugly Christmas sweater design with a festive critical-hit graphic" loading="lazy" /><span class="caption">Critical Hit</span></a>
+        <a class="card" href="https://www.teepublic.com/t-shirt/103050243-festive-squad" rel="noopener noreferrer" data-store="TeePublic" data-item="Festive Squad"><img src="assets/sweaters/festive-squad.webp" width="480" height="639" alt="Ugly Christmas sweater design of a holiday cryptid squad" loading="lazy" /><span class="caption">Festive Squad</span></a>
         </div>
       <p class="more-note">More Christmas sweaters are on the way — 7 designs still heading to the shop.</p>
       </div>

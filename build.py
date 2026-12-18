@@ -27,6 +27,8 @@ def gtag_snippet() -> str:
     gtag('js', new Date());
     gtag('config', '{mid}');
   </script>
+  <!-- Outbound store/product click tracking -->
+  <script src="/assets/outbound-clicks.js" defer></script>
 """
 
 
@@ -47,14 +49,14 @@ def build_index(stores, sweaters) -> str:
     store_btns = []
     for s in stores["stores"]:
         store_btns.append(
-            f'      <a class="store-btn" href="{esc(s["url"])}" rel="noopener noreferrer">'
+            f'      <a class="store-btn" href="{esc(s["url"])}" rel="noopener noreferrer" data-store="{esc(s["name"])}" data-item="{esc(s["name"])} store">'
             f'<span class="name">{esc(s["name"])}</span>'
             f'<span class="blurb">{esc(s["blurb"])}</span></a>'
         )
     book_cards = []
     for b in stores["books"]:
         book_cards.append(
-            "      <a class=\"book-card\" href=\"{url}\" rel=\"noopener noreferrer\">"
+            "      <a class=\"book-card\" href=\"{url}\" rel=\"noopener noreferrer\" data-store=\"{where}\" data-item=\"{title}\">"
             "<h3>{title}</h3><p>{blurb}</p>"
             "<span class=\"where\">{where}</span></a>".format(
                 url=esc(b["url"]),
@@ -70,7 +72,7 @@ def build_index(stores, sweaters) -> str:
         url = f"https://www.teepublic.com/t-shirt/{d['slug']}"
         img = f"assets/sweaters/{d['id']}.webp"
         cards.append(
-            "        <a class=\"card\" href=\"{url}\" rel=\"noopener noreferrer\">"
+            "        <a class=\"card\" href=\"{url}\" rel=\"noopener noreferrer\" data-store=\"TeePublic\" data-item=\"{title}\">"
             "<img src=\"{img}\" width=\"480\" height=\"639\" alt=\"{alt}\" loading=\"lazy\" />"
             "<span class=\"caption\">{title}</span></a>".format(
                 url=esc(url),
@@ -226,6 +228,10 @@ def build_index(stores, sweaters) -> str:
 
 
 def build_404() -> str:
+    # GitHub Pages serves this file (HTTP 404) for every unknown path.
+    # 1. /go/<slug>  -> hand off to the tracked redirector (/go/go.js).
+    # 2. /product/<id>[/...] -> old Printify product URLs on the apex domain
+    #    (e.g. from a Pinterest pin) -> same product on shop.mojoecreations.com.
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -233,20 +239,75 @@ def build_404() -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page not found | Mojoe Creations</title>
   <meta name="robots" content="noindex" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/styles.css" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="holiday.css?v=2" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/holiday.css?v=2" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <script>
+    (function () {{
+      var path = window.location.pathname;
+      if (/^\/go\/[a-z0-9][a-z0-9-]*\/?$/i.test(path)) {{
+        window.__MC_GO_PAGE = true;
+        var s = document.createElement('script');
+        s.src = '/go/go.js';
+        document.head.appendChild(s);
+        return;
+      }}
+      var m = path.match(/^\/product(?:\/(\\d+)(\/[^?#]*)?)?\/?$/i);
+      if (m) {{
+        var dest = m[1]
+          ? 'https://shop.mojoecreations.com/product/' + m[1] + (m[2] || '')
+          : 'https://shop.mojoecreations.com/';
+        if (window.location.search) dest += window.location.search;
+        window.__MC_REDIRECT = dest;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function () {{ window.dataLayer.push(arguments); }};
+        var done = false;
+        var leave = function () {{ if (!done) {{ done = true; window.location.replace(dest); }} }};
+        try {{
+          window.gtag('event', 'shop_product_redirect', {{
+            item: m[1] || '(shop home)',
+            store: 'Merch Shop (Printify)',
+            destination_url: dest,
+            page_path: path,
+            transport_type: 'beacon',
+            event_callback: leave
+          }});
+        }} catch (e) {{}}
+        window.setTimeout(leave, 400);
+      }}
+    }})();
+  </script>
 {gtag_snippet()}</head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <img class="logo" src="assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" />
-      <h1 class="tag">That page is not here</h1>
-      <p class="intro">The link may be old. Head back to the Mojoe Creations home page to find the shops.</p>
-      <p class="byline"><a href="./" style="color:var(--navy);font-weight:700">Back to Mojoe Creations</a></p>
+      <img class="logo" src="/assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" />
+      <div id="nf-default">
+        <h1 class="tag">That page is not here</h1>
+        <p class="intro">The link may be old. Head back to the Mojoe Creations home page to find the shops.</p>
+        <p class="byline"><a href="/" style="color:var(--navy);font-weight:700">Back to Mojoe Creations</a></p>
+      </div>
+      <div id="go-redirect" hidden>
+        <h1 class="tag" id="go-status">Opening the shop&hellip;</h1>
+        <p class="byline"><a id="go-link" href="https://mojoecreations.com/" style="color:var(--navy);font-weight:700">Continue to Mojoe Creations</a></p>
+      </div>
     </div>
   </header>
+  <script>
+    (function () {{
+      var dest = window.__MC_REDIRECT;
+      if (!dest && !window.__MC_GO_PAGE) return;
+      document.getElementById('nf-default').hidden = true;
+      document.getElementById('go-redirect').hidden = false;
+      if (dest) {{
+        document.getElementById('go-status').textContent = 'Taking you to the merch shop\\u2026';
+        var a = document.getElementById('go-link');
+        a.href = dest;
+        a.textContent = 'Continue to the merch shop';
+      }}
+    }})();
+  </script>
 </body>
 </html>
 """

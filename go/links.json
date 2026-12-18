@@ -1,0 +1,450 @@
+{
+  "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
+  "updated": "2026-12-17",
+  "allowed_hosts": [
+    "teepublic.com",
+    "shop.mojoecreations.com",
+    "mojoecreations.gumroad.com",
+    "payhip.com",
+    "play.google.com",
+    "books.apple.com",
+    "amazon.com",
+    "lulu.com",
+    "mojoecreations.printful.me",
+    "mojoecreations.com"
+  ],
+  "links": {
+    "home": {
+      "item": "Mojoe Creations home",
+      "store": "Mojoe Creations home",
+      "url": "https://mojoecreations.com/",
+      "group": "stores"
+    },
+    "store-teepublic": {
+      "item": "TeePublic",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/user/mojoe-creations",
+      "group": "stores"
+    },
+    "store-printify": {
+      "item": "Merch Shop (Printify)",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/",
+      "group": "stores"
+    },
+    "store-shop": {
+      "item": "Merch Shop (Printify)",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/",
+      "group": "stores"
+    },
+    "store-printful": {
+      "item": "Printful Shop",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/",
+      "group": "stores"
+    },
+    "store-gumroad": {
+      "item": "Gumroad",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/",
+      "group": "stores"
+    },
+    "store-payhip": {
+      "item": "Payhip",
+      "store": "Payhip",
+      "url": "https://payhip.com/mojoecreations",
+      "group": "stores"
+    },
+    "store-amazon": {
+      "item": "Haunted Tennessee paperback (Amazon)",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HRSXHFL4",
+      "group": "stores"
+    },
+    "store-google-play": {
+      "item": "Haunted Tennessee ebook (Google Play Books)",
+      "store": "Google Play Books",
+      "url": "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ",
+      "group": "stores"
+    },
+    "store-apple-books": {
+      "item": "Haunted Tennessee ebook (Apple Books)",
+      "store": "Apple Books",
+      "url": "https://books.apple.com/us/book/haunted-tennessee/id6841460978",
+      "group": "stores"
+    },
+    "store-lulu": {
+      "item": "Mojoe D books on Lulu",
+      "store": "Lulu",
+      "url": "https://www.lulu.com/search?q=Mojoe+D",
+      "group": "stores"
+    },
+    "ridge-walker": {
+      "item": "Ridge Walker printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/ujtif",
+      "group": "ridge-walker"
+    },
+    "ridge-walker-gumroad": {
+      "item": "Ridge Walker printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/ujtif",
+      "group": "ridge-walker"
+    },
+    "ridge-walker-printify": {
+      "item": "Ridge Walker physical matte poster",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35926005/ridge-walker-tennessee-bigfoot-travel-poster",
+      "group": "ridge-walker"
+    },
+    "ridge-walker-teepublic": {
+      "item": "Ridge Walker Tennessee poster",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/poster-and-art/103446288-ridge-walker-tennessee-poster",
+      "group": "ridge-walker"
+    },
+    "ridge-walker-shirt-teepublic": {
+      "item": "Ridge Walker T-shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103007844-ridge-walker",
+      "group": "ridge-walker"
+    },
+    "bell-witch": {
+      "item": "The Bell Witch printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/untxne",
+      "group": "bell-witch"
+    },
+    "bell-witch-gumroad": {
+      "item": "The Bell Witch printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/untxne",
+      "group": "bell-witch"
+    },
+    "bell-witch-printify": {
+      "item": "The Bell Witch physical matte poster",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35925854/the-bell-witch-adams-tennessee-legend-poster",
+      "group": "bell-witch"
+    },
+    "bell-witch-shirt-teepublic": {
+      "item": "The Bell Witch T-shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103008041-the-bell-witch",
+      "group": "bell-witch"
+    },
+    "chapel-hill-lights": {
+      "item": "The Chapel Hill Lights printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/fknlvi",
+      "group": "chapel-hill-lights"
+    },
+    "chapel-hill-lights-gumroad": {
+      "item": "The Chapel Hill Lights printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/fknlvi",
+      "group": "chapel-hill-lights"
+    },
+    "chapel-hill-lights-printify": {
+      "item": "The Chapel Hill Lights physical matte poster",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35926119/the-chapel-hill-lights-tennessee-ghost-light-poster",
+      "group": "chapel-hill-lights"
+    },
+    "back-roads": {
+      "item": "Tennessee Back Roads printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/wuospq",
+      "group": "back-roads"
+    },
+    "back-roads-gumroad": {
+      "item": "Tennessee Back Roads printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/wuospq",
+      "group": "back-roads"
+    },
+    "back-roads-printify": {
+      "item": "Tennessee Back Roads physical matte poster",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35926087/tennessee-back-roads-golden-hour-travel-poster",
+      "group": "back-roads"
+    },
+    "fog-two-lane": {
+      "item": "Fog on the Two-Lane printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/fjhpzm",
+      "group": "fog-two-lane"
+    },
+    "fog-two-lane-gumroad": {
+      "item": "Fog on the Two-Lane printable poster",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/fjhpzm",
+      "group": "fog-two-lane"
+    },
+    "fog-two-lane-printify": {
+      "item": "Fog on the Two-Lane physical matte poster",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35926161/fog-on-the-two-lane-tennessee-back-country-poster",
+      "group": "fog-two-lane"
+    },
+    "field-prints-bundle": {
+      "item": "Tennessee Field Prints - 5 Vintage Digital Posters",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/kcvexy",
+      "group": "bundles"
+    },
+    "cryptid-journal": {
+      "item": "Cryptid Country Sighting Journal",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/0Ovcb",
+      "group": "cryptid-journal"
+    },
+    "cryptid-journal-payhip": {
+      "item": "Cryptid Country Sighting Journal",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/0Ovcb",
+      "group": "cryptid-journal"
+    },
+    "cryptid-journal-gumroad": {
+      "item": "Cryptid Country Sighting Journal",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/yedis",
+      "group": "cryptid-journal"
+    },
+    "adopt-a-mimic": {
+      "item": "Adopt a Mimic",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35482634/adopt-a-mimic",
+      "group": "adopt-a-mimic"
+    },
+    "adopt-a-mimic-printify": {
+      "item": "Adopt a Mimic",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35482634/adopt-a-mimic",
+      "group": "adopt-a-mimic"
+    },
+    "adopt-a-mimic-teepublic": {
+      "item": "Adopt a Mimic",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101974984-adopt-a-mimic-house-trained-eats-burglars",
+      "group": "adopt-a-mimic"
+    },
+    "adopt-a-mimic-printful": {
+      "item": "Adopt a Mimic RPG Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/adopt-a-mimic-rpg-tee",
+      "group": "adopt-a-mimic"
+    },
+    "light-up-the-dark": {
+      "item": "Light Up the Dark goblin shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102582871-light-up-the-dark",
+      "group": "light-up-the-dark"
+    },
+    "light-up-the-dark-teepublic": {
+      "item": "Light Up the Dark goblin shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102582871-light-up-the-dark",
+      "group": "light-up-the-dark"
+    },
+    "light-up-the-dark-printify": {
+      "item": "Light Up the Dark goblin shirt",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35099333/light-up-the-dark",
+      "group": "light-up-the-dark"
+    },
+    "adapt-to-change": {
+      "item": "Intelligence Is the Ability to Adapt to Change",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008682-intelligence-is-the-ability-to-adapt-to-change",
+      "group": "adapt-to-change"
+    },
+    "adapt-to-change-teepublic": {
+      "item": "Intelligence Is the Ability to Adapt to Change",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008682-intelligence-is-the-ability-to-adapt-to-change",
+      "group": "adapt-to-change"
+    },
+    "give-yourself-time": {
+      "item": "Give Yourself Time",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008473-give-yourself-time",
+      "group": "give-yourself-time"
+    },
+    "give-yourself-time-teepublic": {
+      "item": "Give Yourself Time",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008473-give-yourself-time",
+      "group": "give-yourself-time"
+    },
+    "chaotic-stupid": {
+      "item": "Chaotic Stupid Alignment",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583340-chaotic-stupid-alignment",
+      "group": "chaotic-stupid"
+    },
+    "chaotic-stupid-teepublic": {
+      "item": "Chaotic Stupid Alignment",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583340-chaotic-stupid-alignment",
+      "group": "chaotic-stupid"
+    },
+    "skunk-ape": {
+      "item": "Florida Skunk Ape Everglades Field Unit",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101928955-florida-skunk-ape-everglades-field-unit",
+      "group": "skunk-ape"
+    },
+    "skunk-ape-teepublic": {
+      "item": "Florida Skunk Ape Everglades Field Unit",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101928955-florida-skunk-ape-everglades-field-unit",
+      "group": "skunk-ape"
+    },
+    "skunk-ape-printify": {
+      "item": "Florida Skunk Ape Everglades Field Unit",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35482680/florida-skunk-ape-everglades-field-unit",
+      "group": "skunk-ape"
+    },
+    "skunk-ape-printful": {
+      "item": "Florida Skunk Ape Cryptid Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/florida-skunk-ape-cryptid-tee",
+      "group": "skunk-ape"
+    },
+    "im-a-trucker": {
+      "item": "I'm a Trucker We've Seen It All",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102204170-im-a-trucker-weve-seen-it-all",
+      "group": "im-a-trucker"
+    },
+    "im-a-trucker-teepublic": {
+      "item": "I'm a Trucker We've Seen It All",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102204170-im-a-trucker-weve-seen-it-all",
+      "group": "im-a-trucker"
+    },
+    "im-a-trucker-printify": {
+      "item": "I'm a Trucker We've Seen It All",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35482413/im-a-trucker-weve-seen-it-all-t-shirt-bigfoot-trucker-gift-by-mojoe-d",
+      "group": "im-a-trucker"
+    },
+    "im-a-trucker-printful": {
+      "item": "I'm a Trucker Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/im-a-trucker-tee",
+      "group": "im-a-trucker"
+    },
+    "merry-cryptid": {
+      "item": "Merry Cryptid ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103041959-merry-cryptid",
+      "group": "merry-cryptid"
+    },
+    "merry-cryptid-teepublic": {
+      "item": "Merry Cryptid ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103041959-merry-cryptid",
+      "group": "merry-cryptid"
+    },
+    "merry-cryptid-printify": {
+      "item": "Merry Cryptid",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35516885/merry-cryptid",
+      "group": "merry-cryptid"
+    },
+    "haunted-tennessee": {
+      "item": "Haunted Tennessee paperback",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HRSXHFL4",
+      "group": "haunted-tennessee"
+    },
+    "haunted-tennessee-amazon": {
+      "item": "Haunted Tennessee paperback",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HRSXHFL4",
+      "group": "haunted-tennessee"
+    },
+    "haunted-tennessee-hardcover-amazon": {
+      "item": "Haunted Tennessee Expanded Edition hardcover",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HRT4VZQT",
+      "group": "haunted-tennessee"
+    },
+    "haunted-tennessee-kindle": {
+      "item": "Haunted Tennessee Kindle ebook",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HRT8JLRJ",
+      "group": "haunted-tennessee"
+    },
+    "haunted-tennessee-google-play": {
+      "item": "Haunted Tennessee ebook",
+      "store": "Google Play Books",
+      "url": "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ",
+      "group": "haunted-tennessee"
+    },
+    "haunted-tennessee-apple": {
+      "item": "Haunted Tennessee ebook",
+      "store": "Apple Books",
+      "url": "https://books.apple.com/us/book/haunted-tennessee/id6841460978",
+      "group": "haunted-tennessee"
+    },
+    "haunted-tennessee-lulu": {
+      "item": "Haunted Tennessee paperback",
+      "store": "Lulu",
+      "url": "https://www.lulu.com/shop/mojoe-d/haunted-tennessee/paperback/product-rmqn9z4.html",
+      "group": "haunted-tennessee"
+    },
+    "haunted-tennessee-gumroad": {
+      "item": "Haunted Tennessee: A Field Guide (printable PDF)",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/lwmhuu",
+      "group": "haunted-tennessee"
+    },
+    "beautiful-tennessee": {
+      "item": "Beautiful Tennessee digital guide",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/4uiw6",
+      "group": "beautiful-tennessee"
+    },
+    "beautiful-tennessee-payhip": {
+      "item": "Beautiful Tennessee digital guide",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/4uiw6",
+      "group": "beautiful-tennessee"
+    },
+    "beautiful-tennessee-kindle": {
+      "item": "Beautiful Tennessee Kindle ebook",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0HRT966KX",
+      "group": "beautiful-tennessee"
+    },
+    "beautiful-tennessee-google-play": {
+      "item": "Beautiful Tennessee ebook",
+      "store": "Google Play Books",
+      "url": "https://play.google.com/store/books/details?id=R-ctEgAAQBAJ",
+      "group": "beautiful-tennessee"
+    },
+    "beautiful-tennessee-apple": {
+      "item": "Beautiful Tennessee ebook",
+      "store": "Apple Books",
+      "url": "https://books.apple.com/us/book/beautiful-tennessee/id6841460235",
+      "group": "beautiful-tennessee"
+    },
+    "beautiful-tennessee-lulu": {
+      "item": "Beautiful Tennessee paperback",
+      "store": "Lulu",
+      "url": "https://www.lulu.com/shop/mojoe-d/beautiful-tennessee/paperback/product-q64rv2v.html",
+      "group": "beautiful-tennessee"
+    },
+    "beautiful-tennessee-gumroad": {
+      "item": "Beautiful Tennessee Expanded Edition printable PDF",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/isqfkz",
+      "group": "beautiful-tennessee"
+    }
+  }
+}

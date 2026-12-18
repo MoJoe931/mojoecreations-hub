@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "notes": "Only include live store or product URLs. Never substitute a hub URL for a product page. Printify button uses https://shop.mojoecreations.com/.",
+  "updated": "2026-12-17",
+  "notes": "Only include live store or product URLs. Never substitute a hub URL for a product page. Printify button uses https://shop.mojoecreations.com/. Google Play Books and Apple Books have no author page, so their store buttons open the Haunted Tennessee ebook; Beautiful Tennessee is in the Books section. Lulu button opens the Lulu search listing both Mojoe D paperbacks.",
   "stores": [
     {
       "id": "teepublic",
@@ -11,9 +11,17 @@
       "kind": "store"
     },
     {
+      "id": "printful",
+      "name": "Printful Shop",
+      "blurb": "Direct Bella+Canvas tees & winter sweaters",
+      "url": "https://mojoecreations.printful.me",
+      "verified": "200, title Mojoe Creations, 23 products listed Dec 17 2026",
+      "kind": "store"
+    },
+    {
       "id": "printify",
       "name": "Merch Shop",
-      "blurb": "Printify Pop-Up \u2014 more apparel and merch",
+      "blurb": "Printify Pop-Up — more apparel and merch",
       "url": "https://shop.mojoecreations.com/",
       "verified": "200, https://shop.mojoecreations.com/ serves the Printify store as of Dec 4 3:35 PM ET",
       "kind": "store"
@@ -41,20 +49,44 @@
       "url": "https://www.amazon.com/dp/B0HRSXHFL4",
       "verified": "200, In Stock, paperback of Haunted Tennessee: A Field Guide",
       "kind": "store"
+    },
+    {
+      "id": "google-play",
+      "name": "Google Play Books",
+      "blurb": "Haunted Tennessee and Beautiful Tennessee ebooks",
+      "url": "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ",
+      "verified": "200, Haunted Tennessee by Mojoe D, $6.99, Dec 17 2026",
+      "kind": "store"
+    },
+    {
+      "id": "apple-books",
+      "name": "Apple Books",
+      "blurb": "Haunted Tennessee and Beautiful Tennessee ebooks",
+      "url": "https://books.apple.com/us/book/haunted-tennessee/id6841460978",
+      "verified": "200, Haunted Tennessee by Mojoe D, $6.99, Dec 17 2026",
+      "kind": "store"
+    },
+    {
+      "id": "lulu",
+      "name": "Lulu",
+      "blurb": "Haunted Tennessee and Beautiful Tennessee paperbacks",
+      "url": "https://www.lulu.com/search?q=Mojoe+D",
+      "verified": "200, Lulu search lists both Mojoe D paperbacks at $12.99, Dec 17 2026",
+      "kind": "store"
     }
   ],
   "books": [
     {
       "id": "haunted-tennessee-paperback",
       "title": "Haunted Tennessee: A Field Guide",
-      "blurb": "Famous ghosts, legends, and historic places \u2014 paperback",
+      "blurb": "Famous ghosts, legends, and historic places — paperback",
       "url": "https://www.amazon.com/dp/B0HRSXHFL4",
       "where": "Amazon"
     },
     {
       "id": "beautiful-tennessee-digital",
       "title": "Beautiful Tennessee",
-      "blurb": "Thirty-eight scenic places, west to east \u2014 digital guide",
+      "blurb": "Thirty-eight scenic places, west to east — digital guide",
       "url": "https://payhip.com/b/4uiw6",
       "where": "Payhip"
     },
@@ -64,6 +96,69 @@
       "blurb": "A printable sighting journal",
       "url": "https://payhip.com/b/0Ovcb",
       "where": "Payhip"
+    },
+    {
+      "id": "haunted-tennessee-hardcover",
+      "title": "Haunted Tennessee: Expanded Edition",
+      "blurb": "Famous ghosts, legends, and historic places — hardcover",
+      "url": "https://www.amazon.com/dp/B0HRT4VZQT",
+      "where": "Amazon"
+    },
+    {
+      "id": "haunted-tennessee-kindle",
+      "title": "Haunted Tennessee",
+      "blurb": "Famous ghosts, legends, and historic places — Kindle ebook",
+      "url": "https://www.amazon.com/dp/B0HRT8JLRJ",
+      "where": "Amazon Kindle"
+    },
+    {
+      "id": "haunted-tennessee-google-play",
+      "title": "Haunted Tennessee",
+      "blurb": "Famous ghosts, legends, and historic places — ebook",
+      "url": "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ",
+      "where": "Google Play Books"
+    },
+    {
+      "id": "haunted-tennessee-apple",
+      "title": "Haunted Tennessee",
+      "blurb": "Famous ghosts, legends, and historic places — ebook",
+      "url": "https://books.apple.com/us/book/haunted-tennessee/id6841460978",
+      "where": "Apple Books"
+    },
+    {
+      "id": "haunted-tennessee-lulu",
+      "title": "Haunted Tennessee: A Field Guide",
+      "blurb": "Roadside field guide to twenty haunted places — paperback",
+      "url": "https://www.lulu.com/shop/mojoe-d/haunted-tennessee/paperback/product-rmqn9z4.html",
+      "where": "Lulu"
+    },
+    {
+      "id": "beautiful-tennessee-kindle",
+      "title": "Beautiful Tennessee",
+      "blurb": "Thirty-eight scenic places, west to east — Kindle ebook",
+      "url": "https://www.amazon.com/dp/B0HRT966KX",
+      "where": "Amazon Kindle"
+    },
+    {
+      "id": "beautiful-tennessee-google-play",
+      "title": "Beautiful Tennessee",
+      "blurb": "Thirty-eight scenic places, west to east — ebook",
+      "url": "https://play.google.com/store/books/details?id=R-ctEgAAQBAJ",
+      "where": "Google Play Books"
+    },
+    {
+      "id": "beautiful-tennessee-apple",
+      "title": "Beautiful Tennessee",
+      "blurb": "Thirty-eight scenic places, west to east — ebook",
+      "url": "https://books.apple.com/us/book/beautiful-tennessee/id6841460235",
+      "where": "Apple Books"
+    },
+    {
+      "id": "beautiful-tennessee-lulu",
+      "title": "Beautiful Tennessee: A Field Guide & Reflection Journal",
+      "blurb": "Scenic places with reflection pages — paperback",
+      "url": "https://www.lulu.com/shop/mojoe-d/beautiful-tennessee/paperback/product-q64rv2v.html",
+      "where": "Lulu"
     }
   ],
   "social": [
@@ -88,16 +183,8 @@
   ],
   "excluded": [
     {
-      "name": "Lulu",
-      "reason": "No live public shop or product URL found in the workspace; listing files are prep only."
-    },
-    {
       "name": "Barnes & Noble",
       "reason": "A Haunted Tennessee product URL exists but was previously sold out; not re-verified as buyable."
-    },
-    {
-      "name": "Amazon hardcover (B0HRT4VZQT)",
-      "reason": "Could not re-verify the live product page (bot block). Add later if confirmed in stock."
     },
     {
       "name": "Facebook, Instagram, TikTok",
