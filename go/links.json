@@ -1,6 +1,6 @@
 {
   "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "allowed_hosts": [
     "teepublic.com",
     "shop.mojoecreations.com",
@@ -445,6 +445,36 @@
       "store": "Gumroad",
       "url": "https://mojoecreations.gumroad.com/l/isqfkz",
       "group": "beautiful-tennessee"
+    },
+    "deep-space-cartography-printful": {
+      "item": "Deep-Space Cartography: Here Be Black Holes and Uncharted Wormholes",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/deep-space-cartography-here-be-black-holes-and-uncharted-wormholes",
+      "group": "shirts"
+    },
+    "life-patch-notes-2026-teepublic": {
+      "item": "Life Patch Notes 2026",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583365-life-patch-notes-2026",
+      "group": "shirts"
+    },
+    "bell-witch-ugly-sweater-printful": {
+      "item": "Bell Witch Ugly Sweater Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/bell-witch-ugly-sweater-tee",
+      "group": "shirts"
+    },
+    "tabletop-rules-lawyer-teepublic": {
+      "item": "Tabletop Rules Lawyer I'm The Man",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102245288-tabletop-rules-lawyer-im-the-man",
+      "group": "shirts"
+    },
+    "galactic-hoa-dyson-sphere-printful": {
+      "item": "Galactic HOA - Dyson Sphere Violation Notice Tee",
+      "store": "Printful Shop",
+      "url": "https://mojoecreations.printful.me/product/galactic-hoa-dyson-sphere-violation-notice-tee",
+      "group": "shirts"
     }
   }
 }
