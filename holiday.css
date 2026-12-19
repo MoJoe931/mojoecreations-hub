@@ -55,13 +55,17 @@ body::before {
 a { color: var(--hol-gold); }
 a:hover, a:focus-visible { color: #fff4d6; }
 
-/* Logo: sits in its own warm-cream plaque; round its corners and
-   give it a gold rim so it reads as an intentional card. */
+/* Logo: transparent gear emblem sits directly on the dark backdrop
+   (no plaque box); a soft warm glow lifts the dark gear teeth. */
 .logo {
-  border-radius: 1.6rem;
-  border: 3px solid var(--hol-gold-deep);
-  box-shadow: 0 0 0 1px rgba(255, 244, 214, 0.35), 0 10px 34px rgba(0, 0, 0, 0.45), 0 0 40px rgba(226, 197, 138, 0.22);
-  background: var(--hol-cream);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  filter:
+    drop-shadow(0 0 1.5px rgba(240, 220, 168, 0.55))
+    drop-shadow(0 0 10px rgba(240, 220, 168, 0.38))
+    drop-shadow(0 8px 18px rgba(0, 0, 0, 0.55));
 }
 
 /* Hero and section text: crisp snow-white on the dark backdrop. */

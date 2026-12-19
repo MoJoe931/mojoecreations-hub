@@ -189,10 +189,10 @@ def build_index(stores, sweaters, seo=None) -> str:
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
   <link rel="stylesheet" href="collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="holiday.css?v=2" />
+  <link rel="stylesheet" href="holiday.css?v=3" />
   <link rel="stylesheet" href="free.css?v=1" />
 
   <script type="application/ld+json">
@@ -207,7 +207,7 @@ def build_index(stores, sweaters, seo=None) -> str:
   <header class="hero">
     <div class="wrap">
       <img class="logo" src="assets/logo.webp?v=3" width="763" height="630" alt="Mojoe Creations" />
-      <h1 class="tag">Mojoe Creations</h1>
+      <h1 class="tag sr-only">Mojoe Creations</h1>
       <p class="intro">Art and designs from a Tennessee truck driver. Cryptid and paranormal tees, retro gaming humor, Tennessee field guides, and ugly Christmas sweaters — all in one place.</p>
       <p class="byline">Made by <strong>Mojoe D</strong></p>
       <hr class="rule" />
@@ -285,9 +285,9 @@ def build_404() -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page not found | Mojoe Creations</title>
   <meta name="robots" content="noindex" />
-  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=2" />
+  <link rel="stylesheet" href="/holiday.css?v=3" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <script>
     (function () {{
@@ -587,10 +587,10 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
   <link rel="stylesheet" href="/collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=2" />
+  <link rel="stylesheet" href="/holiday.css?v=3" />
   <link rel="stylesheet" href="/free.css?v=1" />
 
   <script type="application/ld+json">
@@ -757,10 +757,10 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
   <link rel="stylesheet" href="/collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=2" />
+  <link rel="stylesheet" href="/holiday.css?v=3" />
   <link rel="stylesheet" href="/free.css?v=1" />
 
   <script type="application/ld+json">
