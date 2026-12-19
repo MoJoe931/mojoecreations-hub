@@ -72,7 +72,10 @@ a:hover, a:focus-visible { color: var(--holly); }
 }
 
 .logo {
-  width: min(100%, 28rem);
+  width: auto;
+  height: auto;
+  max-width: min(100%, 19rem);
+  max-height: 15.5rem;
   margin: 0 auto 1rem;
 }
 

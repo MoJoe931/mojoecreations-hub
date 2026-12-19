@@ -117,7 +117,7 @@ def build_index(stores, sweaters, seo=None) -> str:
                 "url": f"{SITE}/",
                 "email": "hellomojoe@mojoecreations.com",
                 "founder": {"@type": "Person", "name": "Mojoe D"},
-                "logo": f"{SITE}/assets/logo.webp",
+                "logo": f"{SITE}/assets/logo.webp?v=3",
                 "sameAs": same_as,
             },
             {
@@ -189,8 +189,8 @@ def build_index(stores, sweaters, seo=None) -> str:
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="collections.css?v=1" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="holiday.css?v=2" />
   <link rel="stylesheet" href="free.css?v=1" />
@@ -206,7 +206,7 @@ def build_index(stores, sweaters, seo=None) -> str:
 
   <header class="hero">
     <div class="wrap">
-      <img class="logo" src="assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" />
+      <img class="logo" src="assets/logo.webp?v=3" width="763" height="630" alt="Mojoe Creations" />
       <h1 class="tag">Mojoe Creations</h1>
       <p class="intro">Art and designs from a Tennessee truck driver. Cryptid and paranormal tees, retro gaming humor, Tennessee field guides, and ugly Christmas sweaters — all in one place.</p>
       <p class="byline">Made by <strong>Mojoe D</strong></p>
@@ -285,7 +285,7 @@ def build_404() -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page not found | Mojoe Creations</title>
   <meta name="robots" content="noindex" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=2" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
@@ -328,7 +328,7 @@ def build_404() -> str:
 <body>
   <header class="hero">
     <div class="wrap">
-      <img class="logo" src="/assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" />
+      <img class="logo" src="/assets/logo.webp?v=3" width="763" height="630" alt="Mojoe Creations" />
       <div id="nf-default">
         <h1 class="tag">That page is not here</h1>
         <p class="intro">The link may be old. Head back to the Mojoe Creations home page to find the shops.</p>
@@ -523,7 +523,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
             "@id": f"{SITE}/#organization",
             "name": "Mojoe Creations",
             "url": f"{SITE}/",
-            "logo": f"{SITE}/assets/logo.webp",
+            "logo": f"{SITE}/assets/logo.webp?v=3",
         },
         {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": "Mojoe Creations"},
         {
@@ -587,8 +587,8 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/styles.css" />
-  <link rel="stylesheet" href="/collections.css?v=1" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=2" />
   <link rel="stylesheet" href="/free.css?v=1" />
@@ -604,7 +604,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
 
   <header class="hero coll-hero">
     <div class="wrap">
-      <a class="logo-link" href="/" aria-label="Mojoe Creations home"><img class="logo" src="/assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" /></a>
+      <a class="logo-link" href="/" aria-label="Mojoe Creations home"><img class="logo" src="/assets/logo.webp?v=3" width="763" height="630" alt="Mojoe Creations" /></a>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <span>{esc(c['nav'])}</span></nav>
       <h1 class="tag">{esc(c['h1'])}</h1>
       <p class="intro">{esc(c['intro'])}</p>
@@ -757,8 +757,8 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/styles.css" />
-  <link rel="stylesheet" href="/collections.css?v=1" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=2" />
   <link rel="stylesheet" href="/free.css?v=1" />
@@ -773,7 +773,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
 
   <header class="hero coll-hero free-hero">
     <div class="wrap">
-      <a class="logo-link" href="/" aria-label="Mojoe Creations home"><img class="logo" src="/assets/logo.webp" width="1400" height="478" alt="Mojoe Creations" /></a>
+      <a class="logo-link" href="/" aria-label="Mojoe Creations home"><img class="logo" src="/assets/logo.webp?v=3" width="763" height="630" alt="Mojoe Creations" /></a>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <span>Free Stuff</span></nav>
       <span class="free-pill">Free downloads</span>
       <h1 class="tag">Free Stuff from Mojoe Creations</h1>

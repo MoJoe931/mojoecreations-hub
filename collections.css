@@ -2,7 +2,7 @@
    Uses the same palette variables as styles.css; holiday.css still themes the page. */
 
 .logo-link { display: inline-block; }
-.coll-hero .logo { max-width: 320px; margin: 0 auto; }
+.coll-hero .logo { max-width: min(100%, 17.5rem); max-height: 14.5rem; margin: 0 auto; }
 .crumbs { margin: 0.6rem 0 0.2rem; font-size: 0.95rem; }
 .crumbs a { font-weight: 650; }
 .coll-hero h1.tag { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.2; }
