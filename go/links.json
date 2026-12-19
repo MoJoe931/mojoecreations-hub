@@ -1,6 +1,6 @@
 {
   "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "allowed_hosts": [
     "teepublic.com",
     "shop.mojoecreations.com",
@@ -11,7 +11,8 @@
     "amazon.com",
     "lulu.com",
     "mojoecreations.printful.me",
-    "mojoecreations.com"
+    "mojoecreations.com",
+    "mojoe-d-shop.fourthwall.com"
   ],
   "links": {
     "home": {
@@ -673,6 +674,41 @@
       "item": "Classically Trained Manual Transmission Hoodie",
       "store": "Merch Shop (Printify)",
       "group": "classically-trained"
+    },
+    "check-engine-light-fourthwall": {
+      "url": "https://mojoe-d-shop.fourthwall.com/products/this-little-light-of-mine-check-engine-light",
+      "to": "https://mojoe-d-shop.fourthwall.com/products/this-little-light-of-mine-check-engine-light",
+      "item": "This Little Light of Mine Check Engine Light Tee",
+      "store": "Fourthwall",
+      "group": "check-engine-light"
+    },
+    "sexy-mow-it-cap-printify": {
+      "url": "https://shop.mojoecreations.com/product/31095383/trucker-cap-im-sexy-and-i-mow-it-garden-lawn-humor-snapback",
+      "to": "https://shop.mojoecreations.com/product/31095383/trucker-cap-im-sexy-and-i-mow-it-garden-lawn-humor-snapback",
+      "item": "I'm Sexy and I Mow It Trucker Cap",
+      "store": "Merch Shop (Printify)",
+      "group": "im-sexy-and-i-mow-it"
+    },
+    "happy-hunting-stag-fourthwall": {
+      "url": "https://mojoe-d-shop.fourthwall.com/products/happy-hunting-stag-winter-deer",
+      "to": "https://mojoe-d-shop.fourthwall.com/products/happy-hunting-stag-winter-deer",
+      "item": "Happy Hunting Stag Winter Deer Apparel",
+      "store": "Fourthwall",
+      "group": "happy-hunting-stag"
+    },
+    "winter-hunting-campfire-fourthwall": {
+      "url": "https://mojoe-d-shop.fourthwall.com/products/winter-hunting-campfire-sweater-design",
+      "to": "https://mojoe-d-shop.fourthwall.com/products/winter-hunting-campfire-sweater-design",
+      "item": "Winter Hunting Campfire Sweater Design",
+      "store": "Fourthwall",
+      "group": "winter-hunting-campfire"
+    },
+    "christmas-trail-turkey-fourthwall": {
+      "url": "https://mojoe-d-shop.fourthwall.com/products/christmas-trail-847-pounds-of-turkey",
+      "to": "https://mojoe-d-shop.fourthwall.com/products/christmas-trail-847-pounds-of-turkey",
+      "item": "Christmas Trail 847 Pounds of Turkey Apparel",
+      "store": "Fourthwall",
+      "group": "christmas-trail-turkey"
     }
   }
 }
