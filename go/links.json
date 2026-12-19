@@ -770,6 +770,34 @@
       "store": "Fourthwall",
       "url": "https://mojoe-d-shop.fourthwall.com/products/sasquatch-your-step-christmas-bigfoot",
       "group": "sasquatch-your-step"
+    },
+    "bigfoot-too-hard-to-hide-fourthwall": {
+      "item": "Bigfoot It's Too Hard To Hide When You're This Fat Tee",
+      "store": "Fourthwall",
+      "url": "https://mojoe-d-shop.fourthwall.com/products/bigfoot-its-too-hard-to-hide-when-youre-this-fat",
+      "to": "https://mojoe-d-shop.fourthwall.com/products/bigfoot-its-too-hard-to-hide-when-youre-this-fat",
+      "group": "bigfoot-too-hard-to-hide"
+    },
+    "you-cannot-fast-travel-printify": {
+      "item": "You Cannot Fast Travel When Enemies Are Nearby Tee",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35482894/you-cannot-fast-travel",
+      "to": "https://shop.mojoecreations.com/product/35482894/you-cannot-fast-travel",
+      "group": "you-cannot-fast-travel"
+    },
+    "i-need-a-long-rest-printify": {
+      "item": "I Need a Long Rest Tee",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35483677/i-need-a-long-rest",
+      "to": "https://shop.mojoecreations.com/product/35483677/i-need-a-long-rest",
+      "group": "i-need-a-long-rest"
+    },
+    "natural-1-pet-the-cat-printify": {
+      "item": "Natural 1: I Just Wanted to Pet the Cat Tee",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35482583/natural-1-i-just-wanted-to-pet-the-cat",
+      "to": "https://shop.mojoecreations.com/product/35482583/natural-1-i-just-wanted-to-pet-the-cat",
+      "group": "natural-1-pet-the-cat"
     }
   }
 }
