@@ -734,6 +734,42 @@
       "url": "https://shop.mojoecreations.com/product/31062620/i-fix-stuff-and-i-know-things-rolled-poster-funny-mechanichandyman-wall-art",
       "item": "I Fix Stuff and I Know Things \u2014 Rolled Workshop Poster",
       "store": "Printify Shop"
+    },
+    "gatlinburg-bear-black-shirt-teepublic": {
+      "item": "Gatlinburg Bear Christmas - Black Shirt Edition T-shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103548585-gatlinburg-bear-christmas-black-shirt-edition",
+      "group": "gatlinburg-bear-christmas"
+    },
+    "possum-drop-black-shirt-teepublic": {
+      "item": "Annual Possum Drop Nashville - Black Shirt Edition T-shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103548764-annual-possum-drop-nashville-black-shirt-edition",
+      "group": "annual-possum-drop"
+    },
+    "barn-find-mimic-teepublic": {
+      "item": "1973 Barn Find Mimic Pickup T-shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583392-1973-barn-find-mimic-pickup",
+      "group": "barn-find-mimic"
+    },
+    "pennsylvania-squonk-printify": {
+      "item": "Pennsylvania Squonk: Too Shy To Be Seen T-shirt",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/36071569/pennsylvania-squonk-too-shy-to-be-seen",
+      "group": "squonk"
+    },
+    "dice-jail-printify": {
+      "item": "Dice Jail: Serving Life Without Parole T-shirt",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/36071444/dice-jail-serving-life-without-parole",
+      "group": "dice-jail"
+    },
+    "sasquatch-your-step-fourthwall": {
+      "item": "Sasquatch Your Step Christmas Bigfoot T-shirt",
+      "store": "Fourthwall",
+      "url": "https://mojoe-d-shop.fourthwall.com/products/sasquatch-your-step-christmas-bigfoot",
+      "group": "sasquatch-your-step"
     }
   }
 }
