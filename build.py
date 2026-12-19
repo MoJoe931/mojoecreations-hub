@@ -36,7 +36,7 @@ def gtag_snippet() -> str:
     gtag('config', '{mid}');
   </script>
   <!-- Outbound store/product click tracking -->
-  <script src="/assets/outbound-clicks.js" defer></script>
+  <script src="/assets/outbound-clicks.js?v=2" defer></script>
 """
 
 
@@ -63,15 +63,20 @@ def build_index(stores, sweaters, seo=None) -> str:
         )
     book_cards = []
     for b in stores["books"]:
-        book_cards.append(
-            "      <a class=\"book-card\" href=\"{url}\" rel=\"noopener noreferrer\" data-store=\"{where}\" data-item=\"{title}\">"
-            "<h3>{title}</h3><p>{blurb}</p>"
-            "<span class=\"where\">{where}</span></a>".format(
-                url=esc(b["url"]),
-                title=esc(b["title"]),
-                blurb=esc(b["blurb"]),
-                where=esc(b["where"]),
+        # One card per book/freebie; every store for it is a button inside the card.
+        links = b.get("links")
+        if not links:  # legacy one-entry-per-store format
+            links = [{"label": b["where"], "store": b["where"], "url": b["url"]}]
+        btns = []
+        for ln in links:
+            rel = "" if ln.get("internal") else ' rel="noopener noreferrer"'
+            btns.append(
+                f'<a class="book-buy" href="{esc(ln["url"])}"{rel} data-store="{esc(ln.get("store", ln["label"]))}" '
+                f'data-item="{esc(b["title"])}">{esc(ln["label"])}</a>'
             )
+        book_cards.append(
+            f'      <article class="book-card"><h3>{esc(b["title"])}</h3><p>{esc(b["blurb"])}</p>'
+            f'<div class="book-buys">{"".join(btns)}</div></article>'
         )
     live = [d for d in sweaters["designs"] if d.get("live") and d.get("slug")]
     upcoming = [d for d in sweaters["designs"] if not d.get("live")]
@@ -189,10 +194,10 @@ def build_index(stores, sweaters, seo=None) -> str:
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
   <link rel="stylesheet" href="collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="holiday.css?v=3" />
+  <link rel="stylesheet" href="holiday.css?v=4" />
   <link rel="stylesheet" href="free.css?v=1" />
 
   <script type="application/ld+json">
@@ -228,7 +233,7 @@ def build_index(stores, sweaters, seo=None) -> str:
     <section id="books" aria-labelledby="books-title">
       <div class="wrap">
         <h2 class="section-title" id="books-title">Books</h2>
-        <p class="section-lede">Field guides and journals by Mojoe D.</p>
+        <p class="section-lede">Field guides, journals, and free printables by Mojoe D.</p>
         <div class="books">
 {chr(10).join(book_cards)}
         </div>
@@ -285,9 +290,9 @@ def build_404() -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page not found | Mojoe Creations</title>
   <meta name="robots" content="noindex" />
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=3" />
+  <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <script>
     (function () {{
@@ -587,10 +592,10 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
   <link rel="stylesheet" href="/collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=3" />
+  <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="stylesheet" href="/free.css?v=1" />
 
   <script type="application/ld+json">
@@ -757,10 +762,10 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
   <link rel="stylesheet" href="/collections.css?v=2" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=3" />
+  <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="stylesheet" href="/free.css?v=1" />
 
   <script type="application/ld+json">

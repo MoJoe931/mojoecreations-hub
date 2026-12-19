@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-17",
-  "notes": "Only include live store or product URLs. Never substitute a hub URL for a product page. Printify button uses https://shop.mojoecreations.com/. Google Play Books and Apple Books have no author page, so their store buttons open the Haunted Tennessee ebook; Beautiful Tennessee is in the Books section. Lulu button opens the Lulu search listing both Mojoe D paperbacks.",
+  "notes": "Only include live store or product URLs. Never substitute a hub URL for a product page. Printify button uses https://shop.mojoecreations.com/. Google Play Books and Apple Books have no author page, so their store buttons open the Haunted Tennessee ebook; Beautiful Tennessee is in the Books section. Lulu button opens the Lulu search listing both Mojoe D paperbacks. Books section: one card per book/freebie, with a links list of store buttons (one card per store used to repeat titles). Books2Read link removed Dec 18 2026 because it returned 404.",
   "stores": [
     {
       "id": "teepublic",
@@ -77,123 +77,140 @@
   ],
   "books": [
     {
-      "id": "winter-trucker-guide-gumroad",
+      "id": "winter-trucker-guide",
       "title": "The Winter Trucker Survival & Cab Readiness Guide",
-      "blurb": "93-page winter survival handbook for working drivers by Mojoe D — digital PDF, $4.99. Paperback coming to Amazon KDP.",
-      "url": "https://mojoecreations.gumroad.com/l/hdhhnp",
-      "where": "Gumroad"
+      "blurb": "93-page winter survival handbook for working drivers by Mojoe D. Digital PDF, $4.99. Paperback coming to Amazon KDP.",
+      "links": [
+        {
+          "label": "Gumroad",
+          "store": "Gumroad",
+          "url": "https://mojoecreations.gumroad.com/l/hdhhnp"
+        },
+        {
+          "label": "Payhip",
+          "store": "Payhip",
+          "url": "https://payhip.com/b/wKJme"
+        }
+      ]
     },
     {
-      "id": "winter-trucker-guide-payhip",
-      "title": "The Winter Trucker Survival & Cab Readiness Guide",
-      "blurb": "93-page winter survival handbook for working drivers by Mojoe D — digital PDF, $4.99. Paperback coming to Amazon KDP.",
-      "url": "https://payhip.com/b/wKJme",
-      "where": "Payhip"
+      "id": "winter-cab-checklist",
+      "title": "Free Winter Cab Packing Checklist",
+      "blurb": "Free one-page printable (US Letter) to tape inside your sleeper cabinet door. Companion to the Winter Trucker Survival & Cab Readiness Guide.",
+      "links": [
+        {
+          "label": "Free download on Gumroad",
+          "store": "Gumroad (free)",
+          "url": "https://mojoecreations.gumroad.com/l/ocluml"
+        },
+        {
+          "label": "Free download on Payhip",
+          "store": "Payhip (free)",
+          "url": "https://payhip.com/b/KFLoU"
+        },
+        {
+          "label": "Preview on Free Stuff",
+          "store": "Mojoe Creations",
+          "url": "/free/",
+          "internal": true
+        }
+      ]
     },
     {
-      "id": "winter-trucker-guide-books2read",
-      "title": "The Winter Trucker Survival & Cab Readiness Guide",
-      "blurb": "Ebook for Apple Books, Barnes & Noble, Kobo, and libraries — $4.99",
-      "url": "https://books2read.com/u/Or10BW",
-      "where": "Books2Read"
-    },
-    {
-      "id": "winter-cab-checklist-gumroad",
-      "title": "Winter Cab Packing Checklist (1-Page Printable)",
-      "blurb": "Free printable US Letter checklist to tape inside your sleeper cabinet door — companion to the Winter Trucker Survival & Cab Readiness Guide",
-      "url": "https://mojoecreations.gumroad.com/l/ocluml",
-      "where": "Gumroad (free)"
-    },
-    {
-      "id": "winter-cab-checklist-payhip",
-      "title": "Winter Cab Packing Checklist (1-Page Printable)",
-      "blurb": "Free printable US Letter checklist to tape inside your sleeper cabinet door — companion to the Winter Trucker Survival & Cab Readiness Guide",
-      "url": "https://payhip.com/b/KFLoU",
-      "where": "Payhip (free)"
-    },
-    {
-      "id": "haunted-tennessee-paperback",
+      "id": "haunted-tennessee",
       "title": "Haunted Tennessee: A Field Guide",
-      "blurb": "Famous ghosts, legends, and historic places — paperback",
-      "url": "https://www.amazon.com/dp/B0HRSXHFL4",
-      "where": "Amazon"
+      "blurb": "Famous ghosts, legends, and historic places across Tennessee, from west to east.",
+      "links": [
+        {
+          "label": "Paperback on Amazon",
+          "store": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HRSXHFL4"
+        },
+        {
+          "label": "Paperback on Lulu",
+          "store": "Lulu",
+          "url": "https://www.lulu.com/shop/mojoe-d/haunted-tennessee/paperback/product-rmqn9z4.html"
+        },
+        {
+          "label": "Hardcover on Amazon",
+          "store": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HRT4VZQT"
+        },
+        {
+          "label": "Kindle ebook",
+          "store": "Amazon ebook",
+          "url": "https://www.amazon.com/dp/B0HRT8JLRJ"
+        },
+        {
+          "label": "Google Play Books",
+          "store": "Google Play Books",
+          "url": "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ"
+        },
+        {
+          "label": "Apple Books",
+          "store": "Apple Books",
+          "url": "https://books.apple.com/us/book/haunted-tennessee/id6841460978"
+        },
+        {
+          "label": "Printable PDF on Gumroad",
+          "store": "Gumroad",
+          "url": "https://mojoecreations.gumroad.com/l/lwmhuu"
+        }
+      ]
     },
     {
-      "id": "beautiful-tennessee-digital",
-      "title": "Beautiful Tennessee",
-      "blurb": "Thirty-eight scenic places, west to east — digital guide",
-      "url": "https://payhip.com/b/4uiw6",
-      "where": "Payhip"
+      "id": "beautiful-tennessee",
+      "title": "Beautiful Tennessee: A Field Guide & Reflection Journal",
+      "blurb": "Thirty-eight scenic places across Tennessee, from west to east, with reflection pages.",
+      "links": [
+        {
+          "label": "Paperback on Lulu",
+          "store": "Lulu",
+          "url": "https://www.lulu.com/shop/mojoe-d/beautiful-tennessee/paperback/product-q64rv2v.html"
+        },
+        {
+          "label": "Digital guide on Payhip",
+          "store": "Payhip",
+          "url": "https://payhip.com/b/4uiw6"
+        },
+        {
+          "label": "Kindle ebook",
+          "store": "Amazon ebook",
+          "url": "https://www.amazon.com/dp/B0HRT966KX"
+        },
+        {
+          "label": "Google Play Books",
+          "store": "Google Play Books",
+          "url": "https://play.google.com/store/books/details?id=R-ctEgAAQBAJ"
+        },
+        {
+          "label": "Apple Books",
+          "store": "Apple Books",
+          "url": "https://books.apple.com/us/book/beautiful-tennessee/id6841460235"
+        },
+        {
+          "label": "Printable PDF on Gumroad",
+          "store": "Gumroad",
+          "url": "https://mojoecreations.gumroad.com/l/isqfkz"
+        }
+      ]
     },
     {
       "id": "cryptid-country-journal",
       "title": "Cryptid Country Sighting Journal",
-      "blurb": "A printable sighting journal",
-      "url": "https://payhip.com/b/0Ovcb",
-      "where": "Payhip"
-    },
-    {
-      "id": "haunted-tennessee-hardcover",
-      "title": "Haunted Tennessee: Expanded Edition",
-      "blurb": "Famous ghosts, legends, and historic places — hardcover",
-      "url": "https://www.amazon.com/dp/B0HRT4VZQT",
-      "where": "Amazon"
-    },
-    {
-      "id": "haunted-tennessee-kindle",
-      "title": "Haunted Tennessee",
-      "blurb": "Famous ghosts, legends, and historic places — ebook",
-      "url": "https://www.amazon.com/dp/B0HRT8JLRJ",
-      "where": "Amazon ebook"
-    },
-    {
-      "id": "haunted-tennessee-google-play",
-      "title": "Haunted Tennessee",
-      "blurb": "Famous ghosts, legends, and historic places — ebook",
-      "url": "https://play.google.com/store/books/details?id=Y-ctEgAAQBAJ",
-      "where": "Google Play Books"
-    },
-    {
-      "id": "haunted-tennessee-apple",
-      "title": "Haunted Tennessee",
-      "blurb": "Famous ghosts, legends, and historic places — ebook",
-      "url": "https://books.apple.com/us/book/haunted-tennessee/id6841460978",
-      "where": "Apple Books"
-    },
-    {
-      "id": "haunted-tennessee-lulu",
-      "title": "Haunted Tennessee: A Field Guide",
-      "blurb": "Roadside field guide to twenty haunted places — paperback",
-      "url": "https://www.lulu.com/shop/mojoe-d/haunted-tennessee/paperback/product-rmqn9z4.html",
-      "where": "Lulu"
-    },
-    {
-      "id": "beautiful-tennessee-kindle",
-      "title": "Beautiful Tennessee",
-      "blurb": "Thirty-eight scenic places, west to east — ebook",
-      "url": "https://www.amazon.com/dp/B0HRT966KX",
-      "where": "Amazon ebook"
-    },
-    {
-      "id": "beautiful-tennessee-google-play",
-      "title": "Beautiful Tennessee",
-      "blurb": "Thirty-eight scenic places, west to east — ebook",
-      "url": "https://play.google.com/store/books/details?id=R-ctEgAAQBAJ",
-      "where": "Google Play Books"
-    },
-    {
-      "id": "beautiful-tennessee-apple",
-      "title": "Beautiful Tennessee",
-      "blurb": "Thirty-eight scenic places, west to east — ebook",
-      "url": "https://books.apple.com/us/book/beautiful-tennessee/id6841460235",
-      "where": "Apple Books"
-    },
-    {
-      "id": "beautiful-tennessee-lulu",
-      "title": "Beautiful Tennessee: A Field Guide & Reflection Journal",
-      "blurb": "Scenic places with reflection pages — paperback",
-      "url": "https://www.lulu.com/shop/mojoe-d/beautiful-tennessee/paperback/product-q64rv2v.html",
-      "where": "Lulu"
+      "blurb": "A printable 6x9 field journal for logging cryptid sightings.",
+      "links": [
+        {
+          "label": "Gumroad",
+          "store": "Gumroad",
+          "url": "https://mojoecreations.gumroad.com/l/yedis"
+        },
+        {
+          "label": "Payhip",
+          "store": "Payhip",
+          "url": "https://payhip.com/b/0Ovcb"
+        }
+      ]
     }
   ],
   "social": [

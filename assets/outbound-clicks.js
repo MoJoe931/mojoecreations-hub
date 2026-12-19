@@ -37,7 +37,7 @@
 
     var type = "link";
     if (a.classList.contains("store-btn")) type = "store_button";
-    else if (a.classList.contains("book-card")) type = "book_card";
+    else if (a.classList.contains("book-card") || a.classList.contains("book-buy")) type = "book_card";
     else if (a.classList.contains("card")) type = "product_card";
     else if (a.closest && a.closest(".social")) type = "social";
 

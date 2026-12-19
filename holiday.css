@@ -158,3 +158,16 @@ footer a:hover, footer a:focus-visible { color: #fff; }
 .crumbs, .crumbs span { color: var(--hol-ice); }
 .crumbs a { color: var(--hol-gold); }
 .faq .section-title { color: var(--hol-snow); }
+
+/* Book store buttons: cranberry pills with gold edge, matching the store buttons. */
+.book-buy {
+  background: linear-gradient(180deg, #9a2836 0%, var(--hol-cran) 55%, var(--hol-cran-deep) 100%);
+  border-color: var(--hol-gold);
+  color: #fff6e3;
+}
+.book-buy:hover,
+.book-buy:focus-visible {
+  background: var(--hol-gold);
+  color: #133249;
+  border-color: var(--hol-gold);
+}
