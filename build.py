@@ -376,6 +376,87 @@ def price_str(price) -> str:
     return f"{float(price):.2f}"
 
 
+def _qty_days(lo: int, hi: int) -> dict:
+    return {"@type": "QuantitativeValue", "minValue": lo, "maxValue": hi, "unitCode": "DAY"}
+
+
+def _shipping(rate: dict | None, handling: tuple | None, transit: tuple | None) -> dict:
+    """US OfferShippingDetails. rate is None when the store sets shipping at checkout
+    and publishes no fixed price; Google treats shippingRate as optional."""
+    d: dict = {"@type": "OfferShippingDetails"}
+    if rate is not None:
+        d["shippingRate"] = {"@type": "MonetaryAmount", "currency": "USD", **rate}
+    d["shippingDestination"] = {"@type": "DefinedRegion", "addressCountry": "US"}
+    if handling or transit:
+        dt: dict = {"@type": "ShippingDeliveryTime"}
+        if handling:
+            dt["handlingTime"] = _qty_days(*handling)
+        if transit:
+            dt["transitTime"] = _qty_days(*transit)
+        d["deliveryTime"] = dt
+    return d
+
+
+def _returns(category: str, days: int | None = None, fees: str | None = None) -> dict:
+    d: dict = {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "US",
+        "returnPolicyCategory": f"https://schema.org/{category}",
+    }
+    if days is not None:
+        d["merchantReturnDays"] = days
+    if fees:
+        d["returnFees"] = f"https://schema.org/{fees}"
+    return d
+
+
+# Shipping and return terms per store, from each store's own published policies (checked Dec 20, 2026).
+# Print-on-demand stores (TeePublic, Printful, Printify) replace or refund misprinted, damaged, or
+# defective items reported within 30 days and do not take change-of-mind returns.
+STORE_TERMS = {
+    "TeePublic": {
+        # TeePublic: US shipping "typically starting at around $6.99"; TeePublic Guarantee covers
+        # size exchanges, reshipments, and replacements free for 30 days.
+        "shipping": lambda p: _shipping({"value": 6.99}, None, None),
+        "returns": lambda p: _returns("MerchantReturnFiniteReturnWindow", 30, "FreeReturn"),
+    },
+    "Printful Shop": {
+        # Printful US flat rate for one t-shirt $4.95 (+$0.40 US holiday surcharge Oct 15, 2026-Jan 17, 2027);
+        # fulfillment 2-5 business days, standard US shipping 3-4 business days; claims within 30 days.
+        "shipping": lambda p: _shipping({"value": 5.35}, (2, 5), (3, 4)),
+        "returns": lambda p: _returns("MerchantReturnFiniteReturnWindow", 30, "FreeReturn"),
+    },
+    "Merch Shop (Printify)": {
+        # Printify Pop-Up Store: Printify policy, reprint or refund for defects reported within 30 days;
+        # shipping is calculated at checkout.
+        "shipping": lambda p: _shipping(None, None, (3, 8) if p["kind"] == "poster" else (2, 5)),
+        "returns": lambda p: _returns("MerchantReturnFiniteReturnWindow", 30, "FreeReturn"),
+    },
+    "Gumroad": {
+        # Digital download: nothing is shipped. No refund policy is published, so returns are not claimed.
+        "shipping": lambda p: _shipping({"value": 0}, (0, 0), (0, 0)),
+        "returns": lambda p: _returns("MerchantReturnNotPermitted"),
+    },
+    "Google Play Books": {
+        # Ebook: instant digital delivery. Google Play refunds ebooks within 7 days of purchase.
+        "shipping": lambda p: _shipping({"value": 0}, (0, 0), (0, 0)),
+        "returns": lambda p: _returns("MerchantReturnFiniteReturnWindow", 7),
+    },
+    "Amazon": {
+        # Amazon: most items returnable within 30 days of delivery; free shipping on orders over $35 or
+        # with Prime, otherwise shipping is shown at checkout.
+        "shipping": lambda p: _shipping(None, None, None),
+        "returns": lambda p: _returns("MerchantReturnFiniteReturnWindow", 30),
+    },
+    "Lulu": {
+        # Lulu: printed in 3-5 business days; replacement for damaged/defective books reported within
+        # 30 days of shipment; shipping calculated at checkout.
+        "shipping": lambda p: _shipping(None, (3, 5), None),
+        "returns": lambda p: _returns("MerchantReturnFiniteReturnWindow", 30, "FreeReturn"),
+    },
+}
+
+
 def product_schema(p: dict) -> dict:
     node = {
         "@type": "Product" if p["kind"] != "book" else ["Product", "Book"],
@@ -384,6 +465,8 @@ def product_schema(p: dict) -> dict:
         "brand": {"@type": "Brand", "name": "Mojoe Creations"},
         "category": p["format"],
     }
+    if p.get("description"):
+        node["description"] = p["description"]
     if p["kind"] == "book":
         node["author"] = {"@type": "Person", "name": "Mojoe D"}
     if p.get("price") is not None:
@@ -393,8 +476,13 @@ def product_schema(p: dict) -> dict:
             "price": price_str(p["price"]),
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition",
             "seller": {"@type": "Organization", "name": p["store"]},
         }
+        terms = STORE_TERMS.get(p["store"])
+        if terms:
+            node["offers"]["shippingDetails"] = terms["shipping"](p)
+            node["offers"]["hasMerchantReturnPolicy"] = terms["returns"](p)
     return node
 
 
