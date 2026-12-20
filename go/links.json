@@ -1,6 +1,6 @@
 {
   "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "allowed_hosts": [
     "teepublic.com",
     "shop.mojoecreations.com",
@@ -798,6 +798,18 @@
       "url": "https://shop.mojoecreations.com/product/35482583/natural-1-i-just-wanted-to-pet-the-cat",
       "to": "https://shop.mojoecreations.com/product/35482583/natural-1-i-just-wanted-to-pet-the-cat",
       "group": "natural-1-pet-the-cat"
+    },
+    "kelly-hopkinsville-printify": {
+      "item": "Kelly-Hopkinsville Farmhouse Watch Tee",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35483360/kelly-hopkinsville-farmhouse-watch",
+      "group": "kelly-hopkinsville"
+    },
+    "no-limit-brake-parts-printify": {
+      "item": "No Limit Brake Parts Cleaner Tee",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/35099613/no-limit-brake-parts-cleaner",
+      "group": "no-limit-brake-parts"
     }
   }
 }
