@@ -1029,6 +1029,17 @@
      "Do these shirts make good gifts?",
      "Yes. Cryptid shirts are popular gifts for hikers, campers, paranormal fans, and anyone who loves strange creatures."
     ]
+   ],
+   "freebie_callouts": [
+    {
+     "id": "free-cryptid-checklist",
+     "h2": "Free Cryptid Field Spotting Checklist",
+     "text": "New free printable by Mojoe D: a one-page checklist of 16 US and Appalachian cryptids, with a sighting log, evidence boxes, and a field kit list.",
+     "href": "/free/#cryptid-checklist",
+     "label": "See it on the Free Stuff page",
+     "pdf": "/free/downloads/cryptid-field-spotting-checklist.pdf",
+     "pdf_label": "Download the PDF"
+    }
    ]
   },
   {
@@ -1082,6 +1093,17 @@
      "Are ugly Christmas sweater tees actual sweaters?",
      "No. They are t-shirts printed with an ugly Christmas sweater style design, so they work for holiday parties without the bulk of a knit sweater."
     ]
+   ],
+   "freebie_callouts": [
+    {
+     "id": "free-session-tracker",
+     "h2": "Free Tabletop RPG Session & Dice Jail Tracker",
+     "text": "New free printable by Mojoe D: a one-page session sheet with a quest log, NPCs and clues, loot and gold, party notes, and an Official Dice Jail for betraying d20s.",
+     "href": "/free/#session-dice-jail",
+     "label": "See it on the Free Stuff page",
+     "pdf": "/free/downloads/tabletop-rpg-session-dice-jail-tracker.pdf",
+     "pdf_label": "Download the PDF"
+    }
    ]
   },
   {
@@ -1129,7 +1151,18 @@
     "text": "Heading into cold weather? Grab the free one-page Winter Trucker Cab Checklist by Mojoe D. It covers the truck check, food, clothes and boots, warmth and sleep, and water, so you can pack the cab before the freeze.",
     "href": "/free/#free-checklist",
     "label": "Get the free checklist"
-   }
+   },
+   "freebie_callouts": [
+    {
+     "id": "free-pre-trip-card",
+     "h2": "Free Pre-Trip & Roadside Emergency Card",
+     "text": "New free printable by Mojoe D: a one-page pre-trip checklist with breakdown steps, your emergency numbers, and a defects box. Print it and keep it in the cab.",
+     "href": "/free/#trucker-pre-trip",
+     "label": "See it on the Free Stuff page",
+     "pdf": "/free/downloads/trucker-pre-trip-roadside-emergency-card.pdf",
+     "pdf_label": "Download the PDF"
+    }
+   ]
   },
   {
    "slug": "printable-wall-art",

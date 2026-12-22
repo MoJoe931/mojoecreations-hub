@@ -210,3 +210,31 @@
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* Three new free printables (added Dec 22, 2026) */
+.free-more { padding-top: 0.4rem; }
+.free-feature-more { margin-bottom: 1.25rem; }
+.free-copy h3 {
+  margin: 0.3rem 0 0.5rem;
+  font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+.free-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6f1a25;
+  background: #f6e3a8;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+}
+.free-callout-pdf {
+  display: inline-block;
+  margin: 0.3rem 0.4rem;
+  font-weight: 700;
+  color: #133249;
+  text-decoration: underline;
+}

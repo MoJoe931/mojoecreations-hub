@@ -621,6 +621,18 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
     </section>
 """
 
+    for co in c.get("freebie_callouts", []):
+        callout_html += f"""    <section class="free-callout free-callout-extra" aria-labelledby="{esc(co['id'])}-title">
+      <div class="wrap">
+        <div class="free-callout-box">
+          <h2 class="section-title" id="{esc(co['id'])}-title">{esc(co['h2'])}</h2>
+          <p>{esc(co['text'])}</p>
+          <p><a class="free-callout-btn" href="{esc(co['href'])}">{esc(co['label'])} &rarr;</a> <a class="free-callout-pdf" href="{esc(co['pdf'])}" download>{esc(co['pdf_label'])}</a></p>
+        </div>
+      </div>
+    </section>
+"""
+
     faq_html = ""
     faq_schema = None
     if c.get("faq"):
@@ -726,7 +738,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="stylesheet" href="/collections.css?v=4" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
-  <link rel="stylesheet" href="/free.css?v=1" />
+  <link rel="stylesheet" href="/free.css?v=2" />
 
   <script type="application/ld+json">
 {ld}
@@ -825,6 +837,95 @@ def upgrade_static_page(html: str, path: str) -> str:
     return html[:i] + "\n".join(head_add) + "\n" + html[i:]
 
 
+
+FREEBIES = [
+    {
+        "id": "trucker-pre-trip",
+        "pdf": "/free/downloads/trucker-pre-trip-roadside-emergency-card.pdf",
+        "preview": "/assets/products/trucker-freebie-preview.webp",
+        "tag": "For truck drivers",
+        "title": "Free Pre-Trip &amp; Roadside Emergency Quick-Reference Card",
+        "alt": "Preview of the free one-page Pre-Trip and Roadside Emergency Quick-Reference Card with pre-trip checklists, breakdown steps, emergency numbers, and a defects box",
+        "desc": "A one-page printable card to walk your pre-trip every shift and keep in the cab for the day something goes wrong on the shoulder.",
+        "bullets": [
+            "Engine compartment, cab and controls, and coupling checks",
+            "Walk-around for the tractor and trailer, plus an air brake check",
+            "Step-by-step what to do if you break down, and what to keep in the cab",
+            "Blank lines for your emergency numbers, breakdown notes, and defects found",
+        ],
+        "niche": "/trucker-shirts/",
+        "niche_label": "See trucker shirts",
+    },
+    {
+        "id": "cryptid-checklist",
+        "pdf": "/free/downloads/cryptid-field-spotting-checklist.pdf",
+        "preview": "/assets/products/cryptid-freebie-preview.webp",
+        "tag": "For cryptid fans",
+        "title": "Free US &amp; Appalachian Cryptid Field Spotting Checklist",
+        "alt": "Preview of the free one-page Cryptid Field Spotting Checklist with 16 US and Appalachian cryptids, a sighting log, and a field kit list",
+        "desc": "A one-page printable field checklist and sighting log for cryptid hunters, from Bigfoot and Mothman to the Squonk, the Skunk Ape, and the Bell Witch.",
+        "bullets": [
+            "16 US and Appalachian cryptids with their home turf, plus date and place lines",
+            "A sighting log with date, location, cryptid, evidence checkboxes, and notes",
+            "Evidence boxes for tracks, photos, sounds, and prints or hair",
+            "A field kit checklist so you don't forget the camera or flashlight",
+        ],
+        "niche": "/cryptid-shirts/",
+        "niche_label": "See cryptid shirts",
+    },
+    {
+        "id": "session-dice-jail",
+        "pdf": "/free/downloads/tabletop-rpg-session-dice-jail-tracker.pdf",
+        "preview": "/assets/products/gamer-freebie-preview.webp",
+        "tag": "For tabletop gamers",
+        "title": "Free Tabletop RPG Session &amp; Dice Jail Tracker",
+        "alt": "Preview of the free one-page Tabletop RPG Session and Dice Jail Tracker with a quest log, NPCs and clues, loot and gold, party notes, party boxes, and an Official Dice Jail",
+        "desc": "A one-page printable session sheet for tabletop RPG players and game masters, so the quest, the clues, and the loot all end up written down.",
+        "bullets": [
+            "Quest log with checkboxes for finished quests",
+            "NPCs and clues, loot and gold, and party notes",
+            "Boxes for up to five party members with class, HP, and AC",
+            "An Official Dice Jail wall of shame for d20s that rolled one too many natural 1s",
+        ],
+        "niche": "/gamer-shirts/",
+        "niche_label": "See gamer shirts",
+    },
+]
+
+
+def freebie_cards_html() -> str:
+    cards = []
+    for f in FREEBIES:
+        bullets = "\n".join(f"              <li>{b}</li>" for b in f["bullets"])
+        cards.append(f"""        <div class="free-feature free-feature-more" id="{f['id']}">
+          <figure class="free-preview">
+            <a href="{f['pdf']}" data-item="{f['title']} preview">
+              <img src="{f['preview']}" width="850" height="1100" alt="{f['alt']}" loading="lazy" />
+            </a>
+            <figcaption>Preview of the one-page printable (US Letter)</figcaption>
+          </figure>
+          <div class="free-copy">
+            <span class="free-tag">{f['tag']}</span>
+            <h3>{f['title']}</h3>
+            <p>{f['desc']}</p>
+            <ul>
+{bullets}
+            </ul>
+            <div class="free-actions">
+              <a class="free-btn free-btn-primary" href="{f['pdf']}" download data-item="{f['title']}">Download free PDF <small>No email needed &middot; US Letter</small></a>
+              <a class="free-btn free-btn-secondary" href="{f['niche']}">{f['niche_label']} &rarr;</a>
+            </div>
+          </div>
+        </div>""")
+    return f"""    <section class="free-more" aria-labelledby="more-free-title">
+      <div class="wrap-wide">
+        <h2 class="section-title" id="more-free-title">More free printables</h2>
+        <p class="section-lede">One-page printables for truck drivers, cryptid fans, and tabletop gamers. Download the PDF and print it at home on regular letter paper.</p>
+{chr(10).join(cards)}
+      </div>
+    </section>
+"""
+
 # ---------------------------------------------------------------------------
 # Free Stuff + newsletter (added Dec 18, 2026)
 # ---------------------------------------------------------------------------
@@ -867,8 +968,8 @@ def build_free(stores: dict, seo: dict | None) -> str:
     url = f"{SITE}/free/"
     title = "Free Stuff & Free Downloads | Mojoe Creations"
     desc = (
-        "Free printables from Mojoe Creations, starting with the free Winter Cab Packing Checklist "
-        "by Mojoe D, a one-page printable for truck drivers getting ready for winter."
+        "Free printables from Mojoe Creations by Mojoe D: the Winter Cab Packing Checklist, a trucker "
+        "pre-trip and roadside emergency card, a cryptid field spotting checklist, and a tabletop RPG session and dice jail tracker."
     )
     social = "".join(
         f'<li><a href="{esc(x["url"])}" rel="noopener noreferrer me">{esc(x["name"])}</a></li>'
@@ -927,7 +1028,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="stylesheet" href="/collections.css?v=4" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
-  <link rel="stylesheet" href="/free.css?v=1" />
+  <link rel="stylesheet" href="/free.css?v=2" />
 
   <script type="application/ld+json">
 {ld}
@@ -987,6 +1088,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
       </div>
     </section>
 
+{freebie_cards_html()}
 {newsletter_html()}
   </main>
 
