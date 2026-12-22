@@ -816,6 +816,18 @@
       "item": "The Winter Trucker Survival & Cab Readiness Guide (PDF)",
       "store": "Payhip",
       "group": "winter-trucker-guide"
+    },
+    "side-quest-addict-teepublic": {
+      "item": "Side Quest Addict: Main Story Can Wait",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103230021-side-quest-addict-main-story-can-wait",
+      "group": "side-quest-addict"
+    },
+    "check-engine-light-teepublic": {
+      "item": "This Little Light of Mine Check Engine Light",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101926408-this-little-light-of-mine-check-engine-light",
+      "group": "check-engine-light"
     }
   }
 }

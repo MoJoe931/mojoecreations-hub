@@ -41,3 +41,17 @@
 
 .footer-collections, .legal { margin: 0.5rem 0; }
 .footer-collections a, .legal a { margin: 0 0.15rem; }
+
+/* Free download callout on niche shirt pages (added Dec 22, 2026). */
+.free-callout { padding: 1.4rem 0 0.2rem; }
+.free-callout-box {
+  background: var(--cream, #f7f1e3); color: #133249; border: 2px solid var(--navy, #133249);
+  border-radius: 14px; padding: 1.1rem 1.2rem; text-align: center;
+}
+.free-callout-box p { margin: 0.5rem 0; }
+.free-callout-box h2.section-title { color: #133249; text-shadow: none; }
+.free-callout-btn {
+  display: inline-block; padding: 0.6rem 1.2rem; border-radius: 999px;
+  background: var(--navy, #133249); color: #fff; font-weight: 700; text-decoration: none;
+}
+.free-callout-btn:hover, .free-callout-btn:focus-visible { text-decoration: underline; }

@@ -213,7 +213,7 @@ def build_index(stores, sweaters, seo=None) -> str:
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=5" />
-  <link rel="stylesheet" href="collections.css?v=3" />
+  <link rel="stylesheet" href="collections.css?v=4" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="holiday.css?v=4" />
   <link rel="stylesheet" href="free.css?v=1" />
@@ -607,6 +607,20 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
     </section>"""
         )
 
+    callout_html = ""
+    if c.get("callout"):
+        co = c["callout"]
+        callout_html = f"""    <section class="free-callout" aria-labelledby="{esc(co['id'])}-title">
+      <div class="wrap">
+        <div class="free-callout-box">
+          <h2 class="section-title" id="{esc(co['id'])}-title">{esc(co['h2'])}</h2>
+          <p>{esc(co['text'])}</p>
+          <p><a class="free-callout-btn" href="{esc(co['href'])}">{esc(co['label'])} &rarr;</a></p>
+        </div>
+      </div>
+    </section>
+"""
+
     faq_html = ""
     faq_schema = None
     if c.get("faq"):
@@ -709,7 +723,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <link rel="stylesheet" href="/collections.css?v=3" />
+  <link rel="stylesheet" href="/collections.css?v=4" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="stylesheet" href="/free.css?v=1" />
@@ -735,6 +749,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   </header>
 
   <main id="collection">
+{callout_html}
 {chr(10).join(sections)}
 
 {faq_html}
@@ -760,7 +775,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
       {guides_build.guides_footer_html(guides_build.load_guides()) if guides_build.load_guides() else ""}
       <p class="contact">Say hello at <a href="mailto:hellomojoe@mojoecreations.com">hellomojoe@mojoecreations.com</a></p>
       <p class="legal"><a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></p>
-      <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D. Prices were checked on December 18, 2026 and can change on each store.</p>
+      <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D. Prices were checked on December 22, 2026 and can change on each store.</p>
     </div>
   </footer>
 </body>
@@ -909,7 +924,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <link rel="stylesheet" href="/collections.css?v=3" />
+  <link rel="stylesheet" href="/collections.css?v=4" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="stylesheet" href="/free.css?v=1" />

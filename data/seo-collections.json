@@ -871,6 +871,36 @@
    "w": 640,
    "h": 640,
    "description": "A warm vintage-style travel poster of a winding Tennessee two-lane at golden hour: a rust-red barn, a white country church in the hills, oak trees, and long late-day shadows. The line on the poster reads, \"There is always another two-lane.\" Original illustration by Mojoe D, printed on premium matte paper and shipped as a ready-to-hang poster. Frame not included. All art is original and not affiliated with any brand or organization. The brightest poster in the set and the easiest to hang in a living room, cabin, or office. A natural gift for anyone who loves a Sunday back-road drive."
+  },
+  "side-quest-tp": {
+   "slug": "side-quest-addict-teepublic",
+   "name": "Side Quest Addict: Main Story Can Wait T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103230021-side-quest-addict-main-story-can-wait",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103230021_0/1796666800/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "side-quest-addict-teepublic",
+   "image": "/assets/products/side-quest-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A snowy signpost, a backpack, and a d20 pointing anywhere but the main quest. For tabletop RPG players who have never once gone straight to the objective. Original artwork by Mojoe D."
+  },
+  "check-engine-tp": {
+   "slug": "check-engine-light-teepublic",
+   "name": "This Little Light of Mine Check Engine Light T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101926408-this-little-light-of-mine-check-engine-light",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101926408_0/1794695686/i_p:c_191919,s_630,q_90.jpg",
+   "meta_key": "check-engine-light-teepublic",
+   "image": "/assets/products/check-engine-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A glowing check engine light inside a vintage tin-sign design with the words This little light of mine, I'm gonna let it shine. Funny mechanic and driver humor for anyone whose dashboard light has been on a little too long. Original artwork by Mojoe D."
   }
  },
  "collections": [
@@ -941,10 +971,10 @@
   {
    "slug": "cryptid-shirts",
    "nav": "Cryptid Shirts",
-   "title": "Cryptid Shirts: Bigfoot, Skunk Ape, Mothman & Krampus Tees | Mojoe Creations",
-   "description": "Funny cryptid shirts and ugly Christmas sweater tees: Bigfoot, Florida Skunk Ape, Mothman, Krampus, Nessie, and Cryptid Hunter '86. Designed by a Tennessee truck driver.",
-   "h1": "Cryptid Shirts: Bigfoot, Skunk Ape, Mothman, Krampus & More",
-   "intro": "Cryptid shirts for people who believe something is out there in the woods. This collection gathers Mojoe Creations designs for Bigfoot and Sasquatch, the Florida Skunk Ape, Mothman, Krampus, Nessie, the Michigan Dogman, and the Pennsylvania Squonk, plus retro Cryptid Hunter '86 gear and ugly Christmas sweater tees.",
+   "title": "Tennessee & Cryptid Shirts: Bigfoot, Bell Witch, Mothman & Skunk Ape | Mojoe Creations",
+   "description": "Tennessee and cryptid shirts by Mojoe D: Bigfoot, the Bell Witch, Ridge Walker, Florida Skunk Ape, Mothman, Pennsylvania Squonk, and cryptid holiday tees.",
+   "h1": "Tennessee & Cryptid Shirts",
+   "intro": "Shirts for people who believe something is out there in the woods, and for folks who grew up on Tennessee ghost stories. You will find Bigfoot and Sasquatch, the Bell Witch of Adams, Tennessee, Ridge Walker, the Florida Skunk Ape, Mothman, the Pennsylvania Squonk, and a few cryptid holiday tees. Every design is drawn by Mojoe D, a Tennessee truck driver.",
    "sections": [
     {
      "h2": "Bigfoot, Sasquatch and Skunk Ape shirts",
@@ -954,8 +984,17 @@
       "skunk-ape-tp",
       "skunk-ape-pf",
       "sasquatch-1974-tp",
-      "sasquatch-step-pf",
-      "ridge-walker-shirt"
+      "sasquatch-step-pf"
+     ]
+    },
+    {
+     "h2": "Tennessee cryptid and folklore shirts",
+     "text": "Tennessee legends on a tee: the Bell Witch of Adams, the Ridge Walker, and holiday Bell Witch designs.",
+     "products": [
+      "bell-witch-shirt",
+      "ridge-walker-shirt",
+      "bell-witch-ugly-pf",
+      "bell-witch-coming-tp"
      ]
     },
     {
@@ -995,9 +1034,9 @@
   {
    "slug": "gamer-shirts",
    "nav": "Gamer Shirts",
-   "title": "Gamer Shirts & Tabletop RPG Tees: Rules Lawyer, Dice Jail, Mimic | Mojoe Creations",
-   "description": "Gamer shirts and tabletop RPG humor tees: Tabletop Rules Lawyer, Adopt a Mimic, Dice Jail, Chaotic Stupid, Natural 1, and ugly Christmas sweater gaming designs.",
-   "h1": "Gamer Shirts and Tabletop RPG Humor Tees",
+   "title": "Tabletop RPG & Gamer Shirts: Natural 1, Dice Jail, Side Quest Addict | Mojoe Creations",
+   "description": "Tabletop RPG and gamer shirts by Mojoe D: Natural 1 I Just Wanted to Pet the Cat, Dice Jail, I Need a Long Rest, Side Quest Addict, Rules Lawyer, and gaming holiday tees.",
+   "h1": "Tabletop RPG & Gamer Shirts",
    "intro": "Shirts for tabletop role-players, dice hoarders, game masters, and video gamers. Expect rules lawyers, mimics, dice jail, natural 1 disasters, long rests, and ugly Christmas sweater designs like Roll for Holly and Critical Hit.",
    "sections": [
     {
@@ -1025,8 +1064,9 @@
     },
     {
      "h2": "More shirts for adventurers",
-     "text": "Long rests, plot armor, and clerics who heal stupidity.",
+     "text": "Side quests, long rests, plot armor, and clerics who heal stupidity.",
      "products": [
+      "side-quest-tp",
       "long-rest-tp",
       "plot-armor-tp",
       "cleric-tp"
@@ -1048,16 +1088,17 @@
    "slug": "trucker-shirts",
    "nav": "Trucker Shirts",
    "title": "Funny Trucker Shirts & Truck Driver Gift Tees | Mojoe Creations",
-   "description": "Funny trucker shirts and road humor tees designed by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, Cryptids Don't Scare Me, and blue-collar designs.",
+   "description": "Funny trucker shirts and road humor tees designed by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, the Check Engine Light tee, and sleeper-cab cryptid jokes.",
    "h1": "Funny Trucker Shirts and Road Humor Tees",
    "intro": "Mojoe Creations is run by Mojoe D, a working Tennessee truck driver, so the trucker shirts come from real miles on the road. Start with I'm a Trucker, We've Seen It All, add the sleeper-cab cryptid joke, and browse blue-collar and driving humor for drivers, mechanics, and equipment operators.",
    "sections": [
     {
-     "h2": "Trucker shirts",
-     "text": "Bigfoot-themed trucker humor and the cryptid scratching on the sleeper.",
+     "h2": "Trucker and cab humor shirts",
+     "text": "I'm a Trucker, We've Seen It All, the Check Engine Light joke, and the cryptid scratching on the sleeper.",
      "products": [
       "trucker-pf",
       "trucker-tp",
+      "check-engine-tp",
       "sleeper-tp",
       "sleeper-sh"
      ]
@@ -1081,7 +1122,14 @@
      "Who designs Mojoe Creations trucker shirts?",
      "Mojoe D, a Tennessee truck driver who draws and writes the designs himself."
     ]
-   ]
+   ],
+   "callout": {
+    "id": "free-cab-checklist",
+    "h2": "Free Winter Trucker Cab Checklist",
+    "text": "Heading into cold weather? Grab the free one-page Winter Trucker Cab Checklist by Mojoe D. It covers the truck check, food, clothes and boots, warmth and sleep, and water, so you can pack the cab before the freeze.",
+    "href": "/free/#free-checklist",
+    "label": "Get the free checklist"
+   }
   },
   {
    "slug": "printable-wall-art",
