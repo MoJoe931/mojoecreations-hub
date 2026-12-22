@@ -1,0 +1,26 @@
+/* SEO guide and showcase pages (added Dec 22, 2026). */
+.guide-prose { text-align: left; font-size: 1.05rem; line-height: 1.65; max-width: 46rem; margin: 0 auto; }
+.guide-prose p { margin: 0.7rem 0; }
+.guide-prose ul { margin: 0.6rem 0 0.8rem; padding-left: 1.3rem; }
+.guide-prose li { margin: 0.35rem 0; }
+.guide-prose a { font-weight: 650; }
+.guide-hero-img { display: block; width: min(60%, 16rem); height: auto; margin: 1rem auto 0; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.guide-note p { max-width: 46rem; margin: 1rem auto 0; padding: 0.8rem 1rem; border-left: 5px solid #b8860b; background: var(--cream, #f7f1e3); color: #133249; border-radius: 6px; text-align: left; }
+.table-scroll { overflow-x: auto; margin: 1rem auto; max-width: 60rem; }
+table.places { width: 100%; border-collapse: collapse; background: #fff; color: #133249; font-size: 0.97rem; text-align: left; }
+table.places th, table.places td { border: 1px solid rgba(19,50,73,.25); padding: 0.55rem 0.7rem; vertical-align: top; }
+table.places thead th { background: #133249; color: #fff; }
+table.places tbody th { font-weight: 700; min-width: 9rem; }
+.guide-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+.guide-card { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.1rem; border-radius: 12px; border: 2px solid var(--navy, #133249); background: var(--cream, #f7f1e3); color: #133249; text-decoration: none; text-align: left; }
+.guide-card:hover, .guide-card:focus-visible { box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.guide-card-title { font-weight: 800; font-size: 1.15rem; }
+.guide-card-text { line-height: 1.5; }
+.guide-card .shop-link { margin-top: auto; font-weight: 700; }
+.app-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+.app-card { background: var(--cream, #f7f1e3); color: #133249; border-radius: 12px; padding: 1rem 1.1rem; text-align: left; border: 1px solid rgba(19,50,73,.2); }
+.app-card h3 { margin: 0 0 0.3rem; }
+.app-kind { font-size: 0.92rem; margin: 0 0 0.5rem; }
+.app-status { font-weight: 700; }
+.app-links a { font-weight: 700; }
+.checklist-cta { padding-top: 0.5rem; }

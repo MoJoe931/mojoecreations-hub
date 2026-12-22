@@ -810,6 +810,12 @@
       "store": "Merch Shop (Printify)",
       "url": "https://shop.mojoecreations.com/product/35099613/no-limit-brake-parts-cleaner",
       "group": "no-limit-brake-parts"
+    },
+    "winter-trucker-guide-payhip": {
+      "to": "https://payhip.com/b/wKJme",
+      "item": "The Winter Trucker Survival & Cab Readiness Guide (PDF)",
+      "store": "Payhip",
+      "group": "winter-trucker-guide"
     }
   }
 }

@@ -53,3 +53,10 @@ This folder is ready for GitHub Pages or any free static host (Cloudflare Pages,
 - /free/ is the Free Stuff page (free Winter Cab Packing Checklist, preview image, links to the full $4.99 guide). The gold "Free Stuff" badge in the top-left of the home page, collection pages, and /free/ links there.
 - The newsletter box on the home page and /free/ posts to Gumroad's subscribe page (https://mojoecreations.gumroad.com/subscribe). Gumroad currently refuses its embeddable subscribe form for this account until the account is reviewed, so the box sends visitors to that page instead (assets/newsletter.js).
 - Styles: free.css. build.py generates /free/ and adds it to sitemap.xml.
+
+## SEO guide and showcase pages (added Dec 22, 2026)
+
+- data/seo-guides.json holds the copy for /guides/, /tennessee-haunted-cryptid-road-trip/, /winter-trucker-cab-prep/, /bigfoot-trucker-shirts/ and /android-road-apps/. guides_build.py renders them; build.py calls it, adds the pages to sitemap.xml, and links them from the home page, collection pages, /free/, and every footer.
+- Product entries for the guides can live in data/seo-guides.json ("products") or data/seo-collections.json. Every store link goes through a tracked /go/<slug>/ link.
+- The privacy and terms pages now also get Open Graph and Twitter tags.
+- Credit only Mojoe D and Mojoe Creations. Never call anything a bestseller or imply sales.

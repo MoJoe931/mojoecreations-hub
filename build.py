@@ -3,7 +3,11 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import guides_build  # noqa: E402  (SEO guide pages, added Dec 22, 2026)
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -14,13 +18,13 @@ DESCRIPTION = (
     "printable Tennessee wall art, and Tennessee folklore books like Haunted Tennessee. "
     "Designed by Mojoe D, a Tennessee truck driver."
 )
-TODAY = "2026-12-18"
+TODAY = "2026-12-22"
 STATIC_PAGES = [
     # (file, canonical path, description or None to leave as is)
     ("privacy.html", "/privacy.html", "Privacy policy for the Mojoe Creations website and Zoe, a private home assistant app run by Mojoe D."),
     ("terms.html", "/terms.html", "Terms of service for the Mojoe Creations website, which points visitors to the Mojoe Creations stores."),
-    ("sunday-drive-privacy.html", "/sunday-drive-privacy.html", None),
-    ("vehicle-retriever-privacy.html", "/vehicle-retriever-privacy.html", None),
+    ("sunday-drive-privacy.html", "/sunday-drive-privacy.html", "Privacy policy for Sunday Drive, an Android scenic road trip navigation app from Family Business Creations and Mojoe Creations: no account, no ads, no analytics."),
+    ("vehicle-retriever-privacy.html", "/vehicle-retriever-privacy.html", "Privacy policy for Vehicle Retriever, an offline Android app from Mojoe Creations for vehicle inspections, trip cost estimates, and bill-of-sale PDFs."),
 ]
 GA_MEASUREMENT_ID = "G-E5HN730LGJ"
 
@@ -161,6 +165,20 @@ def build_index(stores, sweaters, seo=None) -> str:
             '      <nav class="collections hero-collections" aria-label="Shop collections">'
             f'<ul class="coll-list">{items}</ul></nav>' + chr(10)
         )
+    guides = guides_build.load_guides()
+    guides_section = ""
+    if guides:
+        guides_section = guides_build.guides_nav_html(guides, "Free guides and road trip reading") + "\n"
+        footer_collections += "\n      " + guides_build.guides_footer_html(guides)
+        json_ld["@graph"].append({
+            "@type": "ItemList",
+            "@id": f"{SITE}/#guides",
+            "name": "Free guides from Mojoe Creations",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": nav, "url": f"{SITE}{href}"}
+                for i, (href, nav) in enumerate(guides_build.guide_links(guides), start=1)
+            ],
+        })
     ld = json.dumps(json_ld, indent=2, ensure_ascii=False)
     gtag = gtag_snippet()
 
@@ -195,7 +213,7 @@ def build_index(stores, sweaters, seo=None) -> str:
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=5" />
-  <link rel="stylesheet" href="collections.css?v=2" />
+  <link rel="stylesheet" href="collections.css?v=3" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="holiday.css?v=4" />
   <link rel="stylesheet" href="free.css?v=1" />
@@ -244,6 +262,7 @@ def build_index(stores, sweaters, seo=None) -> str:
 
 {collections_nav}
 
+{guides_section}
 {featured_section}
 
     <section id="christmas" aria-labelledby="xmas-title">
@@ -556,6 +575,15 @@ def homepage_itemlist(seo: dict) -> dict:
     }
 
 
+RELATED_GUIDES = {
+    "tennessee-folklore": "Plan a trip: free Tennessee guides",
+    "cryptid-shirts": "Free guides for cryptid fans",
+    "trucker-shirts": "Free guides for truck drivers",
+    "printable-wall-art": "Free Tennessee guides",
+    "gamer-shirts": "Free guides",
+}
+
+
 def build_collection(c: dict, seo: dict, stores: dict) -> str:
     url = f"{SITE}/{c['slug']}/"
     title = c["title"]
@@ -681,7 +709,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <link rel="stylesheet" href="/collections.css?v=2" />
+  <link rel="stylesheet" href="/collections.css?v=3" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="stylesheet" href="/free.css?v=1" />
@@ -713,6 +741,8 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
 
 {collections_nav_html(seo, "More collections", current=c['slug'])}
 
+{guides_build.guides_nav_html(guides_build.load_guides(), RELATED_GUIDES.get(c['slug'], "Free guides")) if guides_build.load_guides() else ""}
+
     <section aria-labelledby="stores-title">
       <div class="wrap">
         <h2 class="section-title" id="stores-title">All Mojoe Creations shops</h2>
@@ -727,6 +757,7 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
         {social}
       </ul>
       {footer_collections_html(seo)}
+      {guides_build.guides_footer_html(guides_build.load_guides()) if guides_build.load_guides() else ""}
       <p class="contact">Say hello at <a href="mailto:hellomojoe@mojoecreations.com">hellomojoe@mojoecreations.com</a></p>
       <p class="legal"><a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></p>
       <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D. Prices were checked on December 18, 2026 and can change on each store.</p>
@@ -737,9 +768,34 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
 """
 
 
+STATIC_TITLES = {
+    "/privacy.html": "Privacy Policy | Mojoe Creations",
+    "/terms.html": "Terms of Service | Mojoe Creations",
+    "/sunday-drive-privacy.html": "Privacy Policy | Sunday Drive | Mojoe Creations",
+    "/vehicle-retriever-privacy.html": "Privacy Policy | Vehicle Retriever | Mojoe Creations",
+}
+
+
 def upgrade_static_page(html: str, path: str) -> str:
     """Add GA, canonical, description, and social tags to hand-written pages (idempotent)."""
     head_add = []
+    desc = next((d for _f, pth, d in STATIC_PAGES if pth == path), None)
+    if 'property="og:title"' not in html and desc:
+        t = esc(STATIC_TITLES.get(path, "Mojoe Creations"))
+        head_add += [
+            '<meta name="robots" content="index, follow">' if 'name="robots"' not in html else "",
+            '<meta property="og:type" content="website">',
+            '<meta property="og:site_name" content="Mojoe Creations">',
+            f'<meta property="og:title" content="{t}">',
+            f'<meta property="og:description" content="{esc(desc)}">',
+            f'<meta property="og:url" content="{SITE}{path}">',
+            f'<meta property="og:image" content="{SITE}/assets/og-image.jpg">',
+            '<meta name="twitter:card" content="summary_large_image">',
+            f'<meta name="twitter:title" content="{t}">',
+            f'<meta name="twitter:description" content="{esc(desc)}">',
+            f'<meta name="twitter:image" content="{SITE}/assets/og-image.jpg">',
+        ]
+        head_add = [h for h in head_add if h]
     if 'rel="canonical"' not in html:
         head_add.append(f'<link rel="canonical" href="{SITE}{path}">')
     for fname, p, desc in STATIC_PAGES:
@@ -804,6 +860,8 @@ def build_free(stores: dict, seo: dict | None) -> str:
         for x in stores["social"]
     )
     footer_collections = footer_collections_html(seo) if seo else ""
+    if guides_build.load_guides():
+        footer_collections += "\n      " + guides_build.guides_footer_html(guides_build.load_guides())
     ld = json.dumps({
         "@context": "https://schema.org",
         "@graph": [
@@ -851,7 +909,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <link rel="stylesheet" href="/collections.css?v=2" />
+  <link rel="stylesheet" href="/collections.css?v=3" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="stylesheet" href="/free.css?v=1" />
@@ -960,6 +1018,21 @@ def main() -> None:
             (d / "index.html").write_text(build_collection(c, seo, stores), encoding="utf-8")
             pages.append((f"{SITE}/{c['slug']}/", "0.8"))
         pages.append((f"{SITE}/free/", "0.8"))
+    guides = guides_build.load_guides()
+    guide_pages = []
+    if guides:
+        links = json.loads((ROOT / "go" / "links.json").read_text())["links"]
+        merged = guides_build.all_products(seo, guides)
+        for g in guides["pages"]:
+            gpids = list(g.get("products", [])) + [pid for sec in g.get("sections", []) for pid in sec.get("products", [])]
+            for pid in gpids:
+                if merged[pid]["slug"] not in links:
+                    raise SystemExit(f"Guide {g['slug']} product {pid} uses unknown /go/ slug {merged[pid]['slug']}")
+            d = ROOT / g["slug"]
+            d.mkdir(exist_ok=True)
+            (d / "index.html").write_text(guides_build.build_guide_page(g, guides, seo, stores, sys.modules[__name__]), encoding="utf-8")
+            guide_pages.append((f"{SITE}/{g['slug']}/", g.get("priority", "0.7")))
+    pages.extend(guide_pages)
     for fname, path, _desc in STATIC_PAGES:
         f = ROOT / fname
         if f.exists():

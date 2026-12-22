@@ -1,0 +1,576 @@
+{
+ "updated": "2026-12-22",
+ "note": "SEO guide and showcase pages (added Dec 22, 2026). Store links use tracked /go/<slug>/ links. Never use a legal name, never call anything a bestseller or imply sales. Only list items that are live.",
+ "products": {
+  "winter-guide-gum": {
+   "slug": "winter-trucker-guide-gumroad",
+   "name": "The Winter Trucker Survival & Cab Readiness Guide (digital PDF)",
+   "store": "Gumroad",
+   "price": 4.99,
+   "kind": "book",
+   "format": "Digital PDF, 93 pages",
+   "image": "/assets/products/winter-trucker-guide.webp",
+   "w": 700,
+   "h": 1120,
+   "description": "A 93-page winter survival handbook for working truck drivers by Mojoe D: pre-winter rig and cab inspection, a 72-hour stranded-in-the-cab kit, cold-weather gear, staying warm safely, winter driving, chains and traction, and fill-in cab logs."
+  },
+  "winter-guide-payhip": {
+   "slug": "winter-trucker-guide-payhip",
+   "name": "The Winter Trucker Survival & Cab Readiness Guide (digital PDF, Payhip)",
+   "store": "Payhip",
+   "price": 4.99,
+   "kind": "book",
+   "format": "Digital PDF, 93 pages",
+   "image": "/assets/products/winter-trucker-guide.webp",
+   "w": 700,
+   "h": 1120,
+   "description": "The same 93-page winter survival handbook for working truck drivers by Mojoe D, sold as a digital PDF on Payhip."
+  },
+  "winter-checklist": {
+   "slug": "winter-cab-checklist-gumroad",
+   "name": "Free Winter Cab Packing Checklist (1-page printable)",
+   "store": "Gumroad",
+   "price": 0,
+   "kind": "freebie",
+   "format": "Free printable PDF, US Letter",
+   "image": "/assets/products/winter-cab-checklist-preview.webp",
+   "w": 850,
+   "h": 1100,
+   "description": "A free one-page printable checklist to pack a truck cab before the freeze and check it monthly all winter."
+  }
+ },
+ "pages": [
+  {
+   "slug": "guides",
+   "type": "hub",
+   "nav": "Guides",
+   "priority": "0.7",
+   "title": "Free Guides: Tennessee Road Trips & Winter Trucker Cab Prep | Mojoe Creations",
+   "description": "Free guides from Mojoe Creations by Mojoe D: a haunted and cryptid Tennessee road trip from west to east, winter trucker cab prep, Bigfoot and trucker tees, and Android road apps.",
+   "h1": "Free Guides from Mojoe Creations",
+   "intro": "Plain-English guides written around the books, shirts, and apps that Mojoe D makes as a working Tennessee truck driver. Read them for free, then follow the links to the books, free printables, and designs they mention.",
+   "cards": [
+    {
+     "href": "/tennessee-haunted-cryptid-road-trip/",
+     "title": "Haunted & Cryptid Tennessee Road Trip",
+     "text": "A west-to-east route across Tennessee, from Memphis ghosts and Shiloh to the Bell Witch, Franklin, and the Smokies, with the cryptid legends told along the way and tips for visiting with respect."
+    },
+    {
+     "href": "/winter-trucker-cab-prep/",
+     "title": "Winter Trucker Cab Prep Guide",
+     "text": "How to get your rig, your cab, and yourself ready before the first hard freeze, plus the free one-page Winter Cab Packing Checklist."
+    },
+    {
+     "href": "/bigfoot-trucker-shirts/",
+     "title": "Bigfoot & Trucker Graphic Tees",
+     "text": "Bigfoot, Sasquatch, and trucker humor shirts designed by a real truck driver, with gift ideas for drivers, hikers, and cryptid fans."
+    },
+    {
+     "href": "/android-road-apps/",
+     "title": "Android Road Trip & Trucker Apps",
+     "text": "The Android apps Mojoe Creations is building for scenic drives, truckers, cab rest, and life on the road."
+    }
+   ]
+  },
+  {
+   "slug": "tennessee-haunted-cryptid-road-trip",
+   "type": "article",
+   "nav": "Tennessee Road Trip Guide",
+   "priority": "0.8",
+   "title": "Haunted & Cryptid Tennessee Road Trip: West to East Guide | Mojoe Creations",
+   "description": "Plan a haunted and cryptid Tennessee road trip from Memphis to the Smokies: the Bell Witch, Chapel Hill ghost light, Franklin, Brushy Mountain, plus Tennessee Bigfoot legends.",
+   "h1": "Haunted & Cryptid Tennessee Road Trip: A West-to-East Guide",
+   "intro": "Tennessee is a long state, and its ghost stories and creature legends change as you drive from the Mississippi River to the Smoky Mountains. This free guide lays out a haunted and cryptid road trip across all three Grand Divisions, west to east, the same order Mojoe D uses in his Tennessee field guides. It tells you what each place is known for, whether it is public, ticketed, or private, and how to visit without causing trouble.",
+   "hero_image": "haunted-amazon",
+   "sections": [
+    {
+     "h2": "How to plan a Tennessee ghost and cryptid road trip",
+     "html": "<p>Most people only see one corner of Tennessee. A west-to-east drive lets you follow the stories the way they spread: river and swamp legends in the west, the famous hauntings of Middle Tennessee, and mountain folklore in the east. Plan on three to five days if you want to stop and tour, or treat this as a list of side trips for a longer vacation.</p><ul><li><strong>Check hours before you drive.</strong> House museums, tours, and state historic sites change hours by season, and some close in winter.</li><li><strong>Book ticketed tours ahead.</strong> Popular tours in Franklin, Nashville, and Adams can fill up on weekends and in October.</li><li><strong>Respect private property.</strong> Some famous haunted places are private homes or businesses. Visit only the way the owners allow, or not at all.</li><li><strong>Keep a notebook.</strong> Write down the date, weather, and what you saw or heard while it is fresh.</li></ul>"
+    },
+    {
+     "h2": "Stop 1: West Tennessee, from Memphis to the river country",
+     "html": "<p>Start in Memphis, on the bluffs above the Mississippi. West Tennessee has fewer famous monsters than people expect, but it has plenty of ghost stories tied to old buildings, battlefields, and cemeteries.</p>",
+     "places": [
+      [
+       "Elmwood Cemetery",
+       "Memphis",
+       "One of the South's best-known historic cemeteries. A real, working cemetery: visit during published hours and stay on the roads and paths."
+      ],
+      [
+       "Orpheum Theatre",
+       "Memphis",
+       "A working historic theater with a famous house ghost story about a girl named Mary. Go to a show or an official tour."
+      ],
+      [
+       "Earnestine & Hazel's",
+       "Memphis",
+       "A historic building and working bar known for ghost stories, including a piano said to play by itself. Open to paying customers 21 and over."
+      ],
+      [
+       "Woodruff-Fontaine House",
+       "Memphis",
+       "A Victorian house museum with stories of a lady in period dress, tied to the grief of the Woodruff family."
+      ],
+      [
+       "Shiloh National Military Park",
+       "Hardin County",
+       "A National Park Service battlefield. Stories gather around the Bloody Pond, but the real history of the 1862 battle comes first."
+      ]
+     ],
+     "after": "<p><strong>Cryptid lore of the west:</strong> The river bottoms and hardwood swamps of West Tennessee have their own \"swamp ape\" stories, and just across the river in Arkansas sit the White River Monster of Newport and the Fouke, or Boggy Creek, Monster. In 1871, newspapers reprinted a report of a hairy \"wildman\" in McNairy County. Reelfoot Lake, formed by the New Madrid earthquakes of 1811 and 1812, carries the legend of Chief Reelfoot and strange stories of its own.</p>"
+    },
+    {
+     "h2": "Stop 2: Middle Tennessee, the Bell Witch, Nashville, and Franklin",
+     "html": "<p>Middle Tennessee holds the state's most famous haunting, the Bell Witch of Adams, along with a cluster of historic homes and battlefields around Nashville and Franklin.</p>",
+     "places": [
+      [
+       "The Bell Witch of Adams",
+       "Adams, Robertson County",
+       "The best-known haunting in Tennessee, centered on the Bell family around 1817 to 1821. Bell Witch Cave is privately owned, so go only on an official paid tour."
+      ],
+      [
+       "The Chapel Hill Ghost Light",
+       "Chapel Hill, Marshall County",
+       "A strange light told about for decades, with versions like the Headless Signalman. The legend is tied to an active railroad: view only from public ground and never walk the tracks."
+      ],
+      [
+       "Ryman Auditorium",
+       "Nashville",
+       "The historic home of country music, with stories of Captain Ryman and performers on the stage. Take a tour or see a show."
+      ],
+      [
+       "Union Station Hotel",
+       "Nashville",
+       "A grand old railroad station turned hotel, known for the story of Abigail and Room 711."
+      ],
+      [
+       "The Hermitage",
+       "Nashville",
+       "Andrew Jackson's home. Ghost stories circulate, but it is first a historic site. Buy tickets from the official site."
+      ],
+      [
+       "Carnton, the Carter House, and the Lotz House",
+       "Franklin",
+       "Civil War houses tied to the Battle of Franklin, each with its own stories. Visit on official tours."
+      ],
+      [
+       "The Athenaeum Rectory",
+       "Columbia",
+       "A striking Gothic Revival house museum that shares its own legends on tours."
+      ],
+      [
+       "Stones River National Battlefield",
+       "Murfreesboro",
+       "A National Park Service battlefield with stories of phantom campfires and marching at dusk."
+      ],
+      [
+       "Thomas House Hotel",
+       "Red Boiling Springs",
+       "A historic hotel that hosts official ghost-hunt weekends."
+      ],
+      [
+       "Sewanee",
+       "Franklin County",
+       "A university campus famous for student ghost stories, including the Headless Gownsman."
+      ]
+     ],
+     "after": "<p><strong>Cryptid lore of Middle Tennessee:</strong> The White Bluff Screamer of Dickson County is a screaming sound in the Trace Creek hollers that locals have talked about for generations. In 1976, Flintville in Lincoln County, near the Alabama line, had a run of \"giant, hairy monster\" reports that drew police and armed searchers, with reports of big footprints and a skunk-like smell.</p>"
+    },
+    {
+     "h2": "Stop 3: East Tennessee, from Chattanooga to the Smokies",
+     "html": "<p>East Tennessee climbs onto the Cumberland Plateau and into the Appalachians. Its legends lean toward old hotels, prisons, forts, and mountain folklore.</p>",
+     "places": [
+      [
+       "The Read House",
+       "Chattanooga",
+       "A historic hotel famous for Room 311. Book a regular room; you cannot demand a tour of an occupied guest room."
+      ],
+      [
+       "Hales Bar Dam Powerhouse",
+       "Marion County",
+       "A private historic powerhouse with ghost stories from its construction days. Go only on a reserved tour."
+      ],
+      [
+       "The Craigmiles Mausoleum",
+       "Cleveland",
+       "Known for red stains that appear on its white marble. It sits on active church grounds, so view it from outside."
+      ],
+      [
+       "Historic Brushy Mountain State Penitentiary",
+       "Petros, Morgan County",
+       "A former state prison with daytime tours and ticketed paranormal programs."
+      ],
+      [
+       "Historic Rugby",
+       "Morgan County",
+       "A preserved Victorian village founded by English settlers, with its own gentle ghost stories."
+      ],
+      [
+       "Fort Loudoun State Historic Park",
+       "Vonore",
+       "A reconstructed 1750s fort with stories of a soldier on the walls at dusk."
+      ],
+      [
+       "Bijou Theatre and Blount Mansion",
+       "Knoxville",
+       "A historic theater and a historic house museum, both part of Knoxville's ghost lore."
+      ],
+      [
+       "Elkmont Historic District",
+       "Great Smoky Mountains",
+       "Rows of empty resort cottages that earned Elkmont the nickname of ghost town. A parking tag is required."
+      ],
+      [
+       "The Chester Inn",
+       "Jonesborough",
+       "Tennessee's oldest town starts its October ghost walks here."
+      ],
+      [
+       "Rotherwood Mansion",
+       "Kingsport",
+       "Famous for the Lady in White story, but it is a private home. Do not visit, pull into the driveway, or photograph it."
+      ]
+     ],
+     "after": "<p><strong>Cryptid lore of the east:</strong> Old Green Eyes is a legend of the Chickamauga battlefield shared by southeast Tennessee and northwest Georgia. The Wampus Cat, rooted in Cherokee and Appalachian legend, made headlines in East Tennessee newspapers in 1918. The \"Tennessee Wildman\" has been reported around Elizabethton and the northeast ridges, and the Smokies hold older Cherokee stories such as Spearfinger and the Nunnehi, which are living traditions and deserve to be told with respect.</p>"
+    },
+    {
+     "h2": "Rules for visiting haunted places with respect",
+     "html": "<ul><li>If a place is someone's home, leave it alone. Being famous in ghost stories does not make a house public.</li><li>Stay off railroad tracks and rights-of-way. They are private, and they are dangerous.</li><li>Cemeteries and battlefields are places where real people are buried. Keep your voice down and stay on paths.</li><li>Do not trespass at night to \"investigate.\" Go on official tours and ticketed events.</li><li>Leave every place as you found it.</li></ul>"
+    }
+   ],
+   "products_heading": "Books and prints for your Tennessee road trip",
+   "products_text": "Take the stories with you. These are the Tennessee field guides, journals, and vintage-style posters from Mojoe Creations that match this route.",
+   "products": [
+    "haunted-amazon",
+    "haunted-hardcover",
+    "haunted-gum",
+    "beautiful-gum",
+    "cryptid-journal-gum",
+    "bell-witch-gum",
+    "chapel-hill-gum",
+    "ridge-walker-gum",
+    "bundle-gum"
+   ],
+   "related": [
+    [
+     "/tennessee-folklore/",
+     "Tennessee folklore gifts and books"
+    ],
+    [
+     "/cryptid-shirts/",
+     "Cryptid shirts"
+    ],
+    [
+     "/printable-wall-art/",
+     "Printable Tennessee wall art"
+    ],
+    [
+     "/guides/",
+     "All free guides"
+    ]
+   ],
+   "faq": [
+    [
+     "What is the most famous haunted place in Tennessee?",
+     "The Bell Witch of Adams, in Robertson County, is Tennessee's best-known haunting. The story centers on the Bell family around 1817 to 1821."
+    ],
+    [
+     "Can you visit the Bell Witch Cave?",
+     "Yes, but only on an official paid tour, because the cave is privately owned."
+    ],
+    [
+     "Can you see the Chapel Hill ghost light?",
+     "People have reported it for decades, but the legend is tied to an active railroad. Never walk the tracks; view only from public ground."
+    ],
+    [
+     "Which way should a Tennessee road trip go?",
+     "This guide runs west to east, from Memphis across Middle Tennessee to the Smokies, the same order used in the Haunted Tennessee and Beautiful Tennessee field guides by Mojoe D."
+    ],
+    [
+     "Does Tennessee have Bigfoot legends?",
+     "Yes. Tennessee has swamp ape stories in the west, the 1976 Flintville Monster reports in Lincoln County, and wildman reports from the northeast mountain ridges."
+    ]
+   ]
+  },
+  {
+   "slug": "winter-trucker-cab-prep",
+   "type": "article",
+   "nav": "Winter Trucker Cab Prep",
+   "priority": "0.8",
+   "title": "Winter Trucker Cab Prep: Checklist & Survival Tips | Mojoe Creations",
+   "description": "A winter trucker cab prep guide from a working driver: pre-winter rig inspection, a 72-hour stranded kit, safe cab heat, chains, and a free printable Winter Cab Packing Checklist.",
+   "h1": "Winter Trucker Cab Prep: Get Your Rig, Cab, and Kit Ready Before the Freeze",
+   "intro": "Winter on the road punishes anything you forgot to check in the fall. This free guide walks through the cab prep a working driver should do before the first hard freeze: the truck, a 72-hour stranded kit, warm clothes, safe heat, and traction. It comes from The Winter Trucker Survival & Cab Readiness Guide by Mojoe D, a Tennessee truck driver, and pairs with the free one-page Winter Cab Packing Checklist.",
+   "hero_image": "winter-guide",
+   "disclaimer": "General information only, from one working driver to another. Your company policy, your truck manufacturer's manual, and the laws where you drive always come first. This is not medical advice; in an emergency call 911.",
+   "sections": [
+    {
+     "h2": "1. Inspect the truck in the fall, before the cold finds the weak spots",
+     "html": "<p>The cheapest time to fix a winter problem is before winter. Go through the rig while the weather is still mild:</p><ul><li><strong>Batteries:</strong> load-test them, don't just check voltage, and clean the terminals.</li><li><strong>Fuel:</strong> add anti-gel before the fuel gets cold and before you fuel up. Carry emergency gelled-fuel treatment and a spare fuel filter with the right part number.</li><li><strong>Air system:</strong> moisture is the enemy. Service the air dryer and drain the tanks, and carry spare gladhand seals.</li><li><strong>Visibility:</strong> winter wiper blades, winter washer fluid plus an extra jug, and a defrost and heater that work on every speed.</li><li><strong>Coolant, tires, and lights:</strong> test the coolant freeze point, check tread and cold tire pressure, and keep lights and reflectors clean and working.</li><li><strong>Cab:</strong> check door seals, and keep lock de-icer in your coat pocket, not in the truck.</li></ul>"
+    },
+    {
+     "h2": "2. Build a 72-hour stranded-in-the-cab kit",
+     "html": "<p>Sooner or later a winter driver gets stuck: an interstate closed by a wreck, a pass shut down by snow, or a breakdown with road service hours away. Pack as if you could be in the cab for three days with no store and no heat.</p><ul><li><strong>Food:</strong> about nine meals that need no cooking or refrigeration, such as pop-top soups and stews, tuna or chicken pouches, peanut butter and crackers, jerky, trail mix, and fruit cups. Keep a manual can opener in the food bag.</li><li><strong>Water:</strong> at least three gallons stored inside the cab where it won't freeze solid. Don't fill jugs to the top.</li><li><strong>Warmth:</strong> a cold-rated sleeping bag, wool or fleece blankets, two emergency space blankets, and hand and toe warmers.</li><li><strong>Light and power:</strong> a headlamp and flashlight with spare batteries, a lantern, and a charged power bank.</li><li><strong>First aid and personal items:</strong> a first-aid kit, extra days of your medications, and toilet paper, wipes, and emergency toilet bags.</li></ul><p>Emergency food is not snack food. If you eat it, replace it.</p>"
+    },
+    {
+     "h2": "3. Pack clothes and boots you will actually wear",
+     "html": "<p>Winter gear only helps if you wear it. If a coat is too bulky to drive in, it stays in the bunk, and you end up outside in a hoodie when the weather turns. Choose layers you can work in: wool or synthetic base layers (no cotton), a fleece or insulated vest, a windproof and waterproof jacket, and insulated bibs or coveralls. Wear insulated waterproof boots, keep two or more pairs of dry wool socks in a zip bag, and pack waterproof gloves with liners and a dry spare pair, plus a neck gaiter or balaclava and a hi-vis vest.</p>"
+    },
+    {
+     "h2": "4. Stay warm safely when the truck can't run",
+     "html": "<p>Carbon monoxide is the biggest danger in a stranded cab, because it can kill in your sleep.</p><ul><li>Keep a carbon monoxide detector in the sleeper and fresh batteries in it.</li><li>Check that your exhaust is clear before you settle in, and in heavy snow set an alarm to check again.</li><li>If you get a headache, dizziness, or nausea while idling, get fresh air first, shut the engine down, and call 911.</li><li>Never use a fuel-burning space heater in the cab.</li><li>Close the bunk curtain and cover the windows to hold heat, and save battery power.</li><li>In most cases, stay with the truck.</li></ul>"
+    },
+    {
+     "h2": "5. Traction, chains, and getting unstuck",
+     "html": "<p>Carry a folding shovel, kitty litter or sand in a lidded bucket, and heavy-duty traction mats. If you carry chains, make sure they are the right size, bring tighteners and repair links, and practice putting them on before you need them on the side of a frozen road. Jumper cables or a jump pack, a rubber mallet, and an ice chipper help with frozen brakes, fifth wheels, and doors. Know your state's chain laws, which vary.</p>"
+    },
+    {
+     "h2": "6. Winter driving reminders",
+     "html": "<ul><li>Slow down, then slow down some more. Leave extra following distance.</li><li>Watch for black ice on bridges and overpasses.</li><li>Be careful with engine brakes and retarders on slick roads.</li><li>Expect weather to change with elevation on grades and plateaus, and watch for high wind, blowing snow, freezing rain, and sleet.</li><li>Know when to park it. No load is worth your life.</li></ul>"
+    },
+    {
+     "h2": "7. Keep your emergency numbers where you can reach them",
+     "html": "<p>Write down dispatch, road service, insurance, personal emergency contacts, your truck and trailer details, and state 511 road condition lines, and keep them in the cab. Fill them in before winter, not while you are stuck.</p>"
+    }
+   ],
+   "checklist": true,
+   "products_heading": "The full winter handbook and the free checklist",
+   "products_text": "The free checklist covers the packing list. The full 93-page guide goes deeper on every step above, with quick rules at the end of each chapter and fill-in logs for contacts, chain practice, and winter trips.",
+   "products": [
+    "winter-checklist",
+    "winter-guide-gum",
+    "winter-guide-payhip"
+   ],
+   "related": [
+    [
+     "/free/",
+     "Free Stuff downloads"
+    ],
+    [
+     "/trucker-shirts/",
+     "Funny trucker shirts"
+    ],
+    [
+     "/bigfoot-trucker-shirts/",
+     "Bigfoot and trucker tees"
+    ],
+    [
+     "/guides/",
+     "All free guides"
+    ]
+   ],
+   "faq": [
+    [
+     "What should a truck driver keep in the cab for winter?",
+     "Plan for three days stuck: food that needs no cooking, at least three gallons of water stored inside the cab, a cold-rated sleeping bag and blankets, lights and a power bank, a first-aid kit and medications, warm layers and boots, traction gear, and a tested carbon monoxide detector."
+    ],
+    [
+     "When should anti-gel be added to diesel?",
+     "Before the fuel gets cold, and before you fuel up. Adding it after fuel has gelled is too late."
+    ],
+    [
+     "How do truckers avoid carbon monoxide in the sleeper?",
+     "Use a carbon monoxide detector with fresh batteries, check that the exhaust is clear before sleeping, and never use a fuel-burning space heater in the cab."
+    ],
+    [
+     "Is the Winter Cab Packing Checklist free?",
+     "Yes. It is a free one-page printable on US Letter paper, meant to be taped inside a sleeper cabinet door and checked monthly through the winter."
+    ],
+    [
+     "Who wrote the Winter Trucker Survival and Cab Readiness Guide?",
+     "Mojoe D, a working Tennessee truck driver, for Mojoe Creations."
+    ]
+   ]
+  },
+  {
+   "slug": "bigfoot-trucker-shirts",
+   "type": "collection",
+   "nav": "Bigfoot & Trucker Tees",
+   "priority": "0.8",
+   "title": "Bigfoot & Trucker Graphic Tees: Funny Sasquatch Shirts | Mojoe Creations",
+   "description": "Bigfoot and trucker graphic tees by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, Cryptids Don't Scare Me, Ridge Walker, Skunk Ape, and Sasquatch designs.",
+   "h1": "Bigfoot & Trucker Graphic Tees",
+   "intro": "Bigfoot and truck drivers have a lot in common: long nights, back roads, and stories nobody quite believes. Mojoe Creations puts both together, because the designs come from Mojoe D, a working Tennessee truck driver who draws cryptids, sleeper-cab jokes, and road humor. This page gathers the Bigfoot, Sasquatch, and trucker graphic tees in one place, with ideas for who each one suits.",
+   "sections": [
+    {
+     "h2": "Trucker shirts with a cryptid twist",
+     "text": "Bigfoot trucker humor and the sleeper-cab cryptid joke, made for drivers and anyone who loves the road.",
+     "products": [
+      "trucker-pf",
+      "trucker-tp",
+      "sleeper-tp",
+      "sleeper-sh"
+     ]
+    },
+    {
+     "h2": "Bigfoot and Sasquatch shirts",
+     "text": "Bigfoot humor, vintage Sasquatch trail art, and the Ridge Walker of the Tennessee ridges.",
+     "products": [
+      "bigfoot-tp",
+      "sasquatch-1974-tp",
+      "sasquatch-step-pf",
+      "ridge-walker-shirt",
+      "merry-cryptid-tp"
+     ]
+    },
+    {
+     "h2": "Southern cryptid cousins",
+     "text": "The Florida Skunk Ape, plus cryptid hunter and hide-and-seek designs.",
+     "products": [
+      "skunk-ape-tp",
+      "skunk-ape-pf",
+      "cryptid-hunter-tp",
+      "respect-cryptids-tp",
+      "hide-seek-tp"
+     ]
+    },
+    {
+     "h2": "Blue-collar and driving humor",
+     "text": "Heavy equipment, manual transmissions, and driving away from your problems.",
+     "products": [
+      "heavy-equip-pf",
+      "classically-tp",
+      "driving-away-tp"
+     ]
+    }
+   ],
+   "prose": [
+    {
+     "h2": "Gift ideas for truckers, hikers, and cryptid fans",
+     "html": "<ul><li><strong>For the driver who has seen everything:</strong> I'm a Trucker, We've Seen It All, a Bigfoot trucker design.</li><li><strong>For the overnight sleeper-cab crowd:</strong> Cryptids Don't Scare Me: Scratching on the Sleeper.</li><li><strong>For hikers and campers:</strong> Ridge Walker Tennessee, 1974 Sasquatch Trail Recovery, or Respect the Local Cryptids.</li><li><strong>For holiday parties:</strong> Sasquatch Your Step or Merry Cryptid ugly Christmas sweater tees.</li><li><strong>For mechanics and equipment operators:</strong> Heavy Equipment Operator or Classically Trained.</li></ul><p>Ugly Christmas sweater tees are t-shirts printed with a sweater-style design, so they work for holiday parties without the bulk of a knit sweater.</p>"
+    }
+   ],
+   "related": [
+    [
+     "/trucker-shirts/",
+     "All trucker shirts"
+    ],
+    [
+     "/cryptid-shirts/",
+     "All cryptid shirts"
+    ],
+    [
+     "/winter-trucker-cab-prep/",
+     "Winter trucker cab prep guide"
+    ],
+    [
+     "/tennessee-haunted-cryptid-road-trip/",
+     "Haunted and cryptid Tennessee road trip"
+    ]
+   ],
+   "faq": [
+    [
+     "Who designs Mojoe Creations Bigfoot and trucker shirts?",
+     "Mojoe D, a working Tennessee truck driver who draws and writes the designs himself."
+    ],
+    [
+     "What is a good shirt gift for a truck driver?",
+     "A design that jokes about life on the road, like I'm a Trucker, We've Seen It All or Cryptids Don't Scare Me, suits drivers who like humor about long hauls and sleeper cabs."
+    ],
+    [
+     "Where are the shirts printed and shipped from?",
+     "Each shirt is printed on demand by the store listed on its card, such as TeePublic, the Printful shop, or the Merch Shop. The card links straight to that store's product page."
+    ]
+   ]
+  },
+  {
+   "slug": "android-road-apps",
+   "type": "apps",
+   "nav": "Android Road Apps",
+   "priority": "0.7",
+   "title": "Android Road Trip, Trucker & Navigation Apps | Mojoe Creations",
+   "description": "Android apps from Mojoe Creations for road trips, truckers, and life on the road: Sunday Drive scenic navigation, Vehicle Retriever, Mojo Maps, Big Rig Buddy, and Cab Rest.",
+   "h1": "Android Road Trip, Trucker & Navigation Apps from Mojoe Creations",
+   "intro": "Mojoe D spends his working days behind the wheel, so the Android apps from Mojoe Creations are built around real driving: scenic back-road trips, finding a used vehicle, trucker navigation, sleep in the sleeper cab, and keeping up with maintenance. Here is what each app is for and where it stands.",
+   "apps": [
+    {
+     "name": "Sunday Drive",
+     "kind": "Scenic road trip navigation",
+     "status": "In testing on Google Play",
+     "text": "A laid-back navigation app for scenic drives on back roads, with spoken directions and optional read-aloud notes on historical markers as you pass them. It has no account, no ads, and no analytics.",
+     "links": [
+      [
+       "Privacy policy",
+       "/sunday-drive-privacy.html"
+      ]
+     ]
+    },
+    {
+     "name": "Vehicle Retriever",
+     "kind": "Used vehicle buying helper",
+     "status": "In Google Play closed testing",
+     "text": "An offline app for picking up a vehicle: an inspection checklist, a cost and tow calculator for price, miles, fuel, rental, tolls, and lodging, and bill-of-sale PDFs you can sign on screen. It works without internet and asks for no permissions.",
+     "links": [
+      [
+       "Privacy policy",
+       "/vehicle-retriever-privacy.html"
+      ]
+     ]
+    },
+    {
+     "name": "Mojo Maps",
+     "kind": "Themed navigation",
+     "status": "In development and testing",
+     "text": "A navigation app with fun map themes, including a trucker theme with CB-style lingo, plus real-world touches like a train whistle near railroad crossings."
+    },
+    {
+     "name": "Big Rig Buddy",
+     "kind": "Trucker GPS",
+     "status": "In development and testing",
+     "text": "A trucker GPS built for big rigs, with rig profile settings for height, weight, and length, truck-route priority, and warnings for low bridges and roads where trucks are not allowed."
+    },
+    {
+     "name": "Cab Rest",
+     "kind": "Sleeper cab sleep sounds and alarm",
+     "status": "In development and testing",
+     "text": "Sleep sounds and an alarm made for resting in a sleeper cab, with real recorded sounds that can be layered, and sleep-spot marking that opens in other apps."
+    },
+    {
+     "name": "Maintenance Passport",
+     "kind": "Vehicle maintenance log",
+     "status": "In development and testing",
+     "text": "A logbook app for keeping track of vehicle maintenance."
+    },
+    {
+     "name": "Photo Nav",
+     "kind": "Photo spot navigation",
+     "status": "In development and testing",
+     "text": "Pick a photo from your camera roll and navigate back to the GPS spot where it was taken."
+    }
+   ],
+   "apps_note": "Apps that are still in testing are not yet available for public download. This page will be updated with Google Play links as each app is released.",
+   "related": [
+    [
+     "/winter-trucker-cab-prep/",
+     "Winter trucker cab prep guide"
+    ],
+    [
+     "/trucker-shirts/",
+     "Funny trucker shirts"
+    ],
+    [
+     "/tennessee-haunted-cryptid-road-trip/",
+     "Haunted and cryptid Tennessee road trip"
+    ],
+    [
+     "/guides/",
+     "All free guides"
+    ]
+   ],
+   "faq": [
+    [
+     "Who makes these Android apps?",
+     "Mojoe D designs them for Mojoe Creations. Some are published under the Google Play developer name Family Business Creations."
+    ],
+    [
+     "Does Sunday Drive collect my data?",
+     "No. Sunday Drive has no account, no ads, and no analytics, and it does not collect, store, or sell personal information. Location is used only to show where you are, plan routes, and give directions."
+    ],
+    [
+     "Does Vehicle Retriever need internet?",
+     "No. Vehicle Retriever works offline and does not request internet access."
+    ]
+   ]
+  }
+ ]
+}
