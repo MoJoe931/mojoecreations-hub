@@ -1,6 +1,6 @@
 {
   "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "allowed_hosts": [
     "teepublic.com",
     "shop.mojoecreations.com",
@@ -828,6 +828,492 @@
       "store": "TeePublic",
       "url": "https://www.teepublic.com/t-shirt/101926408-this-little-light-of-mine-check-engine-light",
       "group": "check-engine-light"
+    },
+    "tired-afraid-out-of-spell-slots-teepublic": {
+      "item": "Tired, Afraid, and Out of Spell Slots",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583170-tired-afraid-and-out-of-spell-slots",
+      "group": "tired-afraid-out-of-spell-slots"
+    },
+    "chaotic-trash-alignment-teepublic": {
+      "item": "Chaotic Trash Alignment",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583626-chaotic-trash-alignment",
+      "group": "chaotic-trash-alignment"
+    },
+    "please-do-not-pet-the-luggage-teepublic": {
+      "item": "Please Do Not Pet the Luggage Until It Settles",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929422-please-do-not-pet-the-luggage-until-it-settles",
+      "group": "please-do-not-pet-the-luggage"
+    },
+    "potion-sellers-liability-waiver-teepublic": {
+      "item": "Potion Seller's Liability Waiver",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101928930-potion-sellers-liability-waiver",
+      "group": "potion-sellers-liability-waiver"
+    },
+    "royal-wizard-capital-gains-audit-teepublic": {
+      "item": "Royal Wizard Capital Gains Audit",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583421-royal-wizard-capital-gains-audit",
+      "group": "royal-wizard-capital-gains-audit"
+    },
+    "esoteric-sacred-geometry-d20-teepublic": {
+      "item": "Esoteric Sacred Geometry D20",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583607-esoteric-sacred-geometry-d20",
+      "group": "esoteric-sacred-geometry-d20"
+    },
+    "emotional-support-skeletons-teepublic": {
+      "item": "Emotional Support Skeletons: They Don't Judge",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929538-emotional-support-skeletons-they-dont-judge",
+      "group": "emotional-support-skeletons"
+    },
+    "order-of-the-unpainted-army-teepublic": {
+      "item": "Order of the Unpainted Army",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583639-order-of-the-unpainted-army",
+      "group": "order-of-the-unpainted-army"
+    },
+    "royal-weaponsmith-frying-pan-teepublic": {
+      "item": "Royal Weaponsmith Shop: Plus Three Fire Damage Frying Pan",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102243280-royal-weaponsmith-shop-plus-three-fire-damage-fryi",
+      "group": "royal-weaponsmith-frying-pan"
+    },
+    "fantasy-artificer-more-gears-teepublic": {
+      "item": "Fantasy Artificer: If It Ain't Broke, Add More Gears",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103231182-fantasy-artificer-if-it-aint-broke-add-more-gears",
+      "group": "fantasy-artificer-more-gears"
+    },
+    "off-to-dilly-dally-teepublic": {
+      "item": "Off To Dilly Dally: Side Quests & Snacks Only",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103230792-off-to-dilly-dally-side-quests-and-snacks-only",
+      "group": "off-to-dilly-dally"
+    },
+    "adopt-dont-conjure-familiars-teepublic": {
+      "item": "Adopt Don't Conjure: Retired Familiars Sanctuary",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929455-adopt-dont-conjure-retired-familiars-sanctuary",
+      "group": "adopt-dont-conjure-familiars"
+    },
+    "meowy-critmas-dice-teepublic": {
+      "item": "Meowy Critmas: Knocking Dice Off The Table",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103223101-meowy-critmas-knocking-dice-off-the-table",
+      "group": "meowy-critmas-dice"
+    },
+    "festive-squad-teepublic": {
+      "item": "Festive Squad: Roll for Initiative ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103050243-festive-squad",
+      "group": "festive-squad"
+    },
+    "potion-of-eggnog-teepublic": {
+      "item": "Potion of Eggnog ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103108868-potion-of-eggnog",
+      "group": "potion-of-eggnog"
+    },
+    "definitely-just-a-normal-squirrel-teepublic": {
+      "item": "Definitely Just a Normal Squirrel",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103612643-definitely-just-a-normal-squirrel",
+      "group": "definitely-just-a-normal-squirrel"
+    },
+    "you-cannot-fast-travel-teepublic": {
+      "item": "You Cannot Fast Travel When Enemies Are Nearby",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101975016-you-cannot-fast-travel-enemies-are-nearby",
+      "group": "you-cannot-fast-travel"
+    },
+    "rage-quit-alt-f4-teepublic": {
+      "item": "I Don't Rage Quit, I Strategically Execute Alt F4",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929465-i-dont-rage-quit-i-strategically-execute-alt-f4",
+      "group": "rage-quit-alt-f4"
+    },
+    "sorry-im-late-save-point-teepublic": {
+      "item": "Sorry I'm Late, I Had To Get To A Save Point",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102243019-sorry-im-late-i-had-to-get-to-a-save-point",
+      "group": "sorry-im-late-save-point"
+    },
+    "locked-in-touch-grass-teepublic": {
+      "item": "Locked In: I'll Touch Grass In The Next Patch",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103224461-locked-in-ill-touch-grass-in-the-next-patch",
+      "group": "locked-in-touch-grass"
+    },
+    "1986-group-b-arcade-checkpoint-teepublic": {
+      "item": "1986 Group B Arcade Checkpoint",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583050-1986-group-b-arcade-checkpoint",
+      "group": "1986-group-b-arcade-checkpoint"
+    },
+    "click-clack-roll-initiative-teepublic": {
+      "item": "Click Clack Roll Initiative",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103224801-click-clack-roll-initiative",
+      "group": "click-clack-roll-initiative"
+    },
+    "merry-christmas-final-boss-teepublic": {
+      "item": "Merry Christmas Final Boss ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103050126-merry-christmas-final-boss",
+      "group": "merry-christmas-final-boss"
+    },
+    "achievement-unlocked-holidays-teepublic": {
+      "item": "Achievement Unlocked: Survived the Holidays ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103108832-achievement-unlocked-survived-the-holidays",
+      "group": "achievement-unlocked-holidays"
+    },
+    "still-looking-for-the-any-key-teepublic": {
+      "item": "Still Looking for the Any Key",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101928820-still-looking-for-the-any-key",
+      "group": "still-looking-for-the-any-key"
+    },
+    "need-all-these-keyboards-teepublic": {
+      "item": "Yes, I Really Do Need All These Keyboards",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103231749-yes-i-really-do-need-all-these-keyboards",
+      "group": "need-all-these-keyboards"
+    },
+    "survived-monday-litrpg-teepublic": {
+      "item": "Survived Monday, LitRPG Edition",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583598-survived-monday-litrpg-edition",
+      "group": "survived-monday-litrpg"
+    },
+    "welder-tarot-card-teepublic": {
+      "item": "The Welder Tarot Card",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583206-the-welder-tarot-card",
+      "group": "welder-tarot-card"
+    },
+    "no-limit-brake-parts-cleaner-teepublic": {
+      "item": "No Limit Brake Parts Cleaner",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583242-no-limit-brake-parts-cleaner",
+      "group": "no-limit-brake-parts-cleaner"
+    },
+    "whisker-works-garage-teepublic": {
+      "item": "Whisker Works Garage: Shop Cat Supervisor",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103612584-whisker-works-garage-shop-cat-supervisor",
+      "group": "whisker-works-garage"
+    },
+    "measure-once-cuss-twice-teepublic": {
+      "item": "Measure Once Cuss Twice",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101928878-measure-once-cuss-twice",
+      "group": "measure-once-cuss-twice"
+    },
+    "i-fix-stuff-and-i-know-things-teepublic": {
+      "item": "That's What I Do, I Fix Stuff and I Know Things",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008575-thats-what-i-do-i-fix-stuff-and-i-know-things",
+      "group": "i-fix-stuff-and-i-know-things"
+    },
+    "cnc-machinist-g28-teepublic": {
+      "item": "CNC Machinist Philosophy: There's No Place Like G28",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102243200-cnc-machinist-philosophy-theres-no-place-like-g28",
+      "group": "cnc-machinist-g28"
+    },
+    "boilermaker-union-heavy-steel-teepublic": {
+      "item": "Boilermaker Union: Built For Heavy Steel",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103231596-boilermaker-union-built-for-heavy-steel",
+      "group": "boilermaker-union-heavy-steel"
+    },
+    "zip-tie-engineering-teepublic": {
+      "item": "High-Tensile Structural Zip-Tie Engineering",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101928912-high-tensile-structural-zip-tie-engineering",
+      "group": "zip-tie-engineering"
+    },
+    "lean-on-it-inspection-teepublic": {
+      "item": "That's Not Going Anywhere: Lean-On-It Inspection",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929558-thats-not-going-anywhere-lean-on-it-inspection",
+      "group": "lean-on-it-inspection"
+    },
+    "project-car-jack-stands-teepublic": {
+      "item": "Project Car Status: On Jack Stands Since 2023",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102243090-project-car-status-on-jack-stands-since-2023",
+      "group": "project-car-jack-stands"
+    },
+    "boost-therapy-turbo-teepublic": {
+      "item": "Boost Therapy: No Therapist Needed When The Turbo Spools",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103231396-boost-therapy-no-therapist-needed-when-the-turbo-s",
+      "group": "boost-therapy-turbo"
+    },
+    "abyssal-steamfitters-teepublic": {
+      "item": "Abyssal Steamfitters Local 99",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583136-abyssal-steamfitters-local-99",
+      "group": "abyssal-steamfitters"
+    },
+    "frost-giant-chiller-techs-teepublic": {
+      "item": "Frost Giant Chiller Techs Local 404",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102243315-frost-giant-chiller-techs-local-404-pulling-a-deep",
+      "group": "frost-giant-chiller-techs"
+    },
+    "1973-barn-find-mimic-pickup-teepublic": {
+      "item": "1973 Barn Find Mimic Pickup",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583392-1973-barn-find-mimic-pickup",
+      "group": "1973-barn-find-mimic-pickup"
+    },
+    "wizards-faithful-steed-teepublic": {
+      "item": "A Wizard's Faithful Steed",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102008884-a-wizards-faithful-steed",
+      "group": "wizards-faithful-steed"
+    },
+    "deep-space-cartography-teepublic": {
+      "item": "Deep-Space Cartography: Here Be Black Holes",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103612811-deep-space-cartography-here-be-black-holes",
+      "group": "deep-space-cartography"
+    },
+    "galactic-hoa-dyson-sphere-teepublic": {
+      "item": "Galactic HOA: Dyson Sphere Violation Notice",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101926286-galactic-hoa-dyson-sphere-violation-notice",
+      "group": "galactic-hoa-dyson-sphere"
+    },
+    "martian-colony-hoa-violation-teepublic": {
+      "item": "Martian Colony HOA Violation",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583193-martian-colony-hoa-violation",
+      "group": "martian-colony-hoa-violation"
+    },
+    "orbital-heavy-lift-teepublic": {
+      "item": "Orbital Heavy Lift: No Gravity Required",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103612757-orbital-heavy-lift-no-gravity-required",
+      "group": "orbital-heavy-lift"
+    },
+    "beltway-orbital-diner-teepublic": {
+      "item": "Beltway Orbital Diner",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583439-beltway-orbital-diner",
+      "group": "beltway-orbital-diner"
+    },
+    "event-horizon-cruise-line-teepublic": {
+      "item": "Event Horizon Cruise Line: All-Inclusive One-Way Trip",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103231949-event-horizon-cruise-line-all-inclusive-one-way-tr",
+      "group": "event-horizon-cruise-line"
+    },
+    "exoplanet-overland-club-teepublic": {
+      "item": "Exoplanet Overland Club 1965 Camper Bus",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102245372-exoplanet-overland-club-1965-camper-bus",
+      "group": "exoplanet-overland-club"
+    },
+    "forgot-about-time-dilation-teepublic": {
+      "item": "Forgot About Time Dilation: Arrived 400 Years Late",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101974695-forgot-about-time-dilation-arrived-400-years-late",
+      "group": "forgot-about-time-dilation"
+    },
+    "deep-space-heavy-haulers-teepublic": {
+      "item": "Deep Space Heavy Haulers Local 66",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583407-deep-space-heavy-haulers-local-66",
+      "group": "deep-space-heavy-haulers"
+    },
+    "orbital-belt-mining-corp-teepublic": {
+      "item": "Orbital Belt Mining Corp: Day 04 Without A Hull Breach",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102243178-orbital-belt-mining-corp-day-04-without-a-hull-bre",
+      "group": "orbital-belt-mining-corp"
+    },
+    "zero-g-riggers-teepublic": {
+      "item": "International Brotherhood of Zero-G Riggers",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929118-international-brotherhood-of-zero-g-riggers",
+      "group": "zero-g-riggers"
+    },
+    "orbital-debris-sanitation-teepublic": {
+      "item": "Orbital Debris Sanitation Local 500",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102004243-orbital-debris-sanitation-local-500",
+      "group": "orbital-debris-sanitation"
+    },
+    "olympus-atmosphere-scrubber-teepublic": {
+      "item": "Olympus Region Atmosphere Scrubber Facility",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101975042-olympus-region-atmosphere-scrubber-facility",
+      "group": "olympus-atmosphere-scrubber"
+    },
+    "glacier-7-cryo-botany-teepublic": {
+      "item": "Glacier-7 Cryo-Botany Research Station",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103224246-glacier-7-cryo-botany-research-station",
+      "group": "glacier-7-cryo-botany"
+    },
+    "hyperspace-holidays-teepublic": {
+      "item": "Hyperspace Holidays ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103049904-hyperspace-holidays",
+      "group": "hyperspace-holidays"
+    },
+    "orbital-snowplow-teepublic": {
+      "item": "Orbital Snowplow: Clear The Ecliptic",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103224038-orbital-snowplow-clear-the-ecliptic",
+      "group": "orbital-snowplow"
+    },
+    "certified-bionic-salvage-teepublic": {
+      "item": "Certified Bionic Salvage and Aftermarket",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929286-certified-bionic-salvage-and-aftermarket",
+      "group": "certified-bionic-salvage"
+    },
+    "interstellar-golden-broadcasting-teepublic": {
+      "item": "Interstellar Golden Broadcasting Co",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929401-interstellar-golden-broadcasting-co",
+      "group": "interstellar-golden-broadcasting"
+    },
+    "chrono-dispatch-helpdesk-teepublic": {
+      "item": "Chrono Dispatch Helpdesk",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102583653-chrono-dispatch-helpdesk",
+      "group": "chrono-dispatch-helpdesk"
+    },
+    "lizard-man-scape-ore-swamp-teepublic": {
+      "item": "Lizard Man of Scape Ore Swamp",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929018-lizard-man-of-scape-ore-swamp",
+      "group": "lizard-man-scape-ore-swamp"
+    },
+    "lake-champlain-champ-teepublic": {
+      "item": "Lake Champlain Watch: Champ the Lake Monster",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/101929496-lake-champlain-watch-champ-the-lake-monster",
+      "group": "lake-champlain-champ"
+    },
+    "pine-barrens-wildlife-sanctuary-teepublic": {
+      "item": "Pine Barrens Wildlife Sanctuary",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103006200-pine-barrens-wildlife-sanctuary",
+      "group": "pine-barrens-wildlife-sanctuary"
+    },
+    "kelly-hopkinsville-farmhouse-watch-teepublic": {
+      "item": "Kelly-Hopkinsville Farmhouse Watch",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102243136-kelly-hopkinsville-farmhouse-watch-1955-kentucky-g",
+      "group": "kelly-hopkinsville-farmhouse-watch"
+    },
+    "wendigos-roast-coffee-teepublic": {
+      "item": "Wendigo's Roast: Do Not Summon Before Coffee",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103230309-wendigos-roast-do-not-summon-before-coffee",
+      "group": "wendigos-roast-coffee"
+    },
+    "paranormal-investigator-night-shift-teepublic": {
+      "item": "Paranormal Investigator Night Shift",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103006250-paranormal-investigator-night-shift",
+      "group": "paranormal-investigator-night-shift"
+    },
+    "midnight-forest-book-club-teepublic": {
+      "item": "Midnight Forest Book Club: No Talking, Just Reading & Lurking",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103230568-midnight-forest-book-club-no-talking-just-reading-",
+      "group": "midnight-forest-book-club"
+    },
+    "bigfoot-forest-scene-teepublic": {
+      "item": "Bigfoot: It's Too Hard To Hide When You're This Fat (Forest Scene)",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/102246377-bigfoot-its-too-hard-to-hide-when-youre-this-fat-f",
+      "group": "bigfoot-forest-scene"
+    },
+    "silent-night-bigfoot-sighting-teepublic": {
+      "item": "Silent Night Bigfoot Sighting ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103108770-silent-night-bigfoot-sighting",
+      "group": "silent-night-bigfoot-sighting"
+    },
+    "cozy-squatch-winter-teepublic": {
+      "item": "Cozy Squatch Winter Edition",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103678533-cozy-squatch-winter-edition",
+      "group": "cozy-squatch-winter"
+    },
+    "feliz-chupacabra-teepublic": {
+      "item": "Feliz Chupacabra ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103108816-feliz-chupacabra",
+      "group": "feliz-chupacabra"
+    },
+    "holiday-hunt-teepublic": {
+      "item": "Holiday Hunt ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103049969-holiday-hunt",
+      "group": "holiday-hunt"
+    },
+    "greetings-earthlings-teepublic": {
+      "item": "Greetings Earthlings ugly Christmas sweater",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103049844-greetings-earthlings",
+      "group": "greetings-earthlings"
+    },
+    "tennessee-back-roads-shirt-teepublic": {
+      "item": "Tennessee Back Roads",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103008120-tennessee-back-roads",
+      "group": "tennessee-back-roads-shirt"
+    },
+    "annual-possum-drop-nashville-teepublic": {
+      "item": "The Annual Possum Drop: Nashville Holiday Eve",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103227978-the-annual-possum-drop-nashville-holiday-eve",
+      "group": "annual-possum-drop-nashville"
+    },
+    "gatlinburg-bear-christmas-teepublic": {
+      "item": "Gatlinburg Bear Christmas",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103225184-gatlinburg-bear-christmas",
+      "group": "gatlinburg-bear-christmas"
+    },
+    "nashville-christmas-ride-teepublic": {
+      "item": "Nashville Christmas Ride",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103225558-nashville-christmas-ride",
+      "group": "nashville-christmas-ride"
+    },
+    "volunteer-state-holiday-adventure-teepublic": {
+      "item": "Volunteer State Holiday Adventure",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103229000-volunteer-state-holiday-adventure",
+      "group": "volunteer-state-holiday-adventure"
+    },
+    "tennessee-merry-mash-teepublic": {
+      "item": "Tennessee Merry Mash",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103226686-tennessee-merry-mash",
+      "group": "tennessee-merry-mash"
+    },
+    "tennessee-winter-smoky-mountains-teepublic": {
+      "item": "Tennessee Winter Smoky Mountains",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103678849-tennessee-winter-smoky-mountains",
+      "group": "tennessee-winter-smoky-mountains"
     }
   }
 }

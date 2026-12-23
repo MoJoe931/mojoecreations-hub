@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "note": "SEO collection pages. Every product links through its tracked https://mojoecreations.com/go/<slug>/ link. Prices were checked live on the store page on Dec 18, 2026. Never add unlisted items or anything on /workspace/marketing/DO-NOT-POST.md.",
  "products": {
   "bell-witch-gum": {
@@ -901,70 +901,1708 @@
    "w": 630,
    "h": 630,
    "description": "A glowing check engine light inside a vintage tin-sign design with the words This little light of mine, I'm gonna let it shine. Funny mechanic and driver humor for anyone whose dashboard light has been on a little too long. Original artwork by Mojoe D."
+  },
+  "spell-slots-tp": {
+   "slug": "tired-afraid-out-of-spell-slots-teepublic",
+   "name": "Tired, Afraid, and Out of Spell Slots T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583170-tired-afraid-and-out-of-spell-slots",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583170_0/1795739752/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_6_0_x626,s_630,q_90.jpg",
+   "meta_key": "tired-afraid-out-of-spell-slots-teepublic",
+   "image": "/assets/products/spell-slots-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A worn-out caster at the end of a long session: tired, a little scared, and completely out of spells. Funny tabletop shirt for players and game masters who know that feeling."
+  },
+  "chaotic-trash-tp": {
+   "slug": "chaotic-trash-alignment-teepublic",
+   "name": "Chaotic Trash Alignment T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583626-chaotic-trash-alignment",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583626_0/1795740411/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_10_0_x626,s_630,q_90.jpg",
+   "meta_key": "chaotic-trash-alignment-teepublic",
+   "image": "/assets/products/chaotic-trash-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "The alignment chart nobody wants to admit they belong on: chaotic trash. Funny tabletop shirt for raccoons at heart and players who loot every barrel."
+  },
+  "pet-luggage-tp": {
+   "slug": "please-do-not-pet-the-luggage-teepublic",
+   "name": "Please Do Not Pet the Luggage Until It Settles T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929422-please-do-not-pet-the-luggage-until-it-settles",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929422_0/1794702394/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "please-do-not-pet-the-luggage-teepublic",
+   "image": "/assets/products/pet-luggage-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A official-looking rescue badge for a sanctuary that trains hungry treasure chests and coffee mugs. Fantasy humor for dungeon crawlers who have learned the hard way not to pet the luggage."
+  },
+  "potion-waiver-tp": {
+   "slug": "potion-sellers-liability-waiver-teepublic",
+   "name": "Potion Seller's Liability Waiver T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101928930-potion-sellers-liability-waiver",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101928930_0/1794701136/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_7_0_x626,s_630,q_90.jpg",
+   "meta_key": "potion-sellers-liability-waiver-teepublic",
+   "image": "/assets/products/potion-waiver-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "An ornate apothecary certificate warning that the seller is not liable for gills, glowing, fireballs, curses, or falling in love with a goat. No refunds. Drink at your own risk. Funny fantasy gift with no official game marks."
+  },
+  "wizard-audit-tp": {
+   "slug": "royal-wizard-capital-gains-audit-teepublic",
+   "name": "Royal Wizard Capital Gains Audit T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583421-royal-wizard-capital-gains-audit",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583421_0/1795740115/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "royal-wizard-capital-gains-audit-teepublic",
+   "image": "/assets/products/wizard-audit-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "The kingdom's wizard is under audit, and the gold from that last quest is suddenly a problem. Funny fantasy shirt for tax season, tabletop nights, and anyone whose treasure hoard needs a receipt."
+  },
+  "geometry-d20-tp": {
+   "slug": "esoteric-sacred-geometry-d20-teepublic",
+   "name": "Esoteric Sacred Geometry D20 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583607-esoteric-sacred-geometry-d20",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583607_0/1795740387/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "esoteric-sacred-geometry-d20-teepublic",
+   "image": "/assets/products/geometry-d20-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A twenty-sided die drawn like a sacred geometry emblem, equal parts mystic and game night. Shirt for tabletop players, geometry fans, and anyone who trusts the dice a little too much."
+  },
+  "support-skeletons-tp": {
+   "slug": "emotional-support-skeletons-teepublic",
+   "name": "Emotional Support Skeletons: They Don't Judge T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929538-emotional-support-skeletons-they-dont-judge",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929538_0/1794702665/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "emotional-support-skeletons-teepublic",
+   "image": "/assets/products/support-skeletons-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A tabletop-fantasy tea party where a wizard and his floral-crowned skeleton choir offer permanent emotional support and unlimited calcium. Cozy dark-humor art for dungeon masters and introverts."
+  },
+  "unpainted-army-tp": {
+   "slug": "order-of-the-unpainted-army-teepublic",
+   "name": "Order of the Unpainted Army T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583639-order-of-the-unpainted-army",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583639_0/1795740437/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_16_0_x626,s_630,q_90.jpg",
+   "meta_key": "order-of-the-unpainted-army-teepublic",
+   "image": "/assets/products/unpainted-army-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A proud fellowship of miniatures still in bare plastic, waiting for a rainy weekend and a steady hand. Funny hobby shirt for painters who have a backlog and a dream."
+  },
+  "weaponsmith-tp": {
+   "slug": "royal-weaponsmith-frying-pan-teepublic",
+   "name": "Royal Weaponsmith Shop: Plus Three Fire Damage Frying Pan T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102243280-royal-weaponsmith-shop-plus-three-fire-damage-fryi",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102243280_0/1795196991/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_11_0_x626,s_630,q_90.jpg",
+   "meta_key": "royal-weaponsmith-frying-pan-teepublic",
+   "image": "/assets/products/weaponsmith-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A grim royal weaponsmith forges a rusty cast-iron frying pan on the anvil while an adventurer shows up with a coin purse, asking for +3 fire damage. That'll be 400 gold and three weeks. Funny fantasy RPG shirt for dungeon masters, players, and blacksmiths."
+  },
+  "artificer-tp": {
+   "slug": "fantasy-artificer-more-gears-teepublic",
+   "name": "Fantasy Artificer: If It Ain't Broke, Add More Gears T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103231182-fantasy-artificer-if-it-aint-broke-add-more-gears",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103231182_0/1796668509/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_13_0_x626,s_630,q_90.jpg",
+   "meta_key": "fantasy-artificer-more-gears-teepublic",
+   "image": "/assets/products/artificer-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A raccoon artificer with a workbench full of bad ideas and good tools. If it ain't broke, it just needs more gears."
+  },
+  "dilly-dally-tp": {
+   "slug": "off-to-dilly-dally-teepublic",
+   "name": "Off To Dilly Dally: Side Quests & Snacks Only T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103230792-off-to-dilly-dally-side-quests-and-snacks-only",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103230792_0/1796667901/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg",
+   "meta_key": "off-to-dilly-dally-teepublic",
+   "image": "/assets/products/dilly-dally-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A frog knight on a snail, in no hurry whatsoever. For players whose campaign pace is measured in snack breaks."
+  },
+  "familiars-tp": {
+   "slug": "adopt-dont-conjure-familiars-teepublic",
+   "name": "Adopt Don't Conjure: Retired Familiars Sanctuary T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929455-adopt-dont-conjure-retired-familiars-sanctuary",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929455_0/1794702481/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "adopt-dont-conjure-familiars-teepublic",
+   "image": "/assets/products/familiars-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A greenhouse sanctuary for winged cats, celestial owls, and horned jackalopes. Soft fantasy art with a simple adoption rule: spayed, neutered, and soul-bound."
+  },
+  "meowy-critmas-tp": {
+   "slug": "meowy-critmas-dice-teepublic",
+   "name": "Meowy Critmas: Knocking Dice Off The Table T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103223101-meowy-critmas-knocking-dice-off-the-table",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103223101_0/1796658058/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "meowy-critmas-dice-teepublic",
+   "image": "/assets/products/meowy-critmas-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A cat in a Santa hat, a Christmas tree, and a d20 that never stood a chance. For tabletop players whose holiday campaign has a furry final boss."
+  },
+  "festive-squad-tp": {
+   "slug": "festive-squad-teepublic",
+   "name": "Festive Squad: Roll for Initiative ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103050243-festive-squad",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103050243_0/1796407953/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "festive-squad-teepublic",
+   "image": "/assets/products/festive-squad-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Dark green ugly Christmas sweater with four adventurer silhouettes — warrior, wizard, rogue, and cleric. Says FESTIVE SQUAD and ROLL FOR INITIATIVE."
+  },
+  "eggnog-tp": {
+   "slug": "potion-of-eggnog-teepublic",
+   "name": "Potion of Eggnog ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103108868-potion-of-eggnog",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103108868_0/1796496416/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "potion-of-eggnog-teepublic",
+   "image": "/assets/products/eggnog-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Forest green ugly Christmas sweater of a fantasy potion bottle filled with eggnog, cinnamon, holly, and a wooden mug. Says POTION OF EGGNOG and DRINK RESPONSIBLY."
+  },
+  "normal-squirrel-tp": {
+   "slug": "definitely-just-a-normal-squirrel-teepublic",
+   "name": "Definitely Just a Normal Squirrel T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103612643-definitely-just-a-normal-squirrel",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103612643_0/1797186652/i_m:bi_production_blanks_ipv78ghaupktk9ogkdxg_1462829019,c_27_0_x626,s_630,q_90.jpg",
+   "meta_key": "definitely-just-a-normal-squirrel-teepublic",
+   "image": "/assets/products/normal-squirrel-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A red squirrel with a leather satchel full of acorns and one glowing rune acorn: definitely just a normal squirrel, pay no attention to the glowing acorn. Funny fantasy shirt for druids, hikers, and anyone who suspects the squirrels are up to something."
+  },
+  "fast-travel-tp": {
+   "slug": "you-cannot-fast-travel-teepublic",
+   "name": "You Cannot Fast Travel When Enemies Are Nearby T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101975016-you-cannot-fast-travel-enemies-are-nearby",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101975016_0/1794794167/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_22_0_x626,s_630,q_90.jpg",
+   "meta_key": "you-cannot-fast-travel-teepublic",
+   "image": "/assets/products/fast-travel-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A facepalming knight stopped in his tracks by a tiny level one crab hiding behind a rock. Every open-world gamer has been there."
+  },
+  "alt-f4-tp": {
+   "slug": "rage-quit-alt-f4-teepublic",
+   "name": "I Don't Rage Quit, I Strategically Execute Alt F4 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929465-i-dont-rage-quit-i-strategically-execute-alt-f4",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929465_0/1794702543/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "rage-quit-alt-f4-teepublic",
+   "image": "/assets/products/alt-f4-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A technical diagram of a smoking keyboard with the emergency Alt and F4 keys highlighted. Gamer humor for anyone who has preserved their sanity with a tactical exit. The original brand logo on the modifier key was removed."
+  },
+  "save-point-tp": {
+   "slug": "sorry-im-late-save-point-teepublic",
+   "name": "Sorry I'm Late, I Had To Get To A Save Point T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102243019-sorry-im-late-i-had-to-get-to-a-save-point",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102243019_0/1795196322/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "sorry-im-late-save-point-teepublic",
+   "image": "/assets/products/save-point-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A dungeon knight ducks out to hit the save point, floppy disk and all, while his watch says he's already 15 minutes late for dinner. You can't just pause a 45-minute dungeon boss. Funny retro-gaming and RPG shirt for anyone who has ever said \"one more save\" and meant it."
+  },
+  "touch-grass-tp": {
+   "slug": "locked-in-touch-grass-teepublic",
+   "name": "Locked In: I'll Touch Grass In The Next Patch T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103224461-locked-in-ill-touch-grass-in-the-next-patch",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103224461_0/1796659786/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "locked-in-touch-grass-teepublic",
+   "image": "/assets/products/touch-grass-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Grass.exe is missing and the skeleton at the keyboard is fine with that. For gamers who will absolutely go outside — right after this patch."
+  },
+  "arcade-checkpoint-tp": {
+   "slug": "1986-group-b-arcade-checkpoint-teepublic",
+   "name": "1986 Group B Arcade Checkpoint T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583050-1986-group-b-arcade-checkpoint",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583050_0/1795739572/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "1986-group-b-arcade-checkpoint-teepublic",
+   "image": "/assets/products/arcade-checkpoint-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A wild 1980s rally-inspired arcade checkpoint, all grit, dust, and high-score energy. Funny retro gaming and motorsport shirt for anyone who still plays like it is 1986."
+  },
+  "click-clack-tp": {
+   "slug": "click-clack-roll-initiative-teepublic",
+   "name": "Click Clack Roll Initiative T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103224801-click-clack-roll-initiative",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103224801_0/1796660207/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_24_0_x626,s_630,q_90.jpg",
+   "meta_key": "click-clack-roll-initiative-teepublic",
+   "image": "/assets/products/click-clack-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "An exploded diagram of the perfect turn: tactile switches and natural twenties. For keyboard nerds who roll initiative before they type a word."
+  },
+  "final-boss-tp": {
+   "slug": "merry-christmas-final-boss-teepublic",
+   "name": "Merry Christmas Final Boss ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103050126-merry-christmas-final-boss",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103050126_0/1796407770/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "merry-christmas-final-boss-teepublic",
+   "image": "/assets/products/final-boss-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Red ugly Christmas sweater of a pixel dragon facing a tiny knight, with FINAL BOSS health bars. Says MERRY CHRISTMAS and BOSS FIGHT."
+  },
+  "achievement-tp": {
+   "slug": "achievement-unlocked-holidays-teepublic",
+   "name": "Achievement Unlocked: Survived the Holidays ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103108832-achievement-unlocked-survived-the-holidays",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103108832_0/1796496358/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "achievement-unlocked-holidays-teepublic",
+   "image": "/assets/products/achievement-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Navy ugly Christmas sweater with a gold trophy wrapped in a holly wreath and a red bow. Says ACHIEVEMENT UNLOCKED and SURVIVED THE HOLIDAYS. Generic gamer humor, no brand logos."
+  },
+  "any-key-tp": {
+   "slug": "still-looking-for-the-any-key-teepublic",
+   "name": "Still Looking for the Any Key T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101928820-still-looking-for-the-any-key",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101928820_0/1794700844/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "still-looking-for-the-any-key-teepublic",
+   "image": "/assets/products/any-key-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A retro beige computer and CRT screen that says Press Any Key To Continue, with a magnifying glass hunting for the missing Any key. Funny gift for anyone who grew up on old computers, help desks, or clunky keyboards."
+  },
+  "keyboards-tp": {
+   "slug": "need-all-these-keyboards-teepublic",
+   "name": "Yes, I Really Do Need All These Keyboards T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103231749-yes-i-really-do-need-all-these-keyboards",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103231749_0/1796669318/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_40_0_x626,s_630,q_90.jpg",
+   "meta_key": "need-all-these-keyboards-teepublic",
+   "image": "/assets/products/keyboards-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Each one has different switches, and that is a complete sentence. For keyboard collectors who are out of desk and out of excuses."
+  },
+  "patch-notes-tp": {
+   "slug": "life-patch-notes-2026-teepublic",
+   "name": "Life Patch Notes 2026 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583365-life-patch-notes-2026",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583365_0/1795740017/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "life-patch-notes-2026-teepublic",
+   "image": "/assets/products/patch-notes-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "This year's personal update notes, written like a software patch: bugs remain, a few features shipped, please restart your life. Funny tech shirt for anyone still waiting on the fix."
+  },
+  "litrpg-monday-tp": {
+   "slug": "survived-monday-litrpg-teepublic",
+   "name": "Survived Monday, LitRPG Edition T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583598-survived-monday-litrpg-edition",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583598_0/1795740358/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "survived-monday-litrpg-teepublic",
+   "image": "/assets/products/litrpg-monday-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A slightly battered hero who made it through Monday like it was a boss fight. Funny book-and-game shirt for readers and players who treat the workweek like a campaign."
+  },
+  "welder-tarot-tp": {
+   "slug": "welder-tarot-card-teepublic",
+   "name": "The Welder Tarot Card T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583206-the-welder-tarot-card",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583206_0/1795739822/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_22_0_x626,s_630,q_90.jpg",
+   "meta_key": "welder-tarot-card-teepublic",
+   "image": "/assets/products/welder-tarot-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A tradesman's tarot card for The Welder: sparks, hood, and a future that needs a good bead. Funny welding shirt for fabricators, shop rats, and anyone who reads the puddle better than the cards."
+  },
+  "brake-cleaner-tp": {
+   "slug": "no-limit-brake-parts-cleaner-teepublic",
+   "name": "No Limit Brake Parts Cleaner T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583242-no-limit-brake-parts-cleaner",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583242_0/1795739853/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_17_0_x626,s_630,q_90.jpg",
+   "meta_key": "no-limit-brake-parts-cleaner-teepublic",
+   "image": "/assets/products/brake-cleaner-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A shop-can tribute to the only solvent some of us trust: brake parts cleaner, no limit, no questions. Funny mechanic shirt for garage lifers and anyone who has cleaned a part in the parking lot."
+  },
+  "whisker-garage-tp": {
+   "slug": "whisker-works-garage-teepublic",
+   "name": "Whisker Works Garage: Shop Cat Supervisor T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103612584-whisker-works-garage-shop-cat-supervisor",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103612584_0/1797186497/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "whisker-works-garage-teepublic",
+   "image": "/assets/products/whisker-garage-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A coverall-wearing tuxedo cat with a socket in his mouth sits inside a wrench horseshoe: Whisker Works Garage, Shop Cat Supervisor, purr-formance tuning. A funny mechanic shirt and gift for gearheads, shop owners and cat lovers."
+  },
+  "measure-once-tp": {
+   "slug": "measure-once-cuss-twice-teepublic",
+   "name": "Measure Once Cuss Twice T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101928878-measure-once-cuss-twice",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101928878_0/1794700976/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_36_0_x626,s_630,q_90.jpg",
+   "meta_key": "measure-once-cuss-twice-teepublic",
+   "image": "/assets/products/measure-once-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A distressed workshop enamel sign packed with carpenter tools, a short-cut board, and the shop rule every tradesperson already knows: measure once, cuss twice."
+  },
+  "fix-stuff-tp": {
+   "slug": "i-fix-stuff-and-i-know-things-teepublic",
+   "name": "That's What I Do, I Fix Stuff and I Know Things T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102008575-thats-what-i-do-i-fix-stuff-and-i-know-things",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102008575_0/1794846743/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "i-fix-stuff-and-i-know-things-teepublic",
+   "image": "/assets/products/fix-stuff-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A distressed retro graphic of tools for the handy person who fixes everything."
+  },
+  "cnc-tp": {
+   "slug": "cnc-machinist-g28-teepublic",
+   "name": "CNC Machinist Philosophy: There's No Place Like G28 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102243200-cnc-machinist-philosophy-theres-no-place-like-g28",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102243200_0/1795196775/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "cnc-machinist-g28-teepublic",
+   "image": "/assets/products/cnc-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A vertical mill chews a workpiece while coolant flies, framed like a machine-shop emblem: there's no place like G28 X0 Y0 Z0. Funny shirt for CNC machinists, programmers, and anyone who lives in half-thou tolerances and hot chips."
+  },
+  "boilermaker-tp": {
+   "slug": "boilermaker-union-heavy-steel-teepublic",
+   "name": "Boilermaker Union: Built For Heavy Steel T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103231596-boilermaker-union-built-for-heavy-steel",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103231596_0/1796669061/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "boilermaker-union-heavy-steel-teepublic",
+   "image": "/assets/products/boilermaker-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Pressure tested, heat treated, built for heavy steel. For boilermakers and tradespeople who earn every weld."
+  },
+  "zip-tie-tp": {
+   "slug": "zip-tie-engineering-teepublic",
+   "name": "High-Tensile Structural Zip-Tie Engineering T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101928912-high-tensile-structural-zip-tie-engineering",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101928912_0/1794701084/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_0_x626,s_630,q_90.jpg",
+   "meta_key": "zip-tie-engineering-teepublic",
+   "image": "/assets/products/zip-tie-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A cracked engine mount held together with a serious lattice of zip ties, drawn like a technical schematic and rated for whatever, probably. Perfect for shade-tree mechanics, truckers, and anyone whose last repair involved a pack of cable ties."
+  },
+  "lean-on-it-tp": {
+   "slug": "lean-on-it-inspection-teepublic",
+   "name": "That's Not Going Anywhere: Lean-On-It Inspection T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929558-thats-not-going-anywhere-lean-on-it-inspection",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929558_0/1794702726/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "lean-on-it-inspection-teepublic",
+   "image": "/assets/products/lean-on-it-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A tradesman's structural certification badge for the official double-slap test. If it survives two slaps and a lean, it is not going anywhere. Funny carpenter and handyman art."
+  },
+  "project-car-tp": {
+   "slug": "project-car-jack-stands-teepublic",
+   "name": "Project Car Status: On Jack Stands Since 2023 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102243090-project-car-status-on-jack-stands-since-2023",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102243090_0/1795196457/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg",
+   "meta_key": "project-car-jack-stands-teepublic",
+   "image": "/assets/products/project-car-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A skeleton mechanic sits on a stack of tires, still waiting on backordered parts and a weekend without rain, while the project car rusts on jack stands. Funny shirt for gearheads, garage rats, and anyone whose \"two-week refresh\" is now a multi-year lifestyle."
+  },
+  "boost-therapy-tp": {
+   "slug": "boost-therapy-turbo-teepublic",
+   "name": "Boost Therapy: No Therapist Needed When The Turbo Spools T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103231396-boost-therapy-no-therapist-needed-when-the-turbo-s",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103231396_0/1796668783/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "boost-therapy-turbo-teepublic",
+   "image": "/assets/products/boost-therapy-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A turbo, a boost gauge, and a treatment plan that starts at full spool. For gearheads who do their healing at highway speed."
+  },
+  "steamfitters-tp": {
+   "slug": "abyssal-steamfitters-teepublic",
+   "name": "Abyssal Steamfitters Local 99 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583136-abyssal-steamfitters-local-99",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583136_0/1795739696/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "abyssal-steamfitters-teepublic",
+   "image": "/assets/products/steamfitters-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Deep-sea steamfitters keep the pipes tight in a place sunlight never reaches. Funny trades and sea-monster humor for pipefitters, welders, and anyone who has worked a shift in the dark."
+  },
+  "chiller-techs-tp": {
+   "slug": "frost-giant-chiller-techs-teepublic",
+   "name": "Frost Giant Chiller Techs Local 404 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102243315-frost-giant-chiller-techs-local-404-pulling-a-deep",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102243315_0/1795197072/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_6_0_x626,s_630,q_90.jpg",
+   "meta_key": "frost-giant-chiller-techs-teepublic",
+   "image": "/assets/products/chiller-techs-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Two techs and a frost giant pull a deep vacuum on sub-zero ammonia coils inside a glacial fortress. Union-hall energy, ice-cave setting. Funny HVAC and refrigeration shirt for chiller techs, pipefitters, and anyone who has ever billed a \"glacial\" service call."
+  },
+  "barn-find-mimic-tp": {
+   "slug": "1973-barn-find-mimic-pickup-teepublic",
+   "name": "1973 Barn Find Mimic Pickup T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583392-1973-barn-find-mimic-pickup",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583392_0/1795740069/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg",
+   "meta_key": "1973-barn-find-mimic-pickup-teepublic",
+   "image": "/assets/products/barn-find-mimic-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A barn-find pickup that might also be hungry. Funny fantasy-and-garage shirt for gearheads, dungeon crawlers, and anyone who has bought a project sight unseen."
+  },
+  "wizard-steed-tp": {
+   "slug": "wizards-faithful-steed-teepublic",
+   "name": "A Wizard's Faithful Steed T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102008884-a-wizards-faithful-steed",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102008884_0/1794847165/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "wizards-faithful-steed-teepublic",
+   "image": "/assets/products/wizard-steed-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A patched-up, rust-spotted old car that has survived more magic than any car should. For fantasy fans who know the best ride is the one that keeps running."
+  },
+  "deep-space-cartography-tp": {
+   "slug": "deep-space-cartography-teepublic",
+   "name": "Deep-Space Cartography: Here Be Black Holes T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103612811-deep-space-cartography-here-be-black-holes",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103612811_0/1797186882/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_x626,s_630,q_90.jpg",
+   "meta_key": "deep-space-cartography-teepublic",
+   "image": "/assets/products/deep-space-cartography-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "An antique astrolabe, a compass rose, tall ships sailing toward a black hole: Deep-Space Cartography, here be black holes and uncharted wormholes. Old-world sea-chart style for space nerds, sci-fi readers and map lovers."
+  },
+  "galactic-hoa-tp": {
+   "slug": "galactic-hoa-dyson-sphere-teepublic",
+   "name": "Galactic HOA: Dyson Sphere Violation Notice T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101926286-galactic-hoa-dyson-sphere-violation-notice",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101926286_1/1797114384/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_20_0_x626,s_630,q_90.jpg",
+   "meta_key": "galactic-hoa-dyson-sphere-teepublic",
+   "image": "/assets/products/galactic-hoa-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A vintage-style galactic homeowners association citation for an unpermitted Dyson Sphere that's blocking sunlight to three neighboring star systems. Funny sci-fi gift for space nerds and anyone who has ever gotten a passive-aggressive HOA letter."
+  },
+  "martian-hoa-tp": {
+   "slug": "martian-colony-hoa-violation-teepublic",
+   "name": "Martian Colony HOA Violation T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583193-martian-colony-hoa-violation",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583193_0/1795739791/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_10_0_x626,s_630,q_90.jpg",
+   "meta_key": "martian-colony-hoa-violation-teepublic",
+   "image": "/assets/products/martian-hoa-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Even on Mars, the homeowners association has a notice for you. Funny sci-fi shirt for anyone who has ever opened a letter about their lawn, rover, or habitat paint color."
+  },
+  "orbital-heavy-lift-tp": {
+   "slug": "orbital-heavy-lift-teepublic",
+   "name": "Orbital Heavy Lift: No Gravity Required T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103612757-orbital-heavy-lift-no-gravity-required",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103612757_0/1797186794/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "orbital-heavy-lift-teepublic",
+   "image": "/assets/products/orbital-heavy-lift-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A tower crane on an asteroid lifts a space station module while a thumbs-up astronaut in a hard hat supervises: Orbital Heavy Lift, no load too high, no gravity required. Funny crane operator shirt for riggers and space-crew dreamers."
+  },
+  "beltway-diner-tp": {
+   "slug": "beltway-orbital-diner-teepublic",
+   "name": "Beltway Orbital Diner T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583439-beltway-orbital-diner",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583439_0/1795740139/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_1_0_x626,s_630,q_90.jpg",
+   "meta_key": "beltway-orbital-diner-teepublic",
+   "image": "/assets/products/beltway-diner-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A late-night diner in orbit around the beltway, coffee always on and the view is traffic. Funny space-and-commute shirt for night-shift folks, truckers, and anyone who has eaten breakfast at 2 a.m."
+  },
+  "event-horizon-tp": {
+   "slug": "event-horizon-cruise-line-teepublic",
+   "name": "Event Horizon Cruise Line: All-Inclusive One-Way Trip T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103231949-event-horizon-cruise-line-all-inclusive-one-way-tr",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103231949_0/1796669574/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_1_0_x626,s_630,q_90.jpg",
+   "meta_key": "event-horizon-cruise-line-teepublic",
+   "image": "/assets/products/event-horizon-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Time dilation included, return ticket not. For sci-fi fans who read the fine print and booked anyway."
+  },
+  "exoplanet-bus-tp": {
+   "slug": "exoplanet-overland-club-teepublic",
+   "name": "Exoplanet Overland Club 1965 Camper Bus T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102245372-exoplanet-overland-club-1965-camper-bus",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102245372_0/1795200880/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_8_0_x626,s_630,q_90.jpg",
+   "meta_key": "exoplanet-overland-club-teepublic",
+   "image": "/assets/products/exoplanet-bus-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A 1965 camper bus is parked beside a glowing crater lake on a distant world, solar panels on the roof and an astronaut pouring campfire coffee. Zero neighbors for 12 light-years. Funny sci-fi camping and overlanding shirt for van-life fans, stargazers, and anyone who would rather take the scenic route a few light-years out."
+  },
+  "time-dilation-tp": {
+   "slug": "forgot-about-time-dilation-teepublic",
+   "name": "Forgot About Time Dilation: Arrived 400 Years Late T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101974695-forgot-about-time-dilation-arrived-400-years-late",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101974695_0/1794793837/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "forgot-about-time-dilation-teepublic",
+   "image": "/assets/products/time-dilation-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A retro rocket finally docks at a crumbling space station where a skeleton is still waiting with a pocket watch. A funny sci-fi gift for physics nerds, space fans, and anyone who is always running late."
+  },
+  "deep-space-haulers-tp": {
+   "slug": "deep-space-heavy-haulers-teepublic",
+   "name": "Deep Space Heavy Haulers Local 66 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583407-deep-space-heavy-haulers-local-66",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583407_0/1795740094/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "deep-space-heavy-haulers-teepublic",
+   "image": "/assets/products/deep-space-haulers-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "The long-haul union of deep space, still making on-time deliveries between stars. Funny trucker and sci-fi shirt for drivers, dock hands, and space nerds."
+  },
+  "belt-mining-tp": {
+   "slug": "orbital-belt-mining-corp-teepublic",
+   "name": "Orbital Belt Mining Corp: Day 04 Without A Hull Breach T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102243178-orbital-belt-mining-corp-day-04-without-a-hull-bre",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102243178_1/1796944946/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_8_0_x626,s_630,q_90.jpg",
+   "meta_key": "orbital-belt-mining-corp-teepublic",
+   "image": "/assets/products/belt-mining-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "An astronaut welds the hull on day 04 without a breach, collecting hazard pay for dodging micro-meteorites at 22,000 mph — and bringing his own oxygen. Funny sci-fi work shirt for welders, fabricators, space nerds, and anyone who has survived a rough shift."
+  },
+  "zero-g-riggers-tp": {
+   "slug": "zero-g-riggers-teepublic",
+   "name": "International Brotherhood of Zero-G Riggers T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929118-international-brotherhood-of-zero-g-riggers",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929118_1/1794702043/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_11_0_470x,s_630,q_90.jpg",
+   "meta_key": "zero-g-riggers-teepublic",
+   "image": "/assets/products/zero-g-riggers-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A vintage union-badge illustration of an astronaut welder hanging steel in low Earth orbit. Space-trades humor for ironworkers, welders, and anyone who takes pride in work 400 km above sea level."
+  },
+  "debris-sanitation-tp": {
+   "slug": "orbital-debris-sanitation-teepublic",
+   "name": "Orbital Debris Sanitation Local 500 T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102004243-orbital-debris-sanitation-local-500",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102004243_3/1794841981/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "orbital-debris-sanitation-teepublic",
+   "image": "/assets/products/debris-sanitation-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Retro space-age mission patch for the crew that keeps low orbit clean. A space garbage truck nets a dead satellite. We pick up at 17,500 MPH."
+  },
+  "mars-scrubber-tp": {
+   "slug": "olympus-atmosphere-scrubber-teepublic",
+   "name": "Olympus Region Atmosphere Scrubber Facility T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101975042-olympus-region-atmosphere-scrubber-facility",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101975042_0/1794794217/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "olympus-atmosphere-scrubber-teepublic",
+   "image": "/assets/products/mars-scrubber-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A Mars terraforming plant built like an old industrial badge, complete with pressure gauges and the reminder to wear your breathing mask until 2150. Funny colony-work design for science and maker fans."
+  },
+  "glacier-7-tp": {
+   "slug": "glacier-7-cryo-botany-teepublic",
+   "name": "Glacier-7 Cryo-Botany Research Station T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103224246-glacier-7-cryo-botany-research-station",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103224246_0/1796659495/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_15_0_x626,s_630,q_90.jpg",
+   "meta_key": "glacier-7-cryo-botany-teepublic",
+   "image": "/assets/products/glacier-7-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A research dome buried in blue ice, growing who-knows-what at Glacier-7. For sci-fi fans, winter people, and anyone whose houseplants are thriving out of spite."
+  },
+  "hyperspace-holidays-tp": {
+   "slug": "hyperspace-holidays-teepublic",
+   "name": "Hyperspace Holidays ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103049904-hyperspace-holidays",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103049904_0/1796407440/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "hyperspace-holidays-teepublic",
+   "image": "/assets/products/hyperspace-holidays-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Dark navy ugly Christmas sweater of a retro rocket with reindeer antlers, a Santa hat, and Christmas lights, flying past Earth. Says HYPERSPACE HOLIDAYS and SANTA'S EN ROUTE. Original sci-fi, no trademarked ships."
+  },
+  "orbital-snowplow-tp": {
+   "slug": "orbital-snowplow-teepublic",
+   "name": "Orbital Snowplow: Clear The Ecliptic T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103224038-orbital-snowplow-clear-the-ecliptic",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103224038_0/1796659186/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "orbital-snowplow-teepublic",
+   "image": "/assets/products/orbital-snowplow-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Somebody has to plow the space lanes. For snowplow drivers, road crews, and sci-fi fans who know winter doesn't care what orbit you're in."
+  },
+  "bionic-salvage-tp": {
+   "slug": "certified-bionic-salvage-teepublic",
+   "name": "Certified Bionic Salvage and Aftermarket T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929286-certified-bionic-salvage-and-aftermarket",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929286_0/1794702083/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "certified-bionic-salvage-teepublic",
+   "image": "/assets/products/bionic-salvage-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A technical diagram of a gently used prosthetic arm from a back-alley chrome shop. Cyberpunk salvage humor with the shop promise: no questions asked, all wiping verified."
+  },
+  "golden-broadcast-tp": {
+   "slug": "interstellar-golden-broadcasting-teepublic",
+   "name": "Interstellar Golden Broadcasting Co T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929401-interstellar-golden-broadcasting-co",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929401_0/1794702343/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "interstellar-golden-broadcasting-teepublic",
+   "image": "/assets/products/golden-broadcast-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A gold phonograph record aimed at the stars, complete with vacuum tubes, pulsar coordinates, and a late-night DJ promise: if anyone is out there, keep on groovin. Vintage deep-space radio art."
+  },
+  "chrono-helpdesk-tp": {
+   "slug": "chrono-dispatch-helpdesk-teepublic",
+   "name": "Chrono Dispatch Helpdesk T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102583653-chrono-dispatch-helpdesk",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102583653_0/1795740462/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_4_0_x626,s_630,q_90.jpg",
+   "meta_key": "chrono-dispatch-helpdesk-teepublic",
+   "image": "/assets/products/chrono-helpdesk-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "When your ticket is late because it arrived before you opened it, call chrono dispatch. Funny time-travel and IT shirt for helpdesk folks and sci-fi fans."
+  },
+  "lizard-man-tp": {
+   "slug": "lizard-man-scape-ore-swamp-teepublic",
+   "name": "Lizard Man of Scape Ore Swamp T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929018-lizard-man-of-scape-ore-swamp",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929018_1/1796950551/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_2_0_470x,s_630,q_90.jpg",
+   "meta_key": "lizard-man-scape-ore-swamp-teepublic",
+   "image": "/assets/products/lizard-man-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A vintage travel-poster look at the Lizard Man of Scape Ore Swamp, wading through cypress and palmetto under lantern light. South Carolina folklore art with a simple warning: he was here first."
+  },
+  "champ-tp": {
+   "slug": "lake-champlain-champ-teepublic",
+   "name": "Lake Champlain Watch: Champ the Lake Monster T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/101929496-lake-champlain-watch-champ-the-lake-monster",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/101929496_0/1794702607/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "lake-champlain-champ-teepublic",
+   "image": "/assets/products/champ-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A folklore field-guide badge for Champ, the lake monster of Lake Champlain and a famous American cousin of the Loch Ness legend. Vermont cryptid art for hikers, boaters, and monster fans."
+  },
+  "pine-barrens-tp": {
+   "slug": "pine-barrens-wildlife-sanctuary-teepublic",
+   "name": "Pine Barrens Wildlife Sanctuary T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103006200-pine-barrens-wildlife-sanctuary",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103006200_0/1796349890/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "pine-barrens-wildlife-sanctuary-teepublic",
+   "image": "/assets/products/pine-barrens-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A vintage sanctuary badge for the Pine Barrens: a winged silhouette over the pines, with the reminder to respect the 13th kid, established 1735. A folklore gift for New Jersey hikers, cryptid fans, and anyone who loves a good woods legend. Original artwork by Mojoe D."
+  },
+  "kelly-tp": {
+   "slug": "kelly-hopkinsville-farmhouse-watch-teepublic",
+   "name": "Kelly-Hopkinsville Farmhouse Watch T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102243136-kelly-hopkinsville-farmhouse-watch-1955-kentucky-g",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102243136_2/1796950776/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_0_x626,s_630,q_90.jpg",
+   "meta_key": "kelly-hopkinsville-farmhouse-watch-teepublic",
+   "image": "/assets/products/kelly-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A metallic, glowing-eyed visitor hovers on a Kentucky farmhouse porch in 1955 while a shotgun flashes from the doorway. Vintage-style shirt for cryptid fans, UFO history buffs, and anyone who knows the Kelly-Hopkinsville farmhouse watch story."
+  },
+  "wendigo-roast-tp": {
+   "slug": "wendigos-roast-coffee-teepublic",
+   "name": "Wendigo's Roast: Do Not Summon Before Coffee T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103230309-wendigos-roast-do-not-summon-before-coffee",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103230309_0/1796667222/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_5_0_x626,s_630,q_90.jpg",
+   "meta_key": "wendigos-roast-coffee-teepublic",
+   "image": "/assets/products/wendigo-roast-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A wendigo skull, a crescent moon, and one rule: coffee first, summoning later. For cryptid fans who are not morning people."
+  },
+  "paranormal-tp": {
+   "slug": "paranormal-investigator-night-shift-teepublic",
+   "name": "Paranormal Investigator Night Shift T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103006250-paranormal-investigator-night-shift",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103006250_0/1796349973/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_5_0_x626,s_630,q_90.jpg",
+   "meta_key": "paranormal-investigator-night-shift-teepublic",
+   "image": "/assets/products/paranormal-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A night-vision hallway, a polite little ghost, and the line: I talk to ghosts because living people are exhausting. A funny gift for paranormal fans, night-shift workers, and anyone who would rather interview the afterlife. Original artwork by Mojoe D."
+  },
+  "midnight-book-club-tp": {
+   "slug": "midnight-forest-book-club-teepublic",
+   "name": "Midnight Forest Book Club: No Talking, Just Reading & Lurking T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103230568-midnight-forest-book-club-no-talking-just-reading-",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103230568_0/1796667582/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_10_0_x626,s_630,q_90.jpg",
+   "meta_key": "midnight-forest-book-club-teepublic",
+   "image": "/assets/products/midnight-book-club-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Bigfoot and Mothman sharing a lantern and a quiet chapter. The only book club where lurking is the whole point."
+  },
+  "bigfoot-forest-tp": {
+   "slug": "bigfoot-forest-scene-teepublic",
+   "name": "Bigfoot: It's Too Hard To Hide When You're This Fat (Forest Scene) T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/102246377-bigfoot-its-too-hard-to-hide-when-youre-this-fat-f",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/102246377_0/1795203087/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_x626,s_630,q_90.jpg",
+   "meta_key": "bigfoot-forest-scene-teepublic",
+   "image": "/assets/products/bigfoot-forest-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A chubby, smiling Bigfoot sits on a stump in a sunny pine forest, holding his belly, with a wood sign at his feet: \"It's too hard to hide when you're this fat.\" Funny cryptid and camping shirt for hikers, plus-size humor fans, and anyone who has never successfully hidden behind a tree."
+  },
+  "silent-night-bigfoot-tp": {
+   "slug": "silent-night-bigfoot-sighting-teepublic",
+   "name": "Silent Night Bigfoot Sighting ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103108770-silent-night-bigfoot-sighting",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103108770_0/1796496258/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "silent-night-bigfoot-sighting-teepublic",
+   "image": "/assets/products/silent-night-bigfoot-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Dark navy ugly Christmas sweater of Bigfoot shushing the viewer under a crescent moon, in a Santa hat, with footprints in the snow. Says SILENT NIGHT and BIGFOOT SIGHTING."
+  },
+  "cozy-squatch-tp": {
+   "slug": "cozy-squatch-winter-teepublic",
+   "name": "Cozy Squatch Winter Edition tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103678533-cozy-squatch-winter-edition",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103678533_0/1797269681/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "cozy-squatch-winter-teepublic",
+   "image": "/assets/products/cozy-squatch-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A knit-look ugly winter sweater design of Bigfoot in a red beanie and scarf, sipping hot cocoa among snowy pines and snowflakes. Says COZY SQUATCH and WINTER EDITION. Funny cryptid winter shirt from Mojoe Creations."
+  },
+  "feliz-chupacabra-tp": {
+   "slug": "feliz-chupacabra-teepublic",
+   "name": "Feliz Chupacabra ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103108816-feliz-chupacabra",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103108816_0/1796496322/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "feliz-chupacabra-teepublic",
+   "image": "/assets/products/feliz-chupacabra-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Crimson ugly Christmas sweater of a grinning chupacabra in a Santa hat, walking between cacti and decorated trees. Says FELIZ CHUPACABRA and HAPPY HOLIDAYS."
+  },
+  "holiday-hunt-tp": {
+   "slug": "holiday-hunt-teepublic",
+   "name": "Holiday Hunt ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103049969-holiday-hunt",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103049969_0/1796407547/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "holiday-hunt-teepublic",
+   "image": "/assets/products/holiday-hunt-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Dark green ugly Christmas sweater with a jackalope, Mothman in a Santa hat, and a chupacabra under three UFOs. Reads BELIEVE, DON'T SCARE THE CHRISTMAS, and HOLIDAY HUNT."
+  },
+  "greetings-earthlings-tp": {
+   "slug": "greetings-earthlings-teepublic",
+   "name": "Greetings Earthlings ugly Christmas sweater tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103049844-greetings-earthlings",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103049844_0/1796407364/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "greetings-earthlings-teepublic",
+   "image": "/assets/products/greetings-earthlings-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Forest green ugly Christmas sweater of the Flatwoods Monster wrapped in Christmas lights, a UFO overhead. Says GREETINGS EARTHLINGS and HAPPY HOLIDAYS."
+  },
+  "tn-back-roads-shirt-tp": {
+   "slug": "tennessee-back-roads-shirt-teepublic",
+   "name": "Tennessee Back Roads T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103008120-tennessee-back-roads",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103008120_0/1796352527/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg",
+   "meta_key": "tennessee-back-roads-shirt-teepublic",
+   "image": "/assets/products/tn-back-roads-shirt-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A warm vintage travel poster of a winding Tennessee two-lane at golden hour: a rust-red barn, a white country church in the hills, oak trees, and long late-day shadows. The line on the poster reads, There is always another two-lane. The brightest print in the Tennessee set, and an easy gift for anyone who loves a Sunday back-road drive, by Mojoe D."
+  },
+  "possum-drop-tp": {
+   "slug": "annual-possum-drop-nashville-teepublic",
+   "name": "The Annual Possum Drop: Nashville Holiday Eve T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103227978-the-annual-possum-drop-nashville-holiday-eve",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103227978_0/1796663853/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_82_0_x626,s_630,q_90.jpg",
+   "meta_key": "annual-possum-drop-nashville-teepublic",
+   "image": "/assets/products/possum-drop-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Forget the ball — Nashville drops a possum. A possum in a Santa hat descending over the skyline for the Annual Possum Drop. For Tennessee folks who ring in the holidays their own way."
+  },
+  "gatlinburg-bear-tp": {
+   "slug": "gatlinburg-bear-christmas-teepublic",
+   "name": "Gatlinburg Bear Christmas T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103225184-gatlinburg-bear-christmas",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103225184_0/1796660652/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_35_0_x626,s_630,q_90.jpg",
+   "meta_key": "gatlinburg-bear-christmas-teepublic",
+   "image": "/assets/products/gatlinburg-bear-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A Smokies black bear wrapped in Christmas lights, standing tall in the snow. For Gatlinburg lovers, Smoky Mountain cabin folks, and anyone whose Christmas decor includes wildlife."
+  },
+  "nashville-ride-tp": {
+   "slug": "nashville-christmas-ride-teepublic",
+   "name": "Nashville Christmas Ride T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103225558-nashville-christmas-ride",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103225558_0/1796661068/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "nashville-christmas-ride-teepublic",
+   "image": "/assets/products/nashville-ride-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A raccoon in a cowboy hat taking the sleigh out for a Nashville Christmas ride, critter crew included. For Music City fans and anyone who does Christmas the Tennessee way."
+  },
+  "volunteer-state-tp": {
+   "slug": "volunteer-state-holiday-adventure-teepublic",
+   "name": "Volunteer State Holiday Adventure T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103229000-volunteer-state-holiday-adventure",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103229000_0/1796665280/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "volunteer-state-holiday-adventure-teepublic",
+   "image": "/assets/products/volunteer-state-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A holiday road trip across Tennessee — Memphis to the Smokies, cabins, music, and mountain snow. For road-trippers and proud Tennesseans who know every mile of it."
+  },
+  "tn-merry-mash-tp": {
+   "slug": "tennessee-merry-mash-teepublic",
+   "name": "Tennessee Merry Mash T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103226686-tennessee-merry-mash",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103226686_0/1796662305/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "tennessee-merry-mash-teepublic",
+   "image": "/assets/products/tn-merry-mash-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A Christmas tree built from whiskey barrels with a star on top — Tennessee mash, merry style. For bourbon fans, barrel lovers, and folks who decorate with a little Tennessee spirit."
+  },
+  "tn-winter-tp": {
+   "slug": "tennessee-winter-smoky-mountains-teepublic",
+   "name": "Tennessee Winter Smoky Mountains tee",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103678849-tennessee-winter-smoky-mountains",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103678849_0/1797270033/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "tennessee-winter-smoky-mountains-teepublic",
+   "image": "/assets/products/tn-winter-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A knit-look ugly winter sweater design of snowy Smoky Mountain ridgelines, frosted pines, a full moon and the three-star Tennessee flag emblem. Says TENNESSEE WINTER and SMOKY MOUNTAINS."
   }
  },
  "collections": [
   {
-   "slug": "tennessee-folklore",
-   "nav": "Tennessee Folklore",
-   "title": "Tennessee Folklore Gifts: Bell Witch, Haunted Tennessee Books & Posters",
-   "description": "Tennessee folklore gifts from Mojoe Creations: Bell Witch of Adams posters and tees, Chapel Hill Lights, Ridge Walker, and Haunted Tennessee books, from $6.99.",
-   "h1": "Tennessee Folklore: The Bell Witch, Ghost Lights & Haunted Tennessee",
-   "intro": "Tennessee is full of stories that locals still tell on back roads: the Bell Witch haunting in Adams, the mysterious Chapel Hill Lights, and the bigfoot-like Ridge Walker of the hills. Mojoe D, a Tennessee truck driver, turns those legends into vintage-style printable posters, tees, ugly Christmas sweater designs, and his book Haunted Tennessee: A Field Guide.",
+   "slug": "trucker-shirts",
+   "nav": "Trucker Shirts",
+   "title": "Funny Trucker Shirts & Truck Driver Gift Tees | Mojoe Creations",
+   "description": "Funny trucker shirts and road humor tees designed by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, the Check Engine Light tee, and sleeper-cab cryptid jokes.",
+   "h1": "Funny Trucker Shirts and Road Humor Tees",
+   "intro": "Mojoe Creations is run by Mojoe D, a working Tennessee truck driver, so the trucker shirts come from real miles on the road. Start with I'm a Trucker, We've Seen It All, add the sleeper-cab cryptid joke, and browse blue-collar and driving humor for drivers, mechanics, and equipment operators.",
    "sections": [
     {
-     "h2": "The Bell Witch of Adams, Tennessee",
-     "text": "Printable and printed Bell Witch posters, the Bell Witch tee, and two Bell Witch ugly Christmas sweater shirts.",
+     "h2": "Trucker and cab humor shirts",
+     "text": "I'm a Trucker, We've Seen It All, the Check Engine Light joke, and the cryptid scratching on the sleeper.",
      "products": [
-      "bell-witch-gum",
-      "bell-witch-poster-printify",
-      "bell-witch-shirt",
-      "bell-witch-ugly-pf",
-      "bell-witch-coming-tp"
+      "trucker-pf",
+      "trucker-tp",
+      "check-engine-tp",
+      "sleeper-tp",
+      "sleeper-sh"
      ]
     },
     {
-     "h2": "Ridge Walker and the Chapel Hill Lights",
-     "text": "Tennessee cryptid and ghost-light art, as printable posters, shirts, and a printed matte poster.",
+     "h2": "Blue-collar and driving humor",
+     "text": "Heavy equipment operators, manual transmissions, and driving away from your problems.",
      "products": [
-      "ridge-walker-gum",
-      "ridge-walker-shirt",
-      "chapel-hill-gum",
-      "chapel-hill-shirt-tp",
-      "chapel-hill-poster-printify"
+      "heavy-equip-pf",
+      "classically-tp",
+      "driving-away-tp"
      ]
     },
     {
-     "h2": "Haunted Tennessee books and field guides",
-     "text": "Haunted Tennessee: A Field Guide covers famous ghosts, legends, and historic places. Beautiful Tennessee covers thirty-eight scenic places from west to east.",
+     "h2": "Trucker and sci-fi road humor",
+     "text": "Deep Space Heavy Haulers Local 66, the Beltway Orbital Diner, and the Orbital Snowplow for road crews.",
      "products": [
-      "haunted-amazon",
-      "haunted-hardcover",
-      "haunted-lulu",
-      "haunted-gum",
-      "haunted-gplay",
-      "beautiful-gum"
-     ]
-    },
-    {
-     "h2": "More Tennessee back-road art",
-     "text": "Moody Tennessee road posters and the five-poster Tennessee Field Prints bundle.",
-     "products": [
-      "fog-gum",
-      "back-roads-gum",
-      "fog-shirt-tp",
-      "bundle-gum"
+      "deep-space-haulers-tp",
+      "beltway-diner-tp",
+      "orbital-snowplow-tp"
      ]
     }
    ],
    "faq": [
     [
-     "Where is the Bell Witch legend from?",
-     "The Bell Witch story comes from Adams, in Robertson County, Tennessee, and is one of the best-known hauntings in the state."
+     "What makes a good gift for a truck driver?",
+     "Something that jokes about life on the road, like long hauls, sleeper cabs, and everything drivers see, tends to land well with truckers."
     ],
     [
-     "Are the Tennessee posters printable downloads?",
-     "Yes. Posters marked as printable downloads are digital files you buy once and print at home or at a local print shop. Printed matte posters are shipped to you."
+     "Who designs Mojoe Creations trucker shirts?",
+     "Mojoe D, a Tennessee truck driver who draws and writes the designs himself."
+    ]
+   ],
+   "callout": {
+    "id": "free-cab-checklist",
+    "h2": "Free Winter Trucker Cab Checklist",
+    "text": "Heading into cold weather? Grab the free one-page Winter Trucker Cab Checklist by Mojoe D. It covers the truck check, food, clothes and boots, warmth and sleep, and water, so you can pack the cab before the freeze.",
+    "href": "/free/#free-checklist",
+    "label": "Get the free checklist"
+   },
+   "freebie_callouts": [
+    {
+     "id": "free-pre-trip-card",
+     "h2": "Free Pre-Trip & Roadside Emergency Card",
+     "text": "New free printable by Mojoe D: a one-page pre-trip checklist with breakdown steps, your emergency numbers, and a defects box. Print it and keep it in the cab.",
+     "href": "/free/#trucker-pre-trip",
+     "label": "See it on the Free Stuff page",
+     "pdf": "/free/downloads/trucker-pre-trip-roadside-emergency-card.pdf",
+     "pdf_label": "Download the PDF"
+    }
+   ],
+   "newsletter": {
+    "interest": "trucker",
+    "heading": "Get new Trucker shirts and road humor first",
+    "text": "Hear about new trucker, cab, and road humor shirt designs, plus free printables like the Winter Trucker Cab Checklist. Same Mojoe Creations newsletter, tuned toward truck drivers."
+   },
+   "related": [
+    [
+     "shop-welding-shirts",
+     "Shop & Welding Shirts"
+    ],
+    [
+     "scifi-space-shirts",
+     "Sci-Fi & Space Shirts"
+    ],
+    [
+     "cryptid-shirts",
+     "Cryptid & Bigfoot Shirts"
+    ]
+   ]
+  },
+  {
+   "slug": "gamer-shirts",
+   "nav": "Gamer Shirts",
+   "title": "Gamer Shirts: Funny Video Game, Side Quest & Retro Gaming Tees | Mojoe Creations",
+   "description": "Funny gamer shirts by Mojoe D: Side Quest Addict, You Cannot Fast Travel, Alt F4 rage quit humor, retro arcade tees, keyboard jokes, and tabletop RPG shirts.",
+   "h1": "Gamer Shirts: Video Game, Side Quest & Retro Gaming Humor",
+   "intro": "Shirts for video gamers, retro arcade fans, keyboard collectors, and tabletop players. Expect side quests, fast travel blocked by enemies, tactical Alt F4 exits, save points, and ugly Christmas sweater designs like Game Over. Tabletop and RPG fans can also browse the dedicated Tabletop & RPG Shirts page.",
+   "sections": [
+    {
+     "h2": "Tabletop RPG humor shirts",
+     "text": "Rules lawyers, mimics, alignment jokes, goblins, and dice trouble.",
+     "products": [
+      "rules-lawyer-tp",
+      "mimic-pf",
+      "chaotic-stupid-tp",
+      "light-up-dark-tp",
+      "dice-jail-pf",
+      "natural-1-cat-pf",
+      "forever-gm-tp"
+     ]
+    },
+    {
+     "h2": "Ugly Christmas sweater gaming tees",
+     "text": "Holiday sweater-style shirts for gamers: Roll for Holly, Critical Hit, Natural 1, and Game Over.",
+     "products": [
+      "roll-holly-pf",
+      "critical-hit-pf",
+      "natural-1-ugly-pf",
+      "game-over-pf"
+     ]
+    },
+    {
+     "h2": "More shirts for adventurers",
+     "text": "Side quests, long rests, plot armor, and clerics who heal stupidity.",
+     "products": [
+      "side-quest-tp",
+      "long-rest-tp",
+      "plot-armor-tp",
+      "cleric-tp"
+     ]
+    },
+    {
+     "h2": "Video game and retro gaming humor",
+     "text": "Fast travel blocked by a level one crab, the tactical Alt F4 exit, saving before dinner, touch grass in the next patch, a 1986 arcade checkpoint, and gamer holiday tees.",
+     "products": [
+      "fast-travel-tp",
+      "alt-f4-tp",
+      "save-point-tp",
+      "touch-grass-tp",
+      "arcade-checkpoint-tp",
+      "click-clack-tp",
+      "final-boss-tp",
+      "achievement-tp",
+      "litrpg-monday-tp"
+     ]
+    },
+    {
+     "h2": "Geek, keyboard, and tech humor",
+     "text": "Hunting for the Any key, keyboard collectors, and life written up as software patch notes.",
+     "products": [
+      "any-key-tp",
+      "keyboards-tp",
+      "patch-notes-tp"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What is a rules lawyer?",
+     "A rules lawyer is a player who knows the rulebook inside out and loves to quote it at the table, which is exactly the joke on the Tabletop Rules Lawyer shirt."
+    ],
+    [
+     "Are ugly Christmas sweater tees actual sweaters?",
+     "No. They are t-shirts printed with an ugly Christmas sweater style design, so they work for holiday parties without the bulk of a knit sweater."
+    ]
+   ],
+   "freebie_callouts": [
+    {
+     "id": "free-session-tracker",
+     "h2": "Free Tabletop RPG Session & Dice Jail Tracker",
+     "text": "New free printable by Mojoe D: a one-page session sheet with a quest log, NPCs and clues, loot and gold, party notes, and an Official Dice Jail for betraying d20s.",
+     "href": "/free/#session-dice-jail",
+     "label": "See it on the Free Stuff page",
+     "pdf": "/free/downloads/tabletop-rpg-session-dice-jail-tracker.pdf",
+     "pdf_label": "Download the PDF"
+    }
+   ],
+   "newsletter": {
+    "interest": "gamer",
+    "heading": "Get new Gamer shirts first",
+    "text": "Hear about new video game, retro gaming, and gamer humor shirt designs from Mojoe Creations. Same Mojoe Creations newsletter, tuned toward gamers."
+   },
+   "related": [
+    [
+     "tabletop-rpg-shirts",
+     "Tabletop & RPG Shirts"
+    ],
+    [
+     "scifi-space-shirts",
+     "Sci-Fi & Space Shirts"
+    ]
+   ]
+  },
+  {
+   "slug": "tabletop-rpg-shirts",
+   "nav": "Tabletop & RPG Shirts",
+   "title": "Tabletop & RPG Shirts: Dice Jail, Natural 1, Rules Lawyer & Game Master Tees | Mojoe Creations",
+   "description": "Funny tabletop and RPG shirts by Mojoe D: Dice Jail, Natural 1, Tabletop Rules Lawyer, Forever Game Master, Chaotic alignments, mimics, clerics, and dice holiday tees.",
+   "h1": "Tabletop & RPG Shirts: Dice, Natural 1s & Game Night Humor",
+   "intro": "Shirts for tabletop role-players, dice goblins, game masters, and the friend who always brings the snacks. You will find rules lawyers, mimics up for adoption, dice jail for cursed d20s, natural 1 disasters, chaotic alignments, tired spellcasters, and holiday tees like Roll for Holly and Critical Hit. Every design is original artwork by Mojoe D, a Tennessee truck driver who likes a good campaign.",
+   "sections": [
+    {
+     "h2": "Dice, natural 1s, and dice jail",
+     "text": "For players whose dice have opinions: Dice Jail, Natural 1 I Just Wanted to Pet the Cat, and a sacred-geometry twenty-sided die.",
+     "products": [
+      "dice-jail-pf",
+      "natural-1-cat-pf",
+      "geometry-d20-tp"
+     ]
+    },
+    {
+     "h2": "Game masters, rules lawyers, and the party",
+     "text": "Forever Game Master Local 20, the Tabletop Rules Lawyer, Support Your Local Cleric, Protected by Plot Armor, and Side Quest Addict.",
+     "products": [
+      "forever-gm-tp",
+      "rules-lawyer-tp",
+      "cleric-tp",
+      "plot-armor-tp",
+      "side-quest-tp",
+      "long-rest-tp"
+     ]
+    },
+    {
+     "h2": "Alignments, mimics, goblins, and spell slots",
+     "text": "Chaotic Stupid, Chaotic Trash, Adopt a Mimic, goblin torch humor, spell slots run dry, potion seller waivers, and hungry luggage.",
+     "products": [
+      "chaotic-stupid-tp",
+      "chaotic-trash-tp",
+      "mimic-pf",
+      "light-up-dark-tp",
+      "spell-slots-tp",
+      "potion-waiver-tp",
+      "pet-luggage-tp",
+      "wizard-audit-tp",
+      "support-skeletons-tp"
+     ]
+    },
+    {
+     "h2": "Fantasy makers, miniatures, and familiars",
+     "text": "Artificers adding more gears, a royal weaponsmith selling a frying pan, the unpainted miniatures army, retired familiars, and a very slow frog knight.",
+     "products": [
+      "artificer-tp",
+      "weaponsmith-tp",
+      "unpainted-army-tp",
+      "familiars-tp",
+      "dilly-dally-tp",
+      "normal-squirrel-tp",
+      "barn-find-mimic-tp"
+     ]
+    },
+    {
+     "h2": "Tabletop holiday shirts",
+     "text": "Ugly Christmas sweater style tees for game night: Roll for Holly, Critical Hit, Natural 1 Ugly Roll, Festive Squad, Potion of Eggnog, and Meowy Critmas.",
+     "products": [
+      "roll-holly-pf",
+      "critical-hit-pf",
+      "natural-1-ugly-pf",
+      "festive-squad-tp",
+      "eggnog-tp",
+      "meowy-critmas-tp"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What is a good gift for a tabletop RPG player?",
+     "Dice jokes are the safest bet: Dice Jail for cursed dice, Natural 1 for the player who fails at the worst moment, or Forever Game Master for the friend who always runs the game."
+    ],
+    [
+     "What is dice jail?",
+     "Dice jail is the running tabletop joke of benching a die that keeps rolling badly. The Dice Jail shirt shows a sad d20 behind bars, serving life without parole for consecutive natural 1s."
+    ],
+    [
+     "Is there a free printable for game night?",
+     "Yes. The free Tabletop RPG Session and Dice Jail Tracker is a one-page sheet with a quest log, NPCs and clues, loot, party notes, and a dice jail box."
+    ],
+    [
+     "Are ugly Christmas sweater tees actual sweaters?",
+     "No. They are t-shirts printed with an ugly Christmas sweater style design, so they work for holiday game nights without the bulk of a knit sweater."
+    ]
+   ],
+   "freebie_callouts": [
+    {
+     "id": "free-session-tracker",
+     "h2": "Free Tabletop RPG Session & Dice Jail Tracker",
+     "text": "New free printable by Mojoe D: a one-page session sheet with a quest log, NPCs and clues, loot and gold, party notes, and an Official Dice Jail for betraying d20s.",
+     "href": "/free/#session-dice-jail",
+     "label": "See it on the Free Stuff page",
+     "pdf": "/free/downloads/tabletop-rpg-session-dice-jail-tracker.pdf",
+     "pdf_label": "Download the PDF"
+    }
+   ],
+   "newsletter": {
+    "interest": "tabletop-rpg",
+    "heading": "Get new Tabletop & RPG shirts and freebies first",
+    "text": "Hear about new dice, natural 1, and game master shirt designs, plus free tabletop printables like the session and dice jail tracker. Same Mojoe Creations newsletter, tuned toward tabletop gaming."
+   },
+   "related": [
+    [
+     "gamer-shirts",
+     "Gamer Shirts"
+    ],
+    [
+     "scifi-space-shirts",
+     "Sci-Fi & Space Shirts"
+    ]
+   ]
+  },
+  {
+   "slug": "shop-welding-shirts",
+   "nav": "Shop & Welding Shirts",
+   "title": "Shop & Welding Shirts: Funny Welder, Mechanic, Garage & Trades Tees | Mojoe Creations",
+   "description": "Funny shop and welding shirts by Mojoe D: The Welder Tarot Card, Boilermaker Union, CNC Machinist G28, Whisker Works Garage shop cat, brake parts cleaner, and mechanic humor.",
+   "h1": "Shop & Welding Shirts: Welder, Mechanic, Garage & Trades Humor",
+   "intro": "Shirts for welders, fabricators, mechanics, machinists, carpenters, boilermakers, and anyone who spends weekends in the garage. Think The Welder Tarot Card, boilermakers built for heavy steel, CNC machinist philosophy, a shop cat supervisor, brake parts cleaner, zip-tie engineering, and project cars that have lived on jack stands since 2023. Original designs by Mojoe D.",
+   "sections": [
+    {
+     "h2": "Welding and trades shirts",
+     "text": "The Welder Tarot Card, Boilermaker Union Built For Heavy Steel, and deep-sea steamfitters.",
+     "products": [
+      "welder-tarot-tp",
+      "boilermaker-tp",
+      "steamfitters-tp",
+      "chiller-techs-tp"
+     ]
+    },
+    {
+     "h2": "Mechanic and garage humor",
+     "text": "Shop cats, brake parts cleaner, the check engine light, zip-tie repairs, boost therapy, and the project car on jack stands.",
+     "products": [
+      "whisker-garage-tp",
+      "brake-cleaner-tp",
+      "check-engine-tp",
+      "zip-tie-tp",
+      "boost-therapy-tp",
+      "project-car-tp",
+      "barn-find-mimic-tp",
+      "wizard-steed-tp"
+     ]
+    },
+    {
+     "h2": "Shop, carpentry, and handyman jokes",
+     "text": "Measure once, cuss twice; I fix stuff and I know things; the lean-on-it inspection; and CNC machinist philosophy.",
+     "products": [
+      "measure-once-tp",
+      "fix-stuff-tp",
+      "lean-on-it-tp",
+      "cnc-tp",
+      "heavy-equip-pf"
+     ]
+    },
+    {
+     "h2": "Space-trades humor for welders and riggers",
+     "text": "Welders and ironworkers in orbit: Zero-G Riggers and Orbital Belt Mining Corp.",
+     "products": [
+      "zero-g-riggers-tp",
+      "belt-mining-tp"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What is a good gift for a welder?",
+     "A welding joke shirt like The Welder Tarot Card or Boilermaker Union Built For Heavy Steel, or a space-trades design like International Brotherhood of Zero-G Riggers."
+    ],
+    [
+     "Do you have mechanic and garage shirts?",
+     "Yes. Whisker Works Garage Shop Cat Supervisor, No Limit Brake Parts Cleaner, High-Tensile Structural Zip-Tie Engineering, and the Check Engine Light shirt are all garage humor."
+    ],
+    [
+     "Are these shirts good for shop crews?",
+     "They make easy gifts for coworkers, apprentices, and retirement parties because the jokes come from real shop life: bad welds, backordered parts, and tape measures."
+    ]
+   ],
+   "newsletter": {
+    "interest": "shop-welding",
+    "heading": "Get new Shop & Welding shirts first",
+    "text": "Hear about new welder, mechanic, garage, and trades shirt designs from Mojoe Creations. Same Mojoe Creations newsletter, tuned toward shop and welding humor."
+   },
+   "related": [
+    [
+     "trucker-shirts",
+     "Trucker Shirts"
+    ],
+    [
+     "scifi-space-shirts",
+     "Sci-Fi & Space Shirts"
+    ]
+   ]
+  },
+  {
+   "slug": "scifi-space-shirts",
+   "nav": "Sci-Fi & Space Shirts",
+   "title": "Sci-Fi & Space Shirts: Galactic HOA, Deep-Space Cartography & Space Worker Tees | Mojoe Creations",
+   "description": "Funny sci-fi and space shirts by Mojoe D: Galactic HOA Dyson Sphere Violation, Deep-Space Cartography, Martian Colony HOA, Orbital Heavy Lift, time dilation, and space-worker humor.",
+   "h1": "Sci-Fi & Space Shirts: Galactic Humor, Space Workers & Star Maps",
+   "intro": "Shirts for space nerds, sci-fi readers, and anyone who thinks the future will still have paperwork. Find the Galactic HOA Dyson Sphere violation notice, Deep-Space Cartography with black holes and wormholes, Martian Colony HOA notices, orbital crane crews, deep space truckers, and time-dilation tardiness. Original designs by Mojoe D.",
+   "sections": [
+    {
+     "h2": "Galactic paperwork and space maps",
+     "text": "Galactic HOA Dyson Sphere Violation Notice, Martian Colony HOA Violation, Deep-Space Cartography, and the Event Horizon Cruise Line.",
+     "products": [
+      "galactic-hoa-tp",
+      "martian-hoa-tp",
+      "deep-space-cartography-tp",
+      "event-horizon-tp",
+      "time-dilation-tp"
+     ]
+    },
+    {
+     "h2": "Space workers, truckers, and riggers",
+     "text": "Orbital Heavy Lift, Deep Space Heavy Haulers, Zero-G Riggers, Orbital Belt Mining, orbital debris sanitation, and the Orbital Snowplow.",
+     "products": [
+      "orbital-heavy-lift-tp",
+      "deep-space-haulers-tp",
+      "zero-g-riggers-tp",
+      "belt-mining-tp",
+      "debris-sanitation-tp",
+      "orbital-snowplow-tp"
+     ]
+    },
+    {
+     "h2": "Space colonies, diners, and deep-space radio",
+     "text": "Exoplanet Overland Club, Beltway Orbital Diner, Mars atmosphere scrubbers, Glacier-7 cryo-botany, Interstellar Golden Broadcasting, bionic salvage, and the chrono dispatch helpdesk.",
+     "products": [
+      "exoplanet-bus-tp",
+      "beltway-diner-tp",
+      "mars-scrubber-tp",
+      "glacier-7-tp",
+      "golden-broadcast-tp",
+      "bionic-salvage-tp",
+      "chrono-helpdesk-tp"
+     ]
+    },
+    {
+     "h2": "Sci-fi holiday shirts",
+     "text": "Hyperspace Holidays, a retro rocket dressed for Christmas.",
+     "products": [
+      "hyperspace-holidays-tp"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What is a good gift for a sci-fi fan?",
+     "The Galactic HOA Dyson Sphere Violation Notice and Deep-Space Cartography are easy picks for space nerds and sci-fi readers."
+    ],
+    [
+     "Do you have shirts for space workers or engineers?",
+     "Yes. Orbital Heavy Lift, Zero-G Riggers, Orbital Belt Mining Corp, and the Mars atmosphere scrubber facility are blue-collar space humor."
+    ],
+    [
+     "Are the sci-fi designs original?",
+     "Yes. Every sci-fi and space design is original artwork by Mojoe D for Mojoe Creations."
+    ]
+   ],
+   "newsletter": {
+    "interest": "scifi-space",
+    "heading": "Get new Sci-Fi & Space shirts first",
+    "text": "Hear about new sci-fi, space, and galactic humor shirt designs from Mojoe Creations. Same Mojoe Creations newsletter, tuned toward sci-fi and space."
+   },
+   "related": [
+    [
+     "shop-welding-shirts",
+     "Shop & Welding Shirts"
+    ],
+    [
+     "trucker-shirts",
+     "Trucker Shirts"
+    ],
+    [
+     "gamer-shirts",
+     "Gamer Shirts"
     ]
    ]
   },
@@ -1018,6 +2656,31 @@
       "hide-seek-tp",
       "cryptid-journal-gum"
      ]
+    },
+    {
+     "h2": "More cryptid and folklore shirts",
+     "text": "The Lizard Man of Scape Ore Swamp, Champ of Lake Champlain, the Pine Barrens, the Kelly-Hopkinsville encounter, Wendigo's Roast coffee humor, and a paranormal night-shift ghost.",
+     "products": [
+      "lizard-man-tp",
+      "champ-tp",
+      "pine-barrens-tp",
+      "kelly-tp",
+      "wendigo-roast-tp",
+      "paranormal-tp",
+      "midnight-book-club-tp",
+      "bigfoot-forest-tp"
+     ]
+    },
+    {
+     "h2": "Cryptid winter and holiday shirts",
+     "text": "Ugly-sweater-style cryptid holiday tees: Silent Night Bigfoot Sighting, Cozy Squatch, Feliz Chupacabra, Holiday Hunt, and Greetings Earthlings.",
+     "products": [
+      "silent-night-bigfoot-tp",
+      "cozy-squatch-tp",
+      "feliz-chupacabra-tp",
+      "holiday-hunt-tp",
+      "greetings-earthlings-tp"
+     ]
     }
    ],
    "faq": [
@@ -1040,128 +2703,113 @@
      "pdf": "/free/downloads/cryptid-field-spotting-checklist.pdf",
      "pdf_label": "Download the PDF"
     }
-   ]
-  },
-  {
-   "slug": "gamer-shirts",
-   "nav": "Gamer Shirts",
-   "title": "Tabletop RPG & Gamer Shirts: Natural 1, Dice Jail, Side Quest Addict | Mojoe Creations",
-   "description": "Tabletop RPG and gamer shirts by Mojoe D: Natural 1 I Just Wanted to Pet the Cat, Dice Jail, I Need a Long Rest, Side Quest Addict, Rules Lawyer, and gaming holiday tees.",
-   "h1": "Tabletop RPG & Gamer Shirts",
-   "intro": "Shirts for tabletop role-players, dice hoarders, game masters, and video gamers. Expect rules lawyers, mimics, dice jail, natural 1 disasters, long rests, and ugly Christmas sweater designs like Roll for Holly and Critical Hit.",
-   "sections": [
-    {
-     "h2": "Tabletop RPG humor shirts",
-     "text": "Rules lawyers, mimics, alignment jokes, goblins, and dice trouble.",
-     "products": [
-      "rules-lawyer-tp",
-      "mimic-pf",
-      "chaotic-stupid-tp",
-      "light-up-dark-tp",
-      "dice-jail-pf",
-      "natural-1-cat-pf",
-      "forever-gm-tp"
-     ]
-    },
-    {
-     "h2": "Ugly Christmas sweater gaming tees",
-     "text": "Holiday sweater-style shirts for gamers: Roll for Holly, Critical Hit, Natural 1, and Game Over.",
-     "products": [
-      "roll-holly-pf",
-      "critical-hit-pf",
-      "natural-1-ugly-pf",
-      "game-over-pf"
-     ]
-    },
-    {
-     "h2": "More shirts for adventurers",
-     "text": "Side quests, long rests, plot armor, and clerics who heal stupidity.",
-     "products": [
-      "side-quest-tp",
-      "long-rest-tp",
-      "plot-armor-tp",
-      "cleric-tp"
-     ]
-    }
    ],
-   "faq": [
-    [
-     "What is a rules lawyer?",
-     "A rules lawyer is a player who knows the rulebook inside out and loves to quote it at the table, which is exactly the joke on the Tabletop Rules Lawyer shirt."
-    ],
-    [
-     "Are ugly Christmas sweater tees actual sweaters?",
-     "No. They are t-shirts printed with an ugly Christmas sweater style design, so they work for holiday parties without the bulk of a knit sweater."
-    ]
-   ],
-   "freebie_callouts": [
-    {
-     "id": "free-session-tracker",
-     "h2": "Free Tabletop RPG Session & Dice Jail Tracker",
-     "text": "New free printable by Mojoe D: a one-page session sheet with a quest log, NPCs and clues, loot and gold, party notes, and an Official Dice Jail for betraying d20s.",
-     "href": "/free/#session-dice-jail",
-     "label": "See it on the Free Stuff page",
-     "pdf": "/free/downloads/tabletop-rpg-session-dice-jail-tracker.pdf",
-     "pdf_label": "Download the PDF"
-    }
-   ]
-  },
-  {
-   "slug": "trucker-shirts",
-   "nav": "Trucker Shirts",
-   "title": "Funny Trucker Shirts & Truck Driver Gift Tees | Mojoe Creations",
-   "description": "Funny trucker shirts and road humor tees designed by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, the Check Engine Light tee, and sleeper-cab cryptid jokes.",
-   "h1": "Funny Trucker Shirts and Road Humor Tees",
-   "intro": "Mojoe Creations is run by Mojoe D, a working Tennessee truck driver, so the trucker shirts come from real miles on the road. Start with I'm a Trucker, We've Seen It All, add the sleeper-cab cryptid joke, and browse blue-collar and driving humor for drivers, mechanics, and equipment operators.",
-   "sections": [
-    {
-     "h2": "Trucker and cab humor shirts",
-     "text": "I'm a Trucker, We've Seen It All, the Check Engine Light joke, and the cryptid scratching on the sleeper.",
-     "products": [
-      "trucker-pf",
-      "trucker-tp",
-      "check-engine-tp",
-      "sleeper-tp",
-      "sleeper-sh"
-     ]
-    },
-    {
-     "h2": "Blue-collar and driving humor",
-     "text": "Heavy equipment operators, manual transmissions, and driving away from your problems.",
-     "products": [
-      "heavy-equip-pf",
-      "classically-tp",
-      "driving-away-tp"
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "What makes a good gift for a truck driver?",
-     "Something that jokes about life on the road, like long hauls, sleeper cabs, and everything drivers see, tends to land well with truckers."
-    ],
-    [
-     "Who designs Mojoe Creations trucker shirts?",
-     "Mojoe D, a Tennessee truck driver who draws and writes the designs himself."
-    ]
-   ],
-   "callout": {
-    "id": "free-cab-checklist",
-    "h2": "Free Winter Trucker Cab Checklist",
-    "text": "Heading into cold weather? Grab the free one-page Winter Trucker Cab Checklist by Mojoe D. It covers the truck check, food, clothes and boots, warmth and sleep, and water, so you can pack the cab before the freeze.",
-    "href": "/free/#free-checklist",
-    "label": "Get the free checklist"
+   "newsletter": {
+    "interest": "cryptids",
+    "heading": "Get new Cryptid & Bigfoot shirts first",
+    "text": "Hear about new Bigfoot, Sasquatch, Mothman, and cryptid shirt designs, plus free cryptid printables. Same Mojoe Creations newsletter, tuned toward cryptid fans."
    },
-   "freebie_callouts": [
+   "related": [
+    [
+     "tennessee-folklore",
+     "Tennessee & Haunted Folklore"
+    ],
+    [
+     "trucker-shirts",
+     "Trucker Shirts"
+    ]
+   ]
+  },
+  {
+   "slug": "tennessee-folklore",
+   "nav": "Tennessee Folklore",
+   "title": "Tennessee Folklore Gifts: Bell Witch, Haunted Tennessee Books & Posters",
+   "description": "Tennessee folklore gifts from Mojoe Creations: Bell Witch of Adams posters and tees, Chapel Hill Lights, Ridge Walker, and Haunted Tennessee books, from $6.99.",
+   "h1": "Tennessee Folklore: The Bell Witch, Ghost Lights & Haunted Tennessee",
+   "intro": "Tennessee is full of stories that locals still tell on back roads: the Bell Witch haunting in Adams, the mysterious Chapel Hill Lights, and the bigfoot-like Ridge Walker of the hills. Mojoe D, a Tennessee truck driver, turns those legends into vintage-style printable posters, tees, ugly Christmas sweater designs, and his book Haunted Tennessee: A Field Guide.",
+   "sections": [
     {
-     "id": "free-pre-trip-card",
-     "h2": "Free Pre-Trip & Roadside Emergency Card",
-     "text": "New free printable by Mojoe D: a one-page pre-trip checklist with breakdown steps, your emergency numbers, and a defects box. Print it and keep it in the cab.",
-     "href": "/free/#trucker-pre-trip",
-     "label": "See it on the Free Stuff page",
-     "pdf": "/free/downloads/trucker-pre-trip-roadside-emergency-card.pdf",
-     "pdf_label": "Download the PDF"
+     "h2": "The Bell Witch of Adams, Tennessee",
+     "text": "Printable and printed Bell Witch posters, the Bell Witch tee, and two Bell Witch ugly Christmas sweater shirts.",
+     "products": [
+      "bell-witch-gum",
+      "bell-witch-poster-printify",
+      "bell-witch-shirt",
+      "bell-witch-ugly-pf",
+      "bell-witch-coming-tp"
+     ]
+    },
+    {
+     "h2": "Ridge Walker and the Chapel Hill Lights",
+     "text": "Tennessee cryptid and ghost-light art, as printable posters, shirts, and a printed matte poster.",
+     "products": [
+      "ridge-walker-gum",
+      "ridge-walker-shirt",
+      "chapel-hill-gum",
+      "chapel-hill-shirt-tp",
+      "chapel-hill-poster-printify"
+     ]
+    },
+    {
+     "h2": "Haunted Tennessee books and field guides",
+     "text": "Haunted Tennessee: A Field Guide covers famous ghosts, legends, and historic places. Beautiful Tennessee covers thirty-eight scenic places from west to east.",
+     "products": [
+      "haunted-amazon",
+      "haunted-hardcover",
+      "haunted-lulu",
+      "haunted-gum",
+      "haunted-gplay",
+      "beautiful-gum"
+     ]
+    },
+    {
+     "h2": "More Tennessee back-road art",
+     "text": "Moody Tennessee road posters and the five-poster Tennessee Field Prints bundle.",
+     "products": [
+      "fog-gum",
+      "back-roads-gum",
+      "fog-shirt-tp",
+      "bundle-gum"
+     ]
+    },
+    {
+     "h2": "More Tennessee shirts",
+     "text": "Tennessee Back Roads, the Annual Possum Drop in Nashville, the Gatlinburg Bear Christmas, Nashville Christmas Ride, Volunteer State Holiday Adventure, Tennessee Merry Mash, and Tennessee Winter Smoky Mountains.",
+     "products": [
+      "tn-back-roads-shirt-tp",
+      "possum-drop-tp",
+      "gatlinburg-bear-tp",
+      "nashville-ride-tp",
+      "volunteer-state-tp",
+      "tn-merry-mash-tp",
+      "tn-winter-tp"
+     ]
     }
+   ],
+   "faq": [
+    [
+     "Where is the Bell Witch legend from?",
+     "The Bell Witch story comes from Adams, in Robertson County, Tennessee, and is one of the best-known hauntings in the state."
+    ],
+    [
+     "Are the Tennessee posters printable downloads?",
+     "Yes. Posters marked as printable downloads are digital files you buy once and print at home or at a local print shop. Printed matte posters are shipped to you."
+    ]
+   ],
+   "newsletter": {
+    "interest": "tennessee-haunted",
+    "heading": "Get new Tennessee & haunted folklore designs first",
+    "text": "Hear about new Bell Witch, haunted Tennessee, and Tennessee back-road shirts, posters, and books. Same Mojoe Creations newsletter, tuned toward Tennessee folklore."
+   },
+   "related": [
+    [
+     "cryptid-shirts",
+     "Cryptid & Bigfoot Shirts"
+    ],
+    [
+     "printable-wall-art",
+     "Printable Wall Art"
+    ]
    ]
   },
   {
@@ -1218,6 +2866,21 @@
     [
      "What is in the Tennessee Field Prints bundle?",
      "Five vintage-style digital posters with Tennessee themes, sold together as one instant download."
+    ]
+   ],
+   "newsletter": {
+    "interest": "wall-art",
+    "heading": "Get new printable wall art and freebies first",
+    "text": "Hear about new printable Tennessee posters, bundles, and free printables from Mojoe Creations."
+   },
+   "related": [
+    [
+     "tennessee-folklore",
+     "Tennessee & Haunted Folklore"
+    ],
+    [
+     "cryptid-shirts",
+     "Cryptid & Bigfoot Shirts"
     ]
    ]
   }

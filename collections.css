@@ -55,3 +55,17 @@
   background: var(--navy, #133249); color: #fff; font-weight: 700; text-decoration: none;
 }
 .free-callout-btn:hover, .free-callout-btn:focus-visible { text-decoration: underline; }
+
+/* Related collections links (added Dec 23, 2026) */
+.related-links a {
+  display: inline-block;
+  margin: 0.25rem 0.35rem;
+  padding: 0.45rem 0.9rem;
+  border: 2px solid #133249;
+  border-radius: 999px;
+  color: #133249;
+  font-weight: 700;
+  text-decoration: none;
+  background: #fff;
+}
+.related-links a:hover, .related-links a:focus-visible { background: #133249; color: #fff; }

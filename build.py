@@ -18,7 +18,7 @@ DESCRIPTION = (
     "printable Tennessee wall art, and Tennessee folklore books like Haunted Tennessee. "
     "Designed by Mojoe D, a Tennessee truck driver."
 )
-TODAY = "2026-12-22"
+TODAY = "2026-12-23"
 STATIC_PAGES = [
     # (file, canonical path, description or None to leave as is)
     ("privacy.html", "/privacy.html", "Privacy policy for the Mojoe Creations website and Zoe, a private home assistant app run by Mojoe D."),
@@ -291,7 +291,7 @@ def build_index(stores, sweaters, seo=None) -> str:
       <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D.</p>
     </div>
   </footer>
-  <script src="/assets/newsletter.js" defer></script>
+  <script src="/assets/newsletter.js?v=2" defer></script>
 </body>
 </html>
 """
@@ -584,6 +584,24 @@ RELATED_GUIDES = {
 }
 
 
+
+def newsletter_args(c: dict) -> dict:
+    n = c.get("newsletter") or {}
+    return {"heading": n.get("heading"), "text": n.get("text"), "interest": n.get("interest")}
+
+
+def related_html(c: dict) -> str:
+    rel = c.get("related") or []
+    if not rel:
+        return ""
+    items = " ".join(f'<a href="/{esc(slug)}/">{esc(label)}</a>' for slug, label in rel)
+    return f"""    <section class="related-cats" aria-labelledby="related-title">
+      <div class="wrap">
+        <h2 class="section-title" id="related-title">Related collections</h2>
+        <p class="section-lede related-links">{items}</p>
+      </div>
+    </section>"""
+
 def build_collection(c: dict, seo: dict, stores: dict) -> str:
     url = f"{SITE}/{c['slug']}/"
     title = c["title"]
@@ -735,10 +753,10 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <link rel="stylesheet" href="/collections.css?v=4" />
+  <link rel="stylesheet" href="/collections.css?v=5" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
-  <link rel="stylesheet" href="/free.css?v=2" />
+  <link rel="stylesheet" href="/free.css?v=3" />
 
   <script type="application/ld+json">
 {ld}
@@ -766,6 +784,9 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
 
 {faq_html}
 
+{related_html(c)}
+{newsletter_html("newsletter", **newsletter_args(c))}
+
 {collections_nav_html(seo, "More collections", current=c['slug'])}
 
 {guides_build.guides_nav_html(guides_build.load_guides(), RELATED_GUIDES.get(c['slug'], "Free guides")) if guides_build.load_guides() else ""}
@@ -787,9 +808,10 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
       {guides_build.guides_footer_html(guides_build.load_guides()) if guides_build.load_guides() else ""}
       <p class="contact">Say hello at <a href="mailto:hellomojoe@mojoecreations.com">hellomojoe@mojoecreations.com</a></p>
       <p class="legal"><a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></p>
-      <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D. Prices were checked on December 22, 2026 and can change on each store.</p>
+      <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D. Prices were checked on December 23, 2026 and can change on each store.</p>
     </div>
   </footer>
+  <script src="/assets/newsletter.js?v=2" defer></script>
 </body>
 </html>
 """
@@ -930,6 +952,16 @@ def freebie_cards_html() -> str:
 # Free Stuff + newsletter (added Dec 18, 2026)
 # ---------------------------------------------------------------------------
 GUMROAD_SUBSCRIBE = "https://mojoecreations.gumroad.com/subscribe"
+INTEREST_LABELS = {
+    "trucker": "Trucker shirts",
+    "gamer": "Gamer shirts",
+    "tabletop-rpg": "Tabletop & RPG shirts",
+    "shop-welding": "Shop & Welding shirts",
+    "scifi-space": "Sci-Fi & Space shirts",
+    "cryptids": "Cryptid & Bigfoot shirts",
+    "tennessee-haunted": "Tennessee & haunted folklore",
+    "wall-art": "Printable wall art",
+}
 CHECKLIST_GUMROAD = "https://mojoecreations.gumroad.com/l/ocluml"
 CHECKLIST_PAYHIP = "https://payhip.com/b/KFLoU"
 GUIDE_GUMROAD = "https://mojoecreations.gumroad.com/l/hdhhnp"
@@ -946,13 +978,16 @@ def free_badge_html() -> str:
     )
 
 
-def newsletter_html(section_id: str = "newsletter") -> str:
+def newsletter_html(section_id: str = "newsletter", heading: str | None = None, text: str | None = None, interest: str | None = None) -> str:
+    heading = heading or "Join the Mojoe Creations newsletter"
+    text = text or "Free printables, new books, and new designs from Mojoe D, sent now and then. No spam, and you can unsubscribe anytime."
+    interest_attr = f' data-interest="{esc(interest)}"' if interest else ""
     return f"""    <section id="{section_id}" class="newsletter" aria-labelledby="{section_id}-title">
       <div class="wrap">
         <div class="newsletter-box">
-          <h2 id="{section_id}-title">Join the Mojoe Creations newsletter</h2>
-          <p>Free printables, new books, and new designs from Mojoe D, sent now and then. No spam, and you can unsubscribe anytime.</p>
-          <form class="newsletter-form" action="{GUMROAD_SUBSCRIBE}" method="get">
+          <h2 id="{section_id}-title">{esc(heading)}</h2>
+          <p>{esc(text)}</p>
+          <form class="newsletter-form" action="{GUMROAD_SUBSCRIBE}" method="get"{interest_attr}>
             <label class="visually-hidden" for="{section_id}-email">Email address</label>
             <input id="{section_id}-email" type="email" placeholder="Your email address" autocomplete="email" required />
             <button type="submit">Subscribe free</button>
@@ -1025,7 +1060,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="icon" href="/assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <link rel="stylesheet" href="/collections.css?v=4" />
+  <link rel="stylesheet" href="/collections.css?v=5" />
   <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
   <link rel="stylesheet" href="/holiday.css?v=4" />
   <link rel="stylesheet" href="/free.css?v=2" />
@@ -1103,7 +1138,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
       <p class="copy">&copy; 2026 Mojoe Creations. All designs by Mojoe D.</p>
     </div>
   </footer>
-  <script src="/assets/newsletter.js" defer></script>
+  <script src="/assets/newsletter.js?v=2" defer></script>
 </body>
 </html>
 """
