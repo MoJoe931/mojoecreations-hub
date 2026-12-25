@@ -1,6 +1,6 @@
 {
   "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "allowed_hosts": [
     "teepublic.com",
     "shop.mojoecreations.com",
@@ -712,7 +712,7 @@
     },
     "michigan-dogman-poster-printify": {
       "url": "https://shop.mojoecreations.com/product/36006648/michigan-dogman-manistee-river-watch-vintage-cryptid-poster",
-      "item": "Michigan Dogman Manistee River Watch \u2014 Vintage Cryptid Poster",
+      "item": "Michigan Dogman Manistee River Watch — Vintage Cryptid Poster",
       "store": "Printify Shop"
     },
     "bigfoot-forest-mug-fourthwall": {
@@ -727,12 +727,12 @@
     },
     "lizard-man-poster-printify": {
       "url": "https://shop.mojoecreations.com/product/36006708/lizard-man-of-scape-ore-swamp-vintage-cryptid-poster",
-      "item": "Lizard Man of Scape Ore Swamp \u2014 Vintage Cryptid Poster",
+      "item": "Lizard Man of Scape Ore Swamp — Vintage Cryptid Poster",
       "store": "Printify Shop"
     },
     "fix-stuff-poster-printify": {
       "url": "https://shop.mojoecreations.com/product/31062620/i-fix-stuff-and-i-know-things-rolled-poster-funny-mechanichandyman-wall-art",
-      "item": "I Fix Stuff and I Know Things \u2014 Rolled Workshop Poster",
+      "item": "I Fix Stuff and I Know Things — Rolled Workshop Poster",
       "store": "Printify Shop"
     },
     "gatlinburg-bear-black-shirt-teepublic": {
@@ -1314,6 +1314,10 @@
       "store": "TeePublic",
       "url": "https://www.teepublic.com/t-shirt/103678849-tennessee-winter-smoky-mountains",
       "group": "tennessee-winter-smoky-mountains"
+    },
+    "happy-new-year-knit-sweater-teepublic": {
+      "url": "https://www.teepublic.com/t-shirt/103679118-happy-new-year-knit-sweater",
+      "store": "TeePublic"
     }
   }
 }
