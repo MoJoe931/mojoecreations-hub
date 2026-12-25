@@ -913,6 +913,7 @@ FREEBIES = [
         "niche": "/free/downloads/cryptid-field-notes.pdf",
         "niche_label": "Download free PDF",
         "niche_download": True,
+        "niche_item": "Free Cryptid Field Notes PDF",
         "primary_label": "Get the free field notes &rarr;",
     },
     {
@@ -931,6 +932,48 @@ FREEBIES = [
         ],
         "niche": "/gamer-shirts/",
         "niche_label": "See gamer shirts",
+    },
+    {
+        "id": "haunted-field-notes",
+        "pdf": "/free/downloads/haunted-tennessee-field-notes.pdf",
+        "page": "/free/haunted-tennessee-field-notes",
+        "preview": "/assets/products/haunted-tennessee-field-notes-preview.webp",
+        "caption": "Preview of the printable pages (US Letter)",
+        "tag": "For ghost story and history fans",
+        "title": "Free Haunted Tennessee Field Notes",
+        "alt": "Preview of a free printable Haunted Tennessee Field Notes page",
+        "desc": "The printable field notes pages from the book <em>Haunted Tennessee</em>, free to download and print yourself, with one named page for each of the 38 places plus blank pages.",
+        "bullets": [
+            "40 pages on US Letter paper",
+            "Date, time, weather, who went with you, photos, and a 1 to 5 rating",
+            "Space for what you saw, heard, or felt, and notes",
+        ],
+        "niche": "/free/downloads/haunted-tennessee-field-notes.pdf",
+        "niche_label": "Download free PDF",
+        "niche_download": True,
+        "niche_item": "Free Haunted Tennessee Field Notes PDF",
+        "primary_label": "Get the free printable &rarr;",
+    },
+    {
+        "id": "winter-trucker-logs",
+        "pdf": "/free/downloads/winter-trucker-logs.pdf",
+        "page": "/free/winter-trucker-logs",
+        "preview": "/assets/products/winter-trucker-logs-preview.webp",
+        "caption": "Preview of the printable pages (US Letter)",
+        "tag": "For truck drivers",
+        "title": "Free Winter Trucker Log Pages &amp; Checklist",
+        "alt": "Preview of the free printable Winter Trucker Log Pages and Checklist",
+        "desc": "The printable log pages from <em>The Winter Trucker Survival &amp; Cab Readiness Guide</em>, free to download and print yourself: contact sheets, truck info, kit and service logs, trip logs, notes pages, and the Winter Cab Packing Checklist.",
+        "bullets": [
+            "17 pages on US Letter paper",
+            "Emergency contacts, ICE and medical info, truck and trailer info, state 511 lines",
+            "Winter Readiness Master Checklist, trip logs, notes pages, and the 1-page cab checklist",
+        ],
+        "niche": "/free/downloads/winter-trucker-logs.pdf",
+        "niche_label": "Download free PDF",
+        "niche_download": True,
+        "niche_item": "Free Winter Trucker Log Pages PDF",
+        "primary_label": "Get the free printable &rarr;",
     },
 ]
 
@@ -955,7 +998,7 @@ def freebie_cards_html() -> str:
             </ul>
             <div class="free-actions">
               <a class="free-btn free-btn-primary" href="{f.get('page', f['pdf'])}"{'' if 'page' in f else ' download'} data-item="{f['title']}">{f.get('primary_label', 'Download free PDF')} <small>No email needed &middot; US Letter</small></a>
-              <a class="free-btn free-btn-secondary" href="{f['niche']}"{' download data-item="Free Cryptid Field Notes PDF"' if f.get('niche_download') else ''}>{f['niche_label']}{' &rarr;' if not f.get('niche_download') else ''}</a>
+              <a class="free-btn free-btn-secondary" href="{f['niche']}"{' download data-item="' + f.get('niche_item', 'Download free PDF') + '"' if f.get('niche_download') else ''}>{f['niche_label']}{' &rarr;' if not f.get('niche_download') else ''}</a>
             </div>
           </div>
         </div>""")
