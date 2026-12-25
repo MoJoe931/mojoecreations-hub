@@ -896,6 +896,26 @@ FREEBIES = [
         "niche_label": "See cryptid shirts",
     },
     {
+        "id": "cryptid-field-notes",
+        "pdf": "/free/downloads/cryptid-field-notes.pdf",
+        "page": "/free/cryptid-field-notes/",
+        "preview": "/assets/products/cryptid-field-notes-preview.webp",
+        "caption": "Preview of the printable field notes pages (US Letter)",
+        "tag": "For cryptid fans",
+        "title": "Free Cryptid Field Notes",
+        "alt": "Preview of a free printable Cryptid Field Notes page with date, time, county and location, and weather lines and ruled writing space",
+        "desc": "The printable field notes pages from the book <em>Cryptid Tennessee</em>, free to download and print yourself, with lines for the date, time, place, and weather and room to write and sketch what you saw.",
+        "bullets": [
+            "8 field notes pages on US Letter paper",
+            "Date, time, county / location, and weather lines",
+            "Ruled space for notes, sketches, tracks, sounds, and witnesses",
+        ],
+        "niche": "/free/downloads/cryptid-field-notes.pdf",
+        "niche_label": "Download free PDF",
+        "niche_download": True,
+        "primary_label": "Get the free field notes &rarr;",
+    },
+    {
         "id": "session-dice-jail",
         "pdf": "/free/downloads/tabletop-rpg-session-dice-jail-tracker.pdf",
         "preview": "/assets/products/gamer-freebie-preview.webp",
@@ -921,10 +941,10 @@ def freebie_cards_html() -> str:
         bullets = "\n".join(f"              <li>{b}</li>" for b in f["bullets"])
         cards.append(f"""        <div class="free-feature free-feature-more" id="{f['id']}">
           <figure class="free-preview">
-            <a href="{f['pdf']}" data-item="{f['title']} preview">
+            <a href="{f.get('page', f['pdf'])}" data-item="{f['title']} preview">
               <img src="{f['preview']}" width="850" height="1100" alt="{f['alt']}" loading="lazy" />
             </a>
-            <figcaption>Preview of the one-page printable (US Letter)</figcaption>
+            <figcaption>{f.get('caption', 'Preview of the one-page printable (US Letter)')}</figcaption>
           </figure>
           <div class="free-copy">
             <span class="free-tag">{f['tag']}</span>
@@ -934,8 +954,8 @@ def freebie_cards_html() -> str:
 {bullets}
             </ul>
             <div class="free-actions">
-              <a class="free-btn free-btn-primary" href="{f['pdf']}" download data-item="{f['title']}">Download free PDF <small>No email needed &middot; US Letter</small></a>
-              <a class="free-btn free-btn-secondary" href="{f['niche']}">{f['niche_label']} &rarr;</a>
+              <a class="free-btn free-btn-primary" href="{f.get('page', f['pdf'])}"{'' if 'page' in f else ' download'} data-item="{f['title']}">{f.get('primary_label', 'Download free PDF')} <small>No email needed &middot; US Letter</small></a>
+              <a class="free-btn free-btn-secondary" href="{f['niche']}"{' download data-item="Free Cryptid Field Notes PDF"' if f.get('niche_download') else ''}>{f['niche_label']}{' &rarr;' if not f.get('niche_download') else ''}</a>
             </div>
           </div>
         </div>""")
