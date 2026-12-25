@@ -898,7 +898,7 @@ FREEBIES = [
     {
         "id": "cryptid-field-notes",
         "pdf": "/free/downloads/cryptid-field-notes.pdf",
-        "page": "/free/cryptid-field-notes/",
+        "page": "/free/cryptid-field-notes",
         "preview": "/assets/products/cryptid-field-notes-preview.webp",
         "caption": "Preview of the printable field notes pages (US Letter)",
         "tag": "For cryptid fans",
