@@ -1,6 +1,6 @@
 {
   "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "allowed_hosts": [
     "teepublic.com",
     "shop.mojoecreations.com",
@@ -1390,6 +1390,54 @@
       "store": "TeePublic",
       "url": "https://www.teepublic.com/t-shirt/103612467-dice-jail-serving-life-without-parole",
       "group": "dice-jail"
+    },
+    "landscape-watercolors-bundle": {
+      "item": "Landscape Watercolors — 5 Printable Wall Art Prints",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/dppden",
+      "group": "bundles"
+    },
+    "landscape-watercolors-bundle-payhip": {
+      "item": "Landscape Watercolors — 5 Printable Wall Art Prints",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/93hLY",
+      "group": "bundles"
+    },
+    "portraits-and-figures-bundle": {
+      "item": "Portraits and Figures — 5 Printable Watercolor Wall Art Prints",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/keqzge",
+      "group": "bundles"
+    },
+    "portraits-and-figures-bundle-payhip": {
+      "item": "Portraits and Figures — 5 Printable Watercolor Wall Art Prints",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/Z7sFV",
+      "group": "bundles"
+    },
+    "florals-and-still-life-bundle": {
+      "item": "Florals and Still Life — 5 Printable Watercolor Wall Art Prints",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/qzvai",
+      "group": "bundles"
+    },
+    "florals-and-still-life-bundle-payhip": {
+      "item": "Florals and Still Life — 5 Printable Watercolor Wall Art Prints",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/x5fNd",
+      "group": "bundles"
+    },
+    "winter-woodland-cozy-bundle": {
+      "item": "Winter, Woodland and Cozy Corners — 5 Printable Watercolor Wall Art Prints",
+      "store": "Gumroad",
+      "url": "https://mojoecreations.gumroad.com/l/yhhysb",
+      "group": "bundles"
+    },
+    "winter-woodland-cozy-bundle-payhip": {
+      "item": "Winter, Woodland and Cozy Corners — 5 Printable Watercolor Wall Art Prints",
+      "store": "Payhip",
+      "url": "https://payhip.com/b/9oB3s",
+      "group": "bundles"
     }
   }
 }
