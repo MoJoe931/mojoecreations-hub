@@ -22,6 +22,19 @@
   tag.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
   document.head.appendChild(tag);
 
+  var STORE_ALIASES = {
+    "merch shop (printify)": "Printify",
+    "printify shop": "Printify",
+    "gumroad (free)": "Gumroad",
+    "payhip (free)": "Payhip",
+    "fourthwall shop": "Fourthwall",
+    "printful shop": "Printful"
+  };
+  function cleanStore(name) {
+    var n = String(name || "").replace(/\s+/g, " ").trim();
+    return STORE_ALIASES[n.toLowerCase()] || n;
+  }
+
   var params = new URLSearchParams(window.location.search);
 
   function hostAllowed(host, allowed) {
@@ -67,6 +80,22 @@
       window.location.replace(dest);
     }
     show("Taking you to " + (info.store || "the shop") + "\u2026", dest, "Continue to " + (info.store || "the shop"));
+    try {
+      /* Also count /go/ landings (social posts, QR codes) as store clicks so
+         outbound_store_click covers every route to a store. Added Dec 26, 2026. */
+      gtag("event", "outbound_store_click", {
+        store: cleanStore(info.store || ""),
+        item: info.item || "",
+        store_name: cleanStore(info.store || ""),
+        item_name: info.item || "",
+        slug: info.slug || "",
+        link_type: "go_redirect",
+        utm_source: info.utm_source || "",
+        destination_url: dest,
+        page_path: window.location.pathname,
+        transport_type: "beacon"
+      });
+    } catch (e) { /* still redirect */ }
     try {
       gtag("event", "marketing_redirect", {
         item: info.item || "",

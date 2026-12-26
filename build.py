@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from html import unescape as html_unescape
 import sys
 from pathlib import Path
 
@@ -10,6 +11,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import guides_build  # noqa: E402  (SEO guide pages, added Dec 22, 2026)
 
 ROOT = Path(__file__).resolve().parent
+
+
+def check_indexnow_key() -> None:
+    """IndexNow key file (<32 lowercase hex chars>.txt at the site root) must survive rebuilds.
+    The build never deletes root files; this only warns if the key file went missing."""
+    import re
+    keys = [f for f in ROOT.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}", f.stem)]
+    if not keys:
+        print("WARNING: IndexNow key file missing from site root")
+    for f in keys:
+        if f.read_text(encoding="utf-8").strip() != f.stem:
+            print(f"WARNING: IndexNow key file {f.name} does not contain its key")
 DATA = ROOT / "data"
 SITE = "https://mojoecreations.com"
 TITLE = "Funny Trucker, Cryptid & Gamer Shirts | Mojoe Creations"
@@ -39,7 +52,7 @@ def gtag_snippet() -> str:
     gtag('config', '{mid}');
   </script>
   <!-- Outbound store/product click tracking -->
-  <script src="/assets/outbound-clicks.js?v=2" defer></script>
+  <script src="/assets/outbound-clicks.js?v=3" defer></script>
 """
 
 
@@ -1061,6 +1074,26 @@ def newsletter_html(section_id: str = "newsletter", heading: str | None = None, 
     </section>"""
 
 
+def freebies_itemlist(url: str) -> dict:
+    """ItemList of the 7 free printables on /free/ (added Dec 26, 2026)."""
+    items = [{"name": "Free Winter Cab Packing Checklist", "url": CHECKLIST_GUMROAD}]
+    for f in FREEBIES:
+        items.append({
+            "name": html_unescape(f["title"]),
+            "url": f"{SITE}{f.get('page', f['pdf'])}",
+        })
+    return {
+        "@type": "ItemList",
+        "@id": f"{url}#freebies",
+        "name": "Free printables from Mojoe Creations",
+        "numberOfItems": len(items),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": it["name"], "url": it["url"]}
+            for i, it in enumerate(items, 1)
+        ],
+    }
+
+
 def build_free(stores: dict, seo: dict | None) -> str:
     url = f"{SITE}/free/"
     title = "Free Stuff & Free Downloads | Mojoe Creations"
@@ -1080,15 +1113,19 @@ def build_free(stores: dict, seo: dict | None) -> str:
         "@graph": [
             {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Mojoe Creations", "url": f"{SITE}/"},
             {
-                "@type": "WebPage",
+                "@type": "CollectionPage",
                 "@id": f"{url}#webpage",
                 "url": url,
                 "name": title,
                 "description": desc,
+                "inLanguage": "en-US",
                 "isPartOf": {"@id": f"{SITE}/#website"},
+                "breadcrumb": {"@id": f"{url}#breadcrumb"},
+                "mainEntity": {"@id": f"{url}#freebies"},
             },
+            freebies_itemlist(url),
             {
-                "@type": "BreadcrumbList",
+                "@type": "BreadcrumbList", "@id": f"{url}#breadcrumb",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Mojoe Creations", "item": f"{SITE}/"},
                     {"@type": "ListItem", "position": 2, "name": "Free Stuff", "item": url},
@@ -1207,6 +1244,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
 
 
 def main() -> None:
+    check_indexnow_key()
     stores = load("stores.json")
     sweaters = load("christmas-sweaters.json")
     seo = load("seo-collections.json") if (DATA / "seo-collections.json").exists() else None

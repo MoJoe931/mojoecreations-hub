@@ -55,7 +55,17 @@ def guides_nav_html(guides: dict, heading: str = "Free guides", current: str | N
 
 def guides_footer_html(guides: dict) -> str:
     links = [f'<a href="{href}">{esc(nav)}</a>' for href, nav in guide_links(guides)]
-    return '<p class="footer-collections footer-guides">Guides: ' + " &middot; ".join(links) + "</p>"
+    out = '<p class="footer-collections footer-guides">Guides: ' + " &middot; ".join(links) + "</p>"
+    # Free printable landing pages (book QR codes) linked sitewide, added Dec 26, 2026.
+    free = [
+        ("/free/cryptid-field-notes", "Free Cryptid Field Notes"),
+        ("/free/haunted-tennessee-field-notes", "Free Haunted Tennessee Field Notes"),
+        ("/free/winter-trucker-logs", "Free Winter Trucker Logs"),
+    ]
+    out += '\n      <p class="footer-collections footer-free">Free printables: <a href="/free/">All free stuff</a> &middot; ' + " &middot; ".join(
+        f'<a href="{href}">{esc(name)}</a>' for href, name in free
+    ) + "</p>"
+    return out
 
 
 def _places_table(rows: list) -> str:
@@ -260,7 +270,7 @@ def build_guide_page(page: dict, guides: dict, seo: dict, stores: dict, B) -> st
             "publisher": {"@id": f"{SITE}/#organization"},
             "mainEntityOfPage": {"@id": f"{url}#webpage"},
         })
-    wp_type = "CollectionPage" if page["type"] in ("collection", "hub") else "WebPage"
+    wp_type = "CollectionPage" if page["type"] in ("collection", "hub", "apps") else "WebPage"
     webpage = {
         "@type": wp_type, "@id": f"{url}#webpage", "url": url, "name": title, "description": desc,
         "inLanguage": "en-US", "isPartOf": {"@id": f"{SITE}/#website"}, "primaryImageOfPage": og_image,
