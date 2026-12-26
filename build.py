@@ -12,11 +12,11 @@ import guides_build  # noqa: E402  (SEO guide pages, added Dec 22, 2026)
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 SITE = "https://mojoecreations.com"
-TITLE = "Mojoe Creations | Cryptid & Gamer Shirts, Tennessee Folklore Books and Prints"
+TITLE = "Mojoe Creations | Funny Trucker, Cryptid, Gamer & RPG Shirts and Gifts"
 DESCRIPTION = (
-    "Shop Mojoe Creations: cryptid, gamer, and trucker shirts, ugly Christmas sweater tees, "
-    "printable Tennessee wall art, and Tennessee folklore books like Haunted Tennessee. "
-    "Designed by Mojoe D, a Tennessee truck driver."
+    "Funny trucker shirts, cryptid and Tennessee folklore tees, gamer and tabletop RPG shirts, "
+    "shop and welding humor, printable wall art, and books like Haunted Tennessee. "
+    "Original designs by Mojoe D, a Tennessee truck driver."
 )
 TODAY = "2026-12-23"
 STATIC_PAGES = [
