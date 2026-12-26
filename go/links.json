@@ -1384,6 +1384,12 @@
       "store": "Fourthwall",
       "url": "https://mojoe-d-shop.fourthwall.com/products/this-little-light-of-mine-check-engine-light-5",
       "group": "check-engine-light-sticker"
+    },
+    "dice-jail-teepublic": {
+      "item": "Dice Jail: Serving Life Without Parole",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103612467-dice-jail-serving-life-without-parole",
+      "group": "dice-jail"
     }
   }
 }
