@@ -2137,8 +2137,8 @@
   {
    "slug": "trucker-shirts",
    "nav": "Trucker Shirts",
-   "title": "Funny Trucker Shirts & Truck Driver Gift Tees | Mojoe Creations",
-   "description": "Funny trucker shirts and road humor tees designed by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, the Check Engine Light tee, and sleeper-cab cryptid jokes.",
+   "title": "Funny Trucker Shirts & Truck Driver Tees | Mojoe Creations",
+   "description": "Funny trucker shirts and road humor tees by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, the Check Engine Light tee, and cryptid jokes.",
    "h1": "Funny Trucker Shirts and Road Humor Tees",
    "intro": "Mojoe Creations is run by Mojoe D, a working Tennessee truck driver, so the trucker shirts come from real miles on the road. Start with I'm a Trucker, We've Seen It All, add the sleeper-cab cryptid joke, and browse blue-collar and driving humor for drivers, mechanics, and equipment operators.",
    "sections": [
@@ -2198,6 +2198,15 @@
      "label": "See it on the Free Stuff page",
      "pdf": "/free/downloads/trucker-pre-trip-roadside-emergency-card.pdf",
      "pdf_label": "Download the PDF"
+    },
+    {
+     "id": "free-winter-trucker-logs",
+     "h2": "Free Winter Trucker Log Pages & Checklist",
+     "text": "The printable log pages from The Winter Trucker Survival & Cab Readiness Guide by Mojoe D, free to download and print yourself: emergency contacts, truck and trailer info, kit and service logs, trip logs, and the Winter Cab Packing Checklist.",
+     "href": "/free/winter-trucker-logs",
+     "label": "Get the free Winter Trucker logs",
+     "pdf": "/free/downloads/winter-trucker-logs.pdf",
+     "pdf_label": "Download the PDF"
     }
    ],
    "newsletter": {
@@ -2223,7 +2232,7 @@
   {
    "slug": "gamer-shirts",
    "nav": "Gamer Shirts",
-   "title": "Gamer Shirts: Funny Video Game, Side Quest & Retro Gaming Tees | Mojoe Creations",
+   "title": "Gamer Shirts: Video Game & Retro Tees | Mojoe Creations",
    "description": "Funny gamer shirts by Mojoe D: Side Quest Addict, You Cannot Fast Travel, Alt F4 rage quit humor, retro arcade tees, keyboard jokes, and tabletop RPG shirts.",
    "h1": "Gamer Shirts: Video Game, Side Quest & Retro Gaming Humor",
    "intro": "Shirts for video gamers, retro arcade fans, keyboard collectors, and tabletop players. Expect side quests, fast travel blocked by enemies, tactical Alt F4 exits, save points, and ugly Christmas sweater designs like Game Over. Tabletop and RPG fans can also browse the dedicated Tabletop & RPG Shirts page.",
@@ -2326,8 +2335,8 @@
   {
    "slug": "tabletop-rpg-shirts",
    "nav": "Tabletop & RPG Shirts",
-   "title": "Tabletop & RPG Shirts: Dice Jail, Natural 1, Rules Lawyer & Game Master Tees | Mojoe Creations",
-   "description": "Funny tabletop and RPG shirts by Mojoe D: Dice Jail, Natural 1, Tabletop Rules Lawyer, Forever Game Master, Chaotic alignments, mimics, clerics, and dice holiday tees.",
+   "title": "Tabletop & RPG Shirts: Dice Jail Tees | Mojoe Creations",
+   "description": "Funny tabletop and RPG shirts by Mojoe D: Dice Jail, Natural 1, Tabletop Rules Lawyer, Forever Game Master, chaotic alignments, mimics, and clerics.",
    "h1": "Tabletop & RPG Shirts: Dice, Natural 1s & Game Night Humor",
    "intro": "Shirts for tabletop role-players, dice goblins, game masters, and the friend who always brings the snacks. You will find rules lawyers, mimics up for adoption, dice jail for cursed d20s, natural 1 disasters, chaotic alignments, tired spellcasters, and holiday tees like Roll for Holly and Critical Hit. Every design is original artwork by Mojoe D, a Tennessee truck driver who likes a good campaign.",
    "sections": [
@@ -2441,8 +2450,8 @@
   {
    "slug": "shop-welding-shirts",
    "nav": "Shop & Welding Shirts",
-   "title": "Shop & Welding Shirts: Funny Welder, Mechanic, Garage & Trades Tees | Mojoe Creations",
-   "description": "Funny shop and welding shirts by Mojoe D: The Welder Tarot Card, Boilermaker Union, CNC Machinist G28, Whisker Works Garage shop cat, brake parts cleaner, and mechanic humor.",
+   "title": "Shop & Welding Shirts: Funny Welder Tees | Mojoe Creations",
+   "description": "Funny shop and welding shirts by Mojoe D: The Welder Tarot Card, Boilermaker Union, CNC Machinist, the Whisker Works Garage shop cat, and mechanic humor.",
    "h1": "Shop & Welding Shirts: Welder, Mechanic, Garage & Trades Humor",
    "intro": "Shirts for welders, fabricators, mechanics, machinists, carpenters, boilermakers, and anyone who spends weekends in the garage. Think The Welder Tarot Card, boilermakers built for heavy steel, CNC machinist philosophy, a shop cat supervisor, brake parts cleaner, zip-tie engineering, and project cars that have lived on jack stands since 2023. Original designs by Mojoe D.",
    "sections": [
@@ -2523,8 +2532,8 @@
   {
    "slug": "scifi-space-shirts",
    "nav": "Sci-Fi & Space Shirts",
-   "title": "Sci-Fi & Space Shirts: Galactic HOA, Deep-Space Cartography & Space Worker Tees | Mojoe Creations",
-   "description": "Funny sci-fi and space shirts by Mojoe D: Galactic HOA Dyson Sphere Violation, Deep-Space Cartography, Martian Colony HOA, Orbital Heavy Lift, time dilation, and space-worker humor.",
+   "title": "Sci-Fi & Space Shirts: Funny Space Tees | Mojoe Creations",
+   "description": "Funny sci-fi and space shirts by Mojoe D: Galactic HOA Dyson Sphere Violation, Deep-Space Cartography, Martian Colony HOA, time dilation, and space workers.",
    "h1": "Sci-Fi & Space Shirts: Galactic Humor, Space Workers & Star Maps",
    "intro": "Shirts for space nerds, sci-fi readers, and anyone who thinks the future will still have paperwork. Find the Galactic HOA Dyson Sphere violation notice, Deep-Space Cartography with black holes and wormholes, Martian Colony HOA notices, orbital crane crews, deep space truckers, and time-dilation tardiness. Original designs by Mojoe D.",
    "sections": [
@@ -2609,7 +2618,7 @@
   {
    "slug": "cryptid-shirts",
    "nav": "Cryptid Shirts",
-   "title": "Tennessee & Cryptid Shirts: Bigfoot, Bell Witch, Mothman & Skunk Ape | Mojoe Creations",
+   "title": "Cryptid Shirts: Bigfoot & Mothman Tees | Mojoe Creations",
    "description": "Tennessee and cryptid shirts by Mojoe D: Bigfoot, the Bell Witch, Ridge Walker, Florida Skunk Ape, Mothman, Pennsylvania Squonk, and cryptid holiday tees.",
    "h1": "Tennessee & Cryptid Shirts",
    "intro": "Shirts for people who believe something is out there in the woods, and for folks who grew up on Tennessee ghost stories. You will find Bigfoot and Sasquatch, the Bell Witch of Adams, Tennessee, Ridge Walker, the Florida Skunk Ape, Mothman, the Pennsylvania Squonk, and a few cryptid holiday tees. Every design is drawn by Mojoe D, a Tennessee truck driver.",
@@ -2702,6 +2711,15 @@
      "label": "See it on the Free Stuff page",
      "pdf": "/free/downloads/cryptid-field-spotting-checklist.pdf",
      "pdf_label": "Download the PDF"
+    },
+    {
+     "id": "free-cryptid-field-notes",
+     "h2": "Free Cryptid Field Notes Printable",
+     "text": "The printable field notes pages from the book Cryptid Tennessee by Mojoe D, free to download and print yourself. Each page has lines for the date, time, place, and weather, plus room to write and sketch what you saw.",
+     "href": "/free/cryptid-field-notes",
+     "label": "Get the free Cryptid Field Notes",
+     "pdf": "/free/downloads/cryptid-field-notes.pdf",
+     "pdf_label": "Download the PDF"
     }
    ],
    "newsletter": {
@@ -2723,8 +2741,8 @@
   {
    "slug": "tennessee-folklore",
    "nav": "Tennessee Folklore",
-   "title": "Tennessee Folklore Gifts: Bell Witch, Haunted Tennessee Books & Posters",
-   "description": "Tennessee folklore gifts from Mojoe Creations: Bell Witch of Adams posters and tees, Chapel Hill Lights, Ridge Walker, and Haunted Tennessee books, from $6.99.",
+   "title": "Tennessee Folklore Gifts: Bell Witch & Haunted Books",
+   "description": "Tennessee folklore gifts from Mojoe Creations: Bell Witch of Adams posters and tees, Chapel Hill Lights, Ridge Walker, and Haunted Tennessee books by Mojoe D.",
    "h1": "Tennessee Folklore: The Bell Witch, Ghost Lights & Haunted Tennessee",
    "intro": "Tennessee is full of stories that locals still tell on back roads: the Bell Witch haunting in Adams, the mysterious Chapel Hill Lights, and the bigfoot-like Ridge Walker of the hills. Mojoe D, a Tennessee truck driver, turns those legends into vintage-style printable posters, tees, ugly Christmas sweater designs, and his book Haunted Tennessee: A Field Guide.",
    "sections": [
@@ -2810,13 +2828,33 @@
      "printable-wall-art",
      "Printable Wall Art"
     ]
+   ],
+   "freebie_callouts": [
+    {
+     "id": "free-haunted-field-notes",
+     "h2": "Free Haunted Tennessee Field Notes Printable",
+     "text": "The printable field notes pages from the book Haunted Tennessee by Mojoe D, free to download and print yourself, with one named page for each of the 38 places plus blank pages for your own visits.",
+     "href": "/free/haunted-tennessee-field-notes",
+     "label": "Get the free Haunted Tennessee Field Notes",
+     "pdf": "/free/downloads/haunted-tennessee-field-notes.pdf",
+     "pdf_label": "Download the PDF"
+    },
+    {
+     "id": "free-cryptid-field-notes",
+     "h2": "Free Cryptid Field Notes Printable",
+     "text": "The printable field notes pages from the book Cryptid Tennessee by Mojoe D, free to download and print yourself. Each page has lines for the date, time, place, and weather, plus room to write and sketch what you saw.",
+     "href": "/free/cryptid-field-notes",
+     "label": "Get the free Cryptid Field Notes",
+     "pdf": "/free/downloads/cryptid-field-notes.pdf",
+     "pdf_label": "Download the PDF"
+    }
    ]
   },
   {
    "slug": "printable-wall-art",
    "nav": "Printable Wall Art",
-   "title": "Printable Tennessee Wall Art: Instant Download Posters & Field Prints",
-   "description": "Instant-download printable wall art from Mojoe Creations: the Tennessee Field Prints bundle of 5 vintage posters for $19.99, plus Bell Witch, Ridge Walker, and ghost-light prints.",
+   "title": "Printable Tennessee Wall Art: Instant Download Posters",
+   "description": "Instant-download printable Tennessee wall art from Mojoe Creations: the Tennessee Field Prints bundle of 5 vintage posters, plus Bell Witch and Ridge Walker.",
    "h1": "Printable Tennessee Wall Art and Instant-Download Posters",
    "intro": "Need a last-minute gift or new wall art tonight? These printable posters are instant downloads: buy, download, and print at home or at a local print shop. The Tennessee Field Prints bundle includes five vintage-style digital posters, and single prints cover the Bell Witch, Ridge Walker, the Chapel Hill Lights, and Tennessee back roads.",
    "sections": [

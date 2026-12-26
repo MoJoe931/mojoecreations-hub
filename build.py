@@ -12,13 +12,12 @@ import guides_build  # noqa: E402  (SEO guide pages, added Dec 22, 2026)
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 SITE = "https://mojoecreations.com"
-TITLE = "Mojoe Creations | Funny Trucker, Cryptid, Gamer & RPG Shirts and Gifts"
+TITLE = "Funny Trucker, Cryptid & Gamer Shirts | Mojoe Creations"
 DESCRIPTION = (
-    "Funny trucker shirts, cryptid and Tennessee folklore tees, gamer and tabletop RPG shirts, "
-    "shop and welding humor, printable wall art, and books like Haunted Tennessee. "
-    "Original designs by Mojoe D, a Tennessee truck driver."
+    "Funny trucker, cryptid and Tennessee folklore tees, gamer and tabletop RPG shirts, "
+    "shop and welding humor, printable wall art, and books by Mojoe D."
 )
-TODAY = "2026-12-23"
+TODAY = "2026-12-26"
 STATIC_PAGES = [
     # (file, canonical path, description or None to leave as is)
     ("privacy.html", "/privacy.html", "Privacy policy for the Mojoe Creations website and Zoe, a private home assistant app run by Mojoe D."),
@@ -230,7 +229,7 @@ def build_index(stores, sweaters, seo=None) -> str:
   <header class="hero">
     <div class="wrap">
       <img class="logo" src="assets/logo.webp?v=3" width="763" height="630" alt="Mojoe Creations" />
-      <h1 class="tag sr-only">Mojoe Creations</h1>
+      <h1 class="tag sr-only">Funny Trucker, Cryptid &amp; Gamer Shirts by Mojoe Creations</h1>
       <p class="intro">Art and designs from a Tennessee truck driver. Cryptid and paranormal tees, retro gaming humor, Tennessee field guides, and ugly Christmas sweaters — all in one place.</p>
       <p class="byline">Made by <strong>Mojoe D</strong></p>
       <hr class="rule" />
@@ -1066,8 +1065,8 @@ def build_free(stores: dict, seo: dict | None) -> str:
     url = f"{SITE}/free/"
     title = "Free Stuff & Free Downloads | Mojoe Creations"
     desc = (
-        "Free printables from Mojoe Creations by Mojoe D: the Winter Cab Packing Checklist, a trucker "
-        "pre-trip and roadside emergency card, a cryptid field spotting checklist, and a tabletop RPG session and dice jail tracker."
+        "Free printables by Mojoe D: Winter Cab Packing Checklist, trucker pre-trip card, "
+        "cryptid checklist, RPG session tracker, and field notes pages from his books."
     )
     social = "".join(
         f'<li><a href="{esc(x["url"])}" rel="noopener noreferrer me">{esc(x["name"])}</a></li>'
@@ -1233,6 +1232,10 @@ def main() -> None:
             (d / "index.html").write_text(build_collection(c, seo, stores), encoding="utf-8")
             pages.append((f"{SITE}/{c['slug']}/", "0.8"))
         pages.append((f"{SITE}/free/", "0.8"))
+    # Free printable pages from the books' QR codes (added to the live sitemap Dec 25, 2026).
+    for fp in ("cryptid-field-notes", "haunted-tennessee-field-notes", "winter-trucker-logs"):
+        if (ROOT / "free" / f"{fp}.html").exists():
+            pages.append((f"{SITE}/free/{fp}", "0.8"))
     guides = guides_build.load_guides()
     guide_pages = []
     if guides:

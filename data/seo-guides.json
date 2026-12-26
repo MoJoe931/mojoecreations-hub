@@ -45,8 +45,8 @@
    "type": "hub",
    "nav": "Guides",
    "priority": "0.7",
-   "title": "Free Guides: Tennessee Road Trips & Winter Trucker Cab Prep | Mojoe Creations",
-   "description": "Free guides from Mojoe Creations by Mojoe D: a haunted and cryptid Tennessee road trip from west to east, winter trucker cab prep, Bigfoot and trucker tees, and Android road apps.",
+   "title": "Free Tennessee & Winter Trucker Guides | Mojoe Creations",
+   "description": "Free guides by Mojoe D: a haunted and cryptid Tennessee road trip from west to east, winter trucker cab prep, Bigfoot and trucker tees, and Android road apps.",
    "h1": "Free Guides from Mojoe Creations",
    "intro": "Plain-English guides written around the books, shirts, and apps that Mojoe D makes as a working Tennessee truck driver. Read them for free, then follow the links to the books, free printables, and designs they mention.",
    "cards": [
@@ -70,6 +70,20 @@
      "title": "Android Road Trip & Trucker Apps",
      "text": "The Android apps Mojoe Creations is building for scenic drives, truckers, cab rest, and life on the road."
     }
+   ],
+   "related": [
+    [
+     "/free/cryptid-field-notes",
+     "Free Cryptid Field Notes printable"
+    ],
+    [
+     "/free/haunted-tennessee-field-notes",
+     "Free Haunted Tennessee Field Notes printable"
+    ],
+    [
+     "/free/winter-trucker-logs",
+     "Free Winter Trucker log pages & checklist"
+    ]
    ]
   },
   {
@@ -77,8 +91,8 @@
    "type": "article",
    "nav": "Tennessee Road Trip Guide",
    "priority": "0.8",
-   "title": "Haunted & Cryptid Tennessee Road Trip: West to East Guide | Mojoe Creations",
-   "description": "Plan a haunted and cryptid Tennessee road trip from Memphis to the Smokies: the Bell Witch, Chapel Hill ghost light, Franklin, Brushy Mountain, plus Tennessee Bigfoot legends.",
+   "title": "Haunted & Cryptid Tennessee Road Trip | Mojoe Creations",
+   "description": "Plan a haunted and cryptid Tennessee road trip from Memphis to the Smokies: the Bell Witch, Chapel Hill ghost light, Franklin, Brushy Mountain, and Bigfoot.",
    "h1": "Haunted & Cryptid Tennessee Road Trip: A West-to-East Guide",
    "intro": "Tennessee is a long state, and its ghost stories and creature legends change as you drive from the Mississippi River to the Smoky Mountains. This free guide lays out a haunted and cryptid road trip across all three Grand Divisions, west to east, the same order Mojoe D uses in his Tennessee field guides. It tells you what each place is known for, whether it is public, ticketed, or private, and how to visit without causing trouble.",
    "hero_image": "haunted-amazon",
@@ -267,6 +281,14 @@
     [
      "/guides/",
      "All free guides"
+    ],
+    [
+     "/free/haunted-tennessee-field-notes",
+     "Free Haunted Tennessee Field Notes printable"
+    ],
+    [
+     "/free/cryptid-field-notes",
+     "Free Cryptid Field Notes printable"
     ]
    ],
    "faq": [
@@ -297,8 +319,8 @@
    "type": "article",
    "nav": "Winter Trucker Cab Prep",
    "priority": "0.8",
-   "title": "Winter Trucker Cab Prep: Checklist & Survival Tips | Mojoe Creations",
-   "description": "A winter trucker cab prep guide from a working driver: pre-winter rig inspection, a 72-hour stranded kit, safe cab heat, chains, and a free printable Winter Cab Packing Checklist.",
+   "title": "Winter Trucker Cab Prep: Checklist & Tips | Mojoe Creations",
+   "description": "Winter trucker cab prep guide from a working driver: pre-winter rig inspection, a 72-hour stranded kit, safe cab heat, chains, and a free packing checklist.",
    "h1": "Winter Trucker Cab Prep: Get Your Rig, Cab, and Kit Ready Before the Freeze",
    "intro": "Winter on the road punishes anything you forgot to check in the fall. This free guide walks through the cab prep a working driver should do before the first hard freeze: the truck, a 72-hour stranded kit, warm clothes, safe heat, and traction. It comes from The Winter Trucker Survival & Cab Readiness Guide by Mojoe D, a Tennessee truck driver, and pairs with the free one-page Winter Cab Packing Checklist.",
    "hero_image": "winter-guide",
@@ -357,6 +379,10 @@
     [
      "/guides/",
      "All free guides"
+    ],
+    [
+     "/free/winter-trucker-logs",
+     "Free Winter Trucker log pages & checklist"
     ]
    ],
    "faq": [
@@ -387,8 +413,8 @@
    "type": "collection",
    "nav": "Bigfoot & Trucker Tees",
    "priority": "0.8",
-   "title": "Bigfoot & Trucker Graphic Tees: Funny Sasquatch Shirts | Mojoe Creations",
-   "description": "Bigfoot and trucker graphic tees by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, Cryptids Don't Scare Me, Ridge Walker, Skunk Ape, and Sasquatch designs.",
+   "title": "Bigfoot & Trucker Tees: Sasquatch Shirts | Mojoe Creations",
+   "description": "Bigfoot and trucker graphic tees by Mojoe D, a Tennessee truck driver: I'm a Trucker We've Seen It All, Cryptids Don't Scare Me, Ridge Walker, and Sasquatch.",
    "h1": "Bigfoot & Trucker Graphic Tees",
    "intro": "Bigfoot and truck drivers have a lot in common: long nights, back roads, and stories nobody quite believes. Mojoe Creations puts both together, because the designs come from Mojoe D, a working Tennessee truck driver who draws cryptids, sleeper-cab jokes, and road humor. This page gathers the Bigfoot, Sasquatch, and trucker graphic tees in one place, with ideas for who each one suits.",
    "sections": [
@@ -456,6 +482,14 @@
     [
      "/tennessee-haunted-cryptid-road-trip/",
      "Haunted and cryptid Tennessee road trip"
+    ],
+    [
+     "/free/cryptid-field-notes",
+     "Free Cryptid Field Notes printable"
+    ],
+    [
+     "/free/winter-trucker-logs",
+     "Free Winter Trucker log pages & checklist"
     ]
    ],
    "faq": [
@@ -478,8 +512,8 @@
    "type": "apps",
    "nav": "Android Road Apps",
    "priority": "0.7",
-   "title": "Android Road Trip, Trucker & Navigation Apps | Mojoe Creations",
-   "description": "Android apps from Mojoe Creations for road trips, truckers, and life on the road: Sunday Drive scenic navigation, Vehicle Retriever, Mojo Maps, Big Rig Buddy, and Cab Rest.",
+   "title": "Android Road Trip & Trucker Apps | Mojoe Creations",
+   "description": "Android apps from Mojoe Creations for road trips, truckers, and life on the road: Sunday Drive scenic navigation, Vehicle Retriever, Mojo Maps, and Cab Rest.",
    "h1": "Android Road Trip, Trucker & Navigation Apps from Mojoe Creations",
    "intro": "Mojoe D spends his working days behind the wheel, so the Android apps from Mojoe Creations are built around real driving: scenic back-road trips, finding a used vehicle, trucker navigation, sleep in the sleeper cab, and keeping up with maintenance. Here is what each app is for and where it stands.",
    "apps": [
