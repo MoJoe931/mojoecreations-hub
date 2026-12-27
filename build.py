@@ -30,7 +30,7 @@ DESCRIPTION = (
     "Funny trucker, cryptid and Tennessee folklore tees, gamer and tabletop RPG shirts, "
     "shop and welding humor, printable wall art, and books by Mojoe D."
 )
-TODAY = "2026-12-26"
+TODAY = "2026-12-27"
 STATIC_PAGES = [
     # (file, canonical path, description or None to leave as is)
     ("privacy.html", "/privacy.html", "Privacy policy for the Mojoe Creations website and Zoe, a private home assistant app run by Mojoe D."),
@@ -606,7 +606,7 @@ def related_html(c: dict) -> str:
     rel = c.get("related") or []
     if not rel:
         return ""
-    items = " ".join(f'<a href="/{esc(slug)}/">{esc(label)}</a>' for slug, label in rel)
+    items = " ".join(f'<a href="{esc(slug if slug.startswith("/") else "/" + slug + "/")}">{esc(label)}</a>' for slug, label in rel)
     return f"""    <section class="related-cats" aria-labelledby="related-title">
       <div class="wrap">
         <h2 class="section-title" id="related-title">Related collections</h2>
@@ -1253,7 +1253,7 @@ def main() -> None:
     (ROOT / "free" / "index.html").write_text(build_free(stores, seo), encoding="utf-8")
     (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
     (ROOT / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n",
+        f"User-agent: Googlebot\nAllow: /\n\nUser-agent: Googlebot-Image\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n",
         encoding="utf-8",
     )
     pages = [(f"{SITE}/", "1.0")]

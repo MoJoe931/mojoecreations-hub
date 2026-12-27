@@ -265,7 +265,7 @@ def build_guide_page(page: dict, guides: dict, seo: dict, stores: dict, B) -> st
     if page["type"] == "article":
         graph.append({
             "@type": "Article", "@id": f"{url}#article", "headline": page["h1"], "description": desc,
-            "image": og_image, "inLanguage": "en-US", "datePublished": DATE_PUBLISHED, "dateModified": DATE_MODIFIED,
+            "image": og_image, "inLanguage": "en-US", "datePublished": page.get("datePublished", DATE_PUBLISHED), "dateModified": page.get("dateModified", DATE_MODIFIED),
             "author": {"@type": "Person", "name": "Mojoe D"},
             "publisher": {"@id": f"{SITE}/#organization"},
             "mainEntityOfPage": {"@id": f"{url}#webpage"},

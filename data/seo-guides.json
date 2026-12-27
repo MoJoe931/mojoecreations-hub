@@ -46,7 +46,7 @@
    "nav": "Guides",
    "priority": "0.7",
    "title": "Free Tennessee & Winter Trucker Guides | Mojoe Creations",
-   "description": "Free guides by Mojoe D: a haunted and cryptid Tennessee road trip from west to east, winter trucker cab prep, Bigfoot and trucker tees, and Android road apps.",
+   "description": "Free guides by Mojoe D: a haunted Tennessee road trip, winter trucker cab prep, Bigfoot and trucker tees, Android road apps, and a Valentine's gift guide.",
    "h1": "Free Guides from Mojoe Creations",
    "intro": "Plain-English guides written around the books, shirts, and apps that Mojoe D makes as a working Tennessee truck driver. Read them for free, then follow the links to the books, free printables, and designs they mention.",
    "cards": [
@@ -69,6 +69,11 @@
      "href": "/android-road-apps/",
      "title": "Android Road Trip & Trucker Apps",
      "text": "The Android apps Mojoe Creations is building for scenic drives, truckers, cab rest, and life on the road."
+    },
+    {
+     "href": "/valentines-day-gift-guide/",
+     "title": "Valentine's Day Gift Guide 2027",
+     "text": "Funny gift ideas for cryptid lovers, Tennessee folklore fans, gamers, tabletop players, and truck drivers, plus printable wall art you can download and frame."
     }
    ],
    "related": [
@@ -289,6 +294,10 @@
     [
      "/free/cryptid-field-notes",
      "Free Cryptid Field Notes printable"
+    ],
+    [
+     "/valentines-day-gift-guide/",
+     "Valentine's Day gift guide 2027"
     ]
    ],
    "faq": [
@@ -490,6 +499,10 @@
     [
      "/free/winter-trucker-logs",
      "Free Winter Trucker log pages & checklist"
+    ],
+    [
+     "/valentines-day-gift-guide/",
+     "Valentine's Day gift guide 2027"
     ]
    ],
    "faq": [
@@ -603,6 +616,138 @@
     [
      "Does Vehicle Retriever need internet?",
      "No. Vehicle Retriever works offline and does not request internet access."
+    ]
+   ]
+  },
+  {
+   "slug": "valentines-day-gift-guide",
+   "type": "collection",
+   "nav": "Valentine's Gift Guide",
+   "priority": "0.8",
+   "datePublished": "2026-12-27",
+   "dateModified": "2026-12-27",
+   "title": "Valentine's Day Gift Guide 2027: Funny Shirts & Art",
+   "description": "Valentine's Day 2027 gift ideas for funny people: cryptid, gamer, tabletop and trucker shirts, Tennessee folklore designs, and printable wall art to frame.",
+   "h1": "Valentine's Day Gift Guide 2027: Funny Shirts and Printable Wall Art",
+   "intro": "Not every Valentine wants roses and chocolate. If your partner, best friend, or favorite person would rather laugh at a Bigfoot joke, roll a natural 1, or hang new art on the wall, this guide picks gifts from the Mojoe Creations collections that suit them. Every design is original artwork by Mojoe D, a Tennessee truck driver, and each card links to the store that prints or delivers it. Valentine's Day 2027 falls on Sunday, February 14, so there is time to order a printed shirt or download a printable the same day.",
+   "sections": [
+    {
+     "h2": "For the cryptid lover",
+     "text": "Funny cryptid shirts for the person who believes in Bigfoot a little more than they admit, plus a printable sighting journal for couples who like to hike and look for tracks together.",
+     "products": [
+      "respect-cryptids-tp",
+      "hide-seek-tp",
+      "cryptid-hunter-tp",
+      "squonk-tp",
+      "bigfoot-tp",
+      "cryptid-journal-gum"
+     ]
+    },
+    {
+     "h2": "For the Tennessee folklore fan",
+     "text": "Tennessee folklore gifts: the Bell Witch of Adams, the Ridge Walker of the Tennessee ridges, and the Chapel Hill Lights, on shirts and as printable posters.",
+     "products": [
+      "bell-witch-shirt",
+      "ridge-walker-shirt",
+      "chapel-hill-shirt-tp",
+      "fog-shirt-tp",
+      "ridge-walker-gum"
+     ]
+    },
+    {
+     "h2": "For the gamer or tabletop couple",
+     "text": "Gamer shirts and tabletop RPG humor for the partner who would rather spend the evening on a side quest or a campaign. Good for matching gifts when you both play.",
+     "products": [
+      "side-quest-tp",
+      "fast-travel-tp",
+      "save-point-tp",
+      "dilly-dally-tp",
+      "natural-1-cat-pf",
+      "dice-jail-pf",
+      "mimic-pf",
+      "forever-gm-tp"
+     ]
+    },
+    {
+     "h2": "For the truck driver or road-trip partner",
+     "text": "Funny trucker shirts for a driver who is often away from home, or for the partner who rides along. A small joke about the road can say a lot.",
+     "products": [
+      "trucker-tp",
+      "sleeper-tp",
+      "check-engine-tp",
+      "driving-away-tp",
+      "classically-tp"
+     ]
+    },
+    {
+     "h2": "Printable wall art for a shared space",
+     "text": "Printable wall art is an instant download, so it works even if you shop late. Print it at home or at a print shop, frame it, and give it as a piece for the living room, bedroom, or office. The Florals and Still Life watercolor bundle suits a spring refresh after Valentine's Day.",
+     "products": [
+      "florals-and-still-life-bundle-gum",
+      "landscape-watercolors-bundle-gum",
+      "portraits-and-figures-bundle-gum",
+      "bundle-gum",
+      "bell-witch-gum",
+      "chapel-hill-gum"
+     ]
+    }
+   ],
+   "prose": [
+    {
+     "h2": "How to choose a funny Valentine's gift",
+     "html": "<ul><li><strong>Match the joke to the person.</strong> A cryptid fan will get Respect the Local Cryptids right away; a tabletop player will laugh at Dice Jail or Natural 1: I Just Wanted to Pet the Cat.</li><li><strong>Think about timing.</strong> Shirts are printed on demand by the store on each card, so order early enough for shipping. Printable wall art and the Cryptid Country Sighting Journal download right after checkout.</li><li><strong>Pair a shirt with art.</strong> A Tennessee folklore shirt and the matching printable poster, such as the Bell Witch or Ridge Walker, make a set for someone who loves both.</li><li><strong>Check sizes and formats on the store page.</strong> Each card links to the store that lists the available sizes, colors, and file formats.</li></ul><p>Looking ahead to spring 2027, the same printable bundles and folklore posters work for birthdays, housewarmings, and redecorating a room.</p>"
+    }
+   ],
+   "faq": [
+    [
+     "What is a good funny Valentine's Day gift?",
+     "A funny shirt that matches the person's hobby works well, such as a cryptid shirt for a Bigfoot fan, a gamer or tabletop RPG shirt for someone who plays, or a trucker shirt for a driver. Printable wall art is another option if they like decorating."
+    ],
+    [
+     "Can I get a Valentine's gift the same day?",
+     "Printable wall art and printable journals are instant downloads after checkout, so you can print and frame them the same day. Shirts are printed and shipped by the store listed on each card, so check that store's shipping estimate."
+    ],
+    [
+     "When is Valentine's Day in 2027?",
+     "Valentine's Day 2027 is Sunday, February 14, 2027."
+    ],
+    [
+     "Who makes these designs?",
+     "Every design is original artwork by Mojoe D of Mojoe Creations, a Tennessee truck driver who draws cryptids, folklore, gaming humor, and road jokes."
+    ]
+   ],
+   "related": [
+    [
+     "/cryptid-shirts/",
+     "Cryptid shirts"
+    ],
+    [
+     "/tennessee-folklore/",
+     "Tennessee folklore gifts"
+    ],
+    [
+     "/gamer-shirts/",
+     "Gamer shirts"
+    ],
+    [
+     "/tabletop-rpg-shirts/",
+     "Tabletop & RPG shirts"
+    ],
+    [
+     "/trucker-shirts/",
+     "Trucker shirts"
+    ],
+    [
+     "/printable-wall-art/",
+     "Printable wall art"
+    ],
+    [
+     "/bigfoot-trucker-shirts/",
+     "Bigfoot & trucker tees"
+    ],
+    [
+     "/free/cryptid-field-notes",
+     "Free Cryptid Field Notes printable"
     ]
    ]
   }
