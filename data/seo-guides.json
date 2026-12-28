@@ -642,7 +642,7 @@
    "nav": "Valentine's Gift Guide",
    "priority": "0.8",
    "datePublished": "2026-12-27",
-   "dateModified": "2026-12-27",
+   "dateModified": "2026-12-28",
    "title": "Valentine's Day Gift Guide 2027: Funny Shirts & Art",
    "description": "Valentine's Day 2027 gift ideas for funny people: cryptid, gamer, tabletop and trucker shirts, Tennessee folklore designs, and printable wall art to frame.",
    "h1": "Valentine's Day Gift Guide 2027: Funny Shirts and Printable Wall Art",
@@ -706,6 +706,15 @@
       "bundle-gum",
       "bell-witch-gum",
       "chapel-hill-gum"
+     ]
+    },
+    {
+     "h2": "More new funny shirts for a laugh",
+     "text": "Three new designs for the person who laughs at oddball humor: Stack Dimes Commit Crimes for skaters, Deep Sea High-Five between a diver and an octopus, and the Ancient Order of the Late-Night Snack, whose refrigerator raiders meet at midnight.",
+     "products": [
+      "stack-dimes-tp",
+      "deep-sea-high-five-tp",
+      "late-night-snack-tp"
      ]
     }
    ],
@@ -788,7 +797,8 @@
      "h2": "Happy New Year shirts for the countdown",
      "text": "A knit-look Happy New Year design with fireworks, snowflakes, pine trees, and a clock at midnight, for New Year's Eve parties, watch parties at home, or a funny first-day-of-the-year photo.",
      "products": [
-      "happy-new-year-tp"
+      "happy-new-year-tp",
+      "level-2027-unlocked-tp"
      ]
     },
     {
@@ -798,7 +808,10 @@
       "cozy-squatch-tp",
       "tn-winter-tp",
       "krampus-pf",
-      "wendigo-roast-tp"
+      "wendigo-roast-tp",
+      "yeti-winter-tp",
+      "yeti-winter-night-tp",
+      "coffee-and-cryptids-tp"
      ]
     },
     {

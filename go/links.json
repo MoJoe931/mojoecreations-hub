@@ -1,6 +1,6 @@
 {
   "_about": "Tracked redirect slugs for https://mojoecreations.com/go/<slug>?src=<platform>. Only URLs on allowed_hosts are ever used. Add new slugs here; no other file needs changing.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "allowed_hosts": [
     "teepublic.com",
     "shop.mojoecreations.com",
@@ -1442,6 +1442,192 @@
     "level-2027-unlocked-teepublic": {
       "url": "https://www.teepublic.com/t-shirt/104576477-level-2027-unlocked-funny-gamer-shirt",
       "store": "TeePublic"
+    },
+    "scenic-detour-teepublic": {
+      "item": "Scenic Detour: Stopping for Tacos and Cows - Funny UFO Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104515920-scenic-detour-stopping-for-tacos-and-cows-funny-uf",
+      "group": "stanley-1226"
+    },
+    "stack-dimes-teepublic": {
+      "item": "Stack Dimes Commit Crimes - Funny Skate Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576609-stack-dimes-commit-crimes-funny-skate-shirt",
+      "group": "stanley-1226"
+    },
+    "yeti-for-winter-teepublic": {
+      "item": "Yeti for Winter: Hide and Seek Champion - Funny Cryptid Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104515977-yeti-for-winter-hide-and-seek-champion-funny-crypt",
+      "group": "stanley-1226"
+    },
+    "yeti-for-winter-night-teepublic": {
+      "item": "Yeti for Winter: Hide and Seek Champion at Night - Funny Cryptid Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516006-yeti-for-winter-hide-and-seek-champion-at-night-fu",
+      "group": "stanley-1226"
+    },
+    "trust-the-math-teepublic": {
+      "item": "Trust the Math: 1d20 Plus Chaos Equals Story - Funny Tabletop RPG Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516034-trust-the-math-1d20-plus-chaos-equals-story-funny-",
+      "group": "stanley-1226"
+    },
+    "works-on-my-machine-prod-teepublic": {
+      "item": "Works on My Machine: Deploying to Prod - Funny Programmer Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516074-works-on-my-machine-deploying-to-prod-funny-progra",
+      "group": "stanley-1226"
+    },
+    "works-on-my-machine-fire-teepublic": {
+      "item": "Works on My Machine: Laptop on Fire - Funny Programmer Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516146-works-on-my-machine-laptop-on-fire-funny-programme",
+      "group": "stanley-1226"
+    },
+    "dirty-hands-clean-money-teepublic": {
+      "item": "Dirty Hands Clean Money - Funny Mechanic Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516162-dirty-hands-clean-money-funny-mechanic-shirt",
+      "group": "stanley-1226"
+    },
+    "well-nevermind-dragon-teepublic": {
+      "item": "Well Nevermind, I Had a Whole Plan for That - Funny Dragon Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516181-well-nevermind-i-had-a-whole-plan-for-that-funny-d",
+      "group": "stanley-1226"
+    },
+    "beam-me-up-raccoon-teepublic": {
+      "item": "Beam Me Up, I'm Taking the Trash Too - Funny Raccoon Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516208-beam-me-up-im-taking-the-trash-too-funny-raccoon-s",
+      "group": "stanley-1226"
+    },
+    "coffee-first-coding-later-teepublic": {
+      "item": "Coffee First Coding Later - Funny Programmer Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516242-coffee-first-coding-later-funny-programmer-shirt",
+      "group": "stanley-1226"
+    },
+    "brain-lag-teepublic": {
+      "item": "Brain Lag: Ping 999ms Reconnecting - Funny Gamer Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516255-brain-lag-ping-999ms-reconnecting-funny-gamer-shir",
+      "group": "stanley-1226"
+    },
+    "far-side-of-the-moon-teepublic": {
+      "item": "Wish You Were Here: Far Side of the Moon - Funny Space Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576533-wish-you-were-here-far-side-of-the-moon-funny-spac",
+      "group": "stanley-1226"
+    },
+    "trust-issues-treasure-chest-teepublic": {
+      "item": "Trust Issues Started with a Treasure Chest - Funny Tabletop RPG Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516299-trust-issues-started-with-a-treasure-chest-funny-t",
+      "group": "stanley-1226"
+    },
+    "field-guide-north-american-cryptids-teepublic": {
+      "item": "Field Guide to North American Cryptids - Funny Cryptid Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516320-field-guide-to-north-american-cryptids-funny-crypt",
+      "group": "stanley-1226"
+    },
+    "stealth-mode-teepublic": {
+      "item": "Stealth Mode: Evading Random Encounters - Funny Tabletop RPG Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516354-stealth-mode-evading-random-encounters-funny-table",
+      "group": "stanley-1226"
+    },
+    "sleep-is-for-people-without-3d-printers-teepublic": {
+      "item": "Sleep Is for People Without 3D Printers - Funny 3D Printing Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516370-sleep-is-for-people-without-3d-printers-funny-3d-p",
+      "group": "stanley-1226"
+    },
+    "millennial-anti-theft-device-teepublic": {
+      "item": "Equipped with Millennial Anti-Theft Device - Funny Car Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516390-equipped-with-millennial-anti-theft-device-funny-c",
+      "group": "stanley-1226"
+    },
+    "off-to-make-more-sawdust-teepublic": {
+      "item": "Off to Make More Sawdust - Funny Woodworking Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516421-off-to-make-more-sawdust-funny-woodworking-shirt",
+      "group": "stanley-1226"
+    },
+    "social-battery-1-percent-teepublic": {
+      "item": "Social Battery 1 Percent: Do Not Disturb - Funny Introvert Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104516448-social-battery-1-percent-do-not-disturb-funny-intr",
+      "group": "stanley-1226"
+    },
+    "enough-filament-teepublic": {
+      "item": "It'll Be Enough Filament: Famous Last Words - Funny 3D Printing Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104575727-itll-be-enough-filament-famous-last-words-funny-3d",
+      "group": "stanley-1226"
+    },
+    "out-of-spell-slots-12-gauge-teepublic": {
+      "item": "Out of Spell Slots: Casting 12-Gauge - Funny Fantasy Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104575983-out-of-spell-slots-casting-12-gauge-funny-fantasy-",
+      "group": "stanley-1226"
+    },
+    "space-sloth-teepublic": {
+      "item": "Space Sloth: In No Rush to Reach Orbit - Funny Sloth Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576038-space-sloth-in-no-rush-to-reach-orbit-funny-sloth-",
+      "group": "stanley-1226"
+    },
+    "cybernetic-possum-teepublic": {
+      "item": "Cybernetic Possum: Garbage Powered - Funny Possum Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576090-cybernetic-possum-garbage-powered-funny-possum-shi",
+      "group": "stanley-1226"
+    },
+    "deep-sea-high-five-teepublic": {
+      "item": "Deep Sea High-Five: Harmony at 200 Fathoms - Funny Ocean Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576168-deep-sea-high-five-harmony-at-200-fathoms-funny-oc",
+      "group": "stanley-1226"
+    },
+    "late-night-snack-teepublic": {
+      "item": "Ancient Order of the Late-Night Snack - Funny Snack Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576209-ancient-order-of-the-late-night-snack-funny-snack-",
+      "group": "stanley-1226"
+    },
+    "bog-wizard-teepublic": {
+      "item": "Bog Wizard: Spellcasting from the Muck - Funny Frog Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576255-bog-wizard-spellcasting-from-the-muck-funny-frog-s",
+      "group": "stanley-1226"
+    },
+    "alien-abduction-tour-teepublic": {
+      "item": "Alien Abduction Tour - Funny UFO Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576294-alien-abduction-tour-funny-ufo-shirt",
+      "group": "stanley-1226"
+    },
+    "be-kind-please-rewind-teepublic": {
+      "item": "Be Kind, Please Rewind - Funny Retro VHS Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576342-be-kind-please-rewind-funny-retro-vhs-shirt",
+      "group": "stanley-1226"
+    },
+    "certified-turf-whisperer-teepublic": {
+      "item": "Certified Turf Whisperer: Lawnmower Grand Prix - Funny Lawn Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576376-certified-turf-whisperer-lawnmower-grand-prix-funn",
+      "group": "stanley-1226"
+    },
+    "coffee-and-cryptids-teepublic": {
+      "item": "Coffee and Cryptids - Funny Bigfoot Shirt",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/104576407-coffee-and-cryptids-funny-bigfoot-shirt",
+      "group": "stanley-1226"
     }
   }
 }
