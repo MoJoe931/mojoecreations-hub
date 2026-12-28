@@ -2198,6 +2198,21 @@
    "w": 630,
    "h": 630,
    "description": "A knit-look New Year sweater design with fireworks, snowflakes, pine trees, and a clock at midnight. Says HAPPY NEW YEAR. From Mojoe Creations."
+  },
+  "level-2027-unlocked-tp": {
+   "slug": "level-2027-unlocked-teepublic",
+   "name": "Level 2027 Unlocked - Funny Gamer Shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/104576477-level-2027-unlocked-funny-gamer-shirt",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/104576477_0/1798413969/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "level-2027-unlocked-teepublic",
+   "image": "/assets/products/level-2027-unlocked-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "Retro gamer New Year design: LEVEL 2027 UNLOCKED over a floppy-disk save file and game controller with fireworks, captioned NEW SAVE FILE, NO CHEAT CODES. From Mojoe Creations."
   }
  },
  "collections": [
@@ -3084,7 +3099,7 @@
   "happy-new-year-tp",
   "cozy-squatch-tp",
   "tn-winter-tp",
-  "krampus-pf",
+  "level-2027-unlocked-tp",
   "chiller-techs-tp",
   "orbital-snowplow-tp",
   "glacier-7-tp",

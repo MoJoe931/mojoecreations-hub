@@ -125,7 +125,7 @@
       var slug = (params.get("id") || params.get("slug") || slugFromPath() || "").toLowerCase();
       if (slug && Object.prototype.hasOwnProperty.call(links, slug)) {
         var entry = links[slug];
-        var dest = safeUrl(entry.url, allowed);
+        var dest = safeUrl(entry.url || entry.to, allowed);
         if (dest) {
           go(dest, { item: entry.item, store: entry.store, slug: slug,
             utm_source: utm.utm_source, utm_medium: utm.utm_medium, utm_campaign: utm.utm_campaign });
