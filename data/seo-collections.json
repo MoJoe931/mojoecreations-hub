@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "note": "SEO collection pages. Every product links through its tracked https://mojoecreations.com/go/<slug>/ link. Prices were checked live on the store page on Dec 18, 2026. Never add unlisted items or anything on /workspace/marketing/DO-NOT-POST.md.",
  "products": {
   "bell-witch-gum": {
@@ -2183,6 +2183,21 @@
    "w": 800,
    "h": 600,
    "description": "Five original winter, woodland, and cozy watercolor artworks from Mojoe Creations, ready to print: 1. Snowy Alpine Village and Peaks — Snow covers an alpine village and the peaks rising behind it. 2. Woman in a Teal Beanie and Scarf — A watercolor portrait of a woman in a teal knit beanie and matching scarf. 3. Lantern on a Windowsill — A brass lantern rests on a wooden windowsill beside a bright window. 4. Barn Owl on a Branch — A barn owl perches on a branch against a pale background. 5. Red Fox in the Ferns — A red fox stands among green ferns in a woodland. You will receive a zip folder with a 300 DPI PNG and a matching PDF for each design, plus a short print guide. These are digital downloads, not physical prints. Each print is 18 × 24 inches at 300 DPI and also prints at 12 × 16, 9 × 12, and 6 × 8. Keep the proportions locked. A warm, quiet set for cabins, living rooms, and reading corners in any season, and a nice gift for wildlife lovers and anyone who likes a cozy room. Original artwork by Mojoe D."
+  },
+  "happy-new-year-tp": {
+   "slug": "happy-new-year-knit-sweater-teepublic",
+   "name": "Happy New Year Knit Sweater T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/103679118-happy-new-year-knit-sweater",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "img_src": "https://images.teepublic.com/derived/production/designs/103679118_0/1797270330/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_0_0_470x,s_630,q_90.jpg",
+   "meta_key": "happy-new-year-knit-sweater-teepublic",
+   "image": "/assets/products/happy-new-year-tp.webp",
+   "w": 630,
+   "h": 630,
+   "description": "A knit-look New Year sweater design with fireworks, snowflakes, pine trees, and a clock at midnight. Says HAPPY NEW YEAR. From Mojoe Creations."
   }
  },
  "collections": [
@@ -3022,13 +3037,13 @@
   }
  ],
  "homepage_featured": [
-  "bundle-gum",
-  "bell-witch-gum",
-  "skunk-ape-tp",
-  "rules-lawyer-tp",
-  "trucker-pf",
-  "bigfoot-tp",
-  "haunted-amazon",
-  "ridge-walker-gum"
+  "happy-new-year-tp",
+  "cozy-squatch-tp",
+  "tn-winter-tp",
+  "krampus-pf",
+  "chiller-techs-tp",
+  "orbital-snowplow-tp",
+  "glacier-7-tp",
+  "winter-woodland-and-cozy-corners-bundle-gum"
  ]
 }

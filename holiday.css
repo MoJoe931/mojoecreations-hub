@@ -1,89 +1,81 @@
 /* ============================================================
-   Mojoe Creations — HOLIDAY / WINTER THEME v2 (seasonal, Dec 2026)
+   Mojoe Creations — NEW YEAR'S / WINTER THEME (Dec 26 – Jan 24)
    ------------------------------------------------------------
-   Bold dark evergreen/midnight holiday backdrop with clearly
-   visible white & gold snowflakes.
-   Loaded after styles.css on index.html and 404.html only.
-   To revert after the holidays: delete the
-     <link rel="stylesheet" href="holiday.css..." />
-   line from index.html, 404.html and build.py (or just delete
-   this file). Nothing in styles.css is changed.
+   Bold midnight-to-icy sapphire backdrop with silver snowflakes
+   and gold firework bursts. Distinct from the Christmas pine
+   and cranberry look.
+   Loaded after styles.css. Nothing in styles.css is changed.
    Pure CSS + inline SVG: no images, no scripts, no animation.
    ============================================================ */
 
 :root {
-  --hol-pine: #0b2820;
-  --hol-mid: #0f2d38;
-  --hol-navy: #0b1f2c;
-  --hol-snow: #f8fafc;
-  --hol-ice: #e2e8f0;
-  --hol-gold: #e2c58a;
-  --hol-gold-deep: #c9a45f;
-  --hol-cream: #fbf7ec;
-  --hol-cran: #8e2330;
-  --hol-cran-deep: #6f1a25;
+  --ny-night: #04122c;
+  --ny-deep: #072454;
+  --ny-ice: #0b3d7a;
+  --ny-snow: #f7fbff;
+  --ny-mist: #d7e6f5;
+  --ny-silver: #d9e4f2;
+  --ny-gold: #f0d48a;
+  --ny-gold-deep: #d4b15e;
+  --ny-cream: #fbf7ec;
+  --ny-sapphire: #0d4ea6;
+  --ny-sapphire-deep: #08356f;
 }
 
-html { background: var(--hol-navy); }
+html { background: var(--ny-night); }
 
-/* Deep winter pine -> midnight navy, with warm golden and
-   cranberry glows near the hero, plus two layers of snowflakes. */
 body {
-  color: var(--hol-ice);
-  background-color: var(--hol-navy);
+  color: var(--ny-mist);
+  background-color: var(--ny-night);
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cg stroke='%23ffffff' stroke-opacity='0.85' stroke-width='2' transform='translate(60 70)'%3E%3Cpath d='M0-22V22M-19-11L19 11M-19 11L19-11'/%3E%3Cpath d='M-6-15L0-9 6-15M-6 15L0 9 6 15M-17-3L-11-7-12-14M17 3L11 7 12 14M-17 3L-11 7-12 14M17-3L11-7 12-14'/%3E%3C/g%3E%3Cg stroke='%23e8cc90' stroke-opacity='0.85' stroke-width='1.8' transform='translate(225 215) rotate(15) scale(0.75)'%3E%3Cpath d='M0-22V22M-19-11L19 11M-19 11L19-11'/%3E%3Cpath d='M-6-15L0-9 6-15M-6 15L0 9 6 15M-17-3L-11-7-12-14M17 3L11 7 12 14M-17 3L-11 7-12 14M17-3L11-7 12-14'/%3E%3C/g%3E%3Cg stroke='%23ffffff' stroke-opacity='0.7' stroke-width='1.6' transform='translate(250 60) rotate(30) scale(0.45)'%3E%3Cpath d='M0-22V22M-19-11L19 11M-19 11L19-11'/%3E%3Cpath d='M-6-15L0-9 6-15M-6 15L0 9 6 15'/%3E%3C/g%3E%3Cg stroke='%23e8cc90' stroke-opacity='0.75' stroke-width='1.6' transform='translate(80 250) rotate(10) scale(0.5)'%3E%3Cpath d='M0-22V22M-19-11L19 11M-19 11L19-11'/%3E%3Cpath d='M-6-15L0-9 6-15M-6 15L0 9 6 15'/%3E%3C/g%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='0.8'%3E%3Ccircle cx='160' cy='40' r='2.6'/%3E%3Ccircle cx='150' cy='160' r='2.2'/%3E%3Ccircle cx='290' cy='150' r='2.4'/%3E%3Ccircle cx='20' cy='180' r='2'/%3E%3Ccircle cx='170' cy='290' r='2.4'/%3E%3C/g%3E%3Cg fill='%23e8cc90' fill-opacity='0.8'%3E%3Ccircle cx='40' cy='150' r='2'/%3E%3Ccircle cx='215' cy='120' r='2.2'/%3E%3Ccircle cx='300' cy='290' r='2'/%3E%3C/g%3E%3C/svg%3E"),
-    radial-gradient(ellipse 80% 28% at 50% 0%, rgba(226, 197, 138, 0.22) 0%, rgba(226, 197, 138, 0) 70%),
-    radial-gradient(ellipse 45% 22% at 8% 6%, rgba(160, 40, 55, 0.28) 0%, rgba(160, 40, 55, 0) 70%),
-    radial-gradient(ellipse 45% 22% at 92% 6%, rgba(160, 40, 55, 0.28) 0%, rgba(160, 40, 55, 0) 70%),
-    linear-gradient(180deg, #0b2820 0%, #0d2b2c 30%, #0f2d38 62%, #0b1f2c 100%);
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cg stroke='%23f4f8ff' stroke-opacity='0.9' stroke-width='2' transform='translate(58 64)'%3E%3Cpath d='M0-20V20M-17-10L17 10M-17 10L17-10'/%3E%3Cpath d='M-5-14L0-8 5-14M-5 14L0 8 5 14'/%3E%3C/g%3E%3Cg stroke='%23d7e6f5' stroke-opacity='0.75' stroke-width='1.6' transform='translate(292 292) rotate(18) scale(0.7)'%3E%3Cpath d='M0-20V20M-17-10L17 10M-17 10L17-10'/%3E%3Cpath d='M-5-14L0-8 5-14M-5 14L0 8 5 14'/%3E%3C/g%3E%3Cg stroke='%23f0d48a' stroke-opacity='0.95' stroke-width='2.2' transform='translate(250 78)'%3E%3Cpath d='M0-28V28M-28 0H28M-20-20L20 20M-20 20L20-20'/%3E%3Ccircle cx='0' cy='0' r='4' fill='%23f0d48a' stroke='none'/%3E%3C/g%3E%3Cg stroke='%237fd4ff' stroke-opacity='0.9' stroke-width='1.8' transform='translate(96 250) rotate(12) scale(0.72)'%3E%3Cpath d='M0-26V26M-26 0H26M-18-18L18 18M-18 18L18-18'/%3E%3Ccircle cx='0' cy='0' r='3.4' fill='%237fd4ff' stroke='none'/%3E%3C/g%3E%3Cg stroke='%23f0d48a' stroke-opacity='0.8' stroke-width='1.6' transform='translate(300 180) scale(0.48)'%3E%3Cpath d='M0-26V26M-26 0H26M-18-18L18 18M-18 18L18-18'/%3E%3C/g%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='0.85'%3E%3Ccircle cx='168' cy='36' r='2.4'/%3E%3Ccircle cx='28' cy='168' r='2'/%3E%3Ccircle cx='188' cy='188' r='2.2'/%3E%3Ccircle cx='330' cy='120' r='2'/%3E%3Ccircle cx='150' cy='320' r='2.3'/%3E%3C/g%3E%3Cg fill='%23f0d48a' fill-opacity='0.9'%3E%3Ccircle cx='214' cy='140' r='2.2'/%3E%3Ccircle cx='70' cy='150' r='1.8'/%3E%3Ccircle cx='250' cy='300' r='2'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(ellipse 70% 26% at 50% 0%, rgba(127, 212, 255, 0.38) 0%, rgba(127, 212, 255, 0) 72%),
+    radial-gradient(ellipse 36% 20% at 12% 8%, rgba(240, 212, 138, 0.28) 0%, rgba(240, 212, 138, 0) 70%),
+    radial-gradient(ellipse 36% 20% at 88% 8%, rgba(180, 210, 255, 0.32) 0%, rgba(180, 210, 255, 0) 70%),
+    linear-gradient(180deg, #06204a 0%, #0a3470 28%, #0b3d7a 58%, #04122c 100%);
   background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat;
-  background-size: 320px 320px, 100% 1400px, 100% 1200px, 100% 1200px, 100% 100%;
+  background-size: 360px 360px, 100% 1400px, 100% 1100px, 100% 1100px, 100% 100%;
 }
 
-/* Festive ribbon across the very top: cranberry, gold, pine-lit gold. */
+/* New Year ribbon: icy silver, champagne gold, sapphire. */
 body::before {
   content: "";
   display: block;
   height: 8px;
   background: linear-gradient(90deg,
-    #6f1a25 0%, #a12d3a 16%,
-    #c9a45f 34%, #f0dca8 50%, #c9a45f 66%,
-    #a12d3a 84%, #6f1a25 100%);
+    #08356f 0%, #1d6fd0 18%,
+    #d9e4f2 36%, #f0d48a 50%, #d9e4f2 64%,
+    #1d6fd0 82%, #08356f 100%);
 }
 
-a { color: var(--hol-gold); }
-a:hover, a:focus-visible { color: #fff4d6; }
+a { color: var(--ny-gold); }
+a:hover, a:focus-visible { color: #fff6d8; }
 
-/* Logo: transparent gear emblem sits directly on the dark backdrop
-   (no plaque box); a soft warm glow lifts the dark gear teeth. */
 .logo {
   border: 0;
   border-radius: 0;
   background: transparent;
   box-shadow: none;
   filter:
-    drop-shadow(0 0 1.5px rgba(240, 220, 168, 0.55))
-    drop-shadow(0 0 10px rgba(240, 220, 168, 0.38))
+    drop-shadow(0 0 1.5px rgba(217, 228, 242, 0.7))
+    drop-shadow(0 0 12px rgba(127, 212, 255, 0.45))
     drop-shadow(0 8px 18px rgba(0, 0, 0, 0.55));
 }
 
-/* Hero and section text: crisp snow-white on the dark backdrop. */
-.tag { color: var(--hol-snow); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45); }
-.intro { color: var(--hol-ice); }
-.byline { color: var(--hol-ice); }
-.byline a { color: var(--hol-gold) !important; }
+.tag { color: var(--ny-snow); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); }
+.intro { color: var(--ny-snow); }
+.byline { color: var(--ny-mist); }
+.byline a { color: var(--ny-gold) !important; }
 
 .hero .rule {
-  border-top-color: var(--hol-gold);
-  border-bottom-color: #a12d3a;
+  border-top-color: var(--ny-gold);
+  border-bottom-color: #7fd4ff;
 }
 
-.section-title { color: var(--hol-snow); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45); }
-.section-lede { color: #d6e0e8; }
-.more-note { color: #d6e0e8; }
+.section-title { color: var(--ny-snow); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); }
+.section-lede { color: #e4eef8; }
+.more-note { color: #e4eef8; }
 
-/* Gold/cranberry accent under each section title. */
 .section-title::after {
   content: "";
   display: block;
@@ -91,83 +83,79 @@ a:hover, a:focus-visible { color: #fff4d6; }
   height: 3px;
   margin: 0.45rem auto 0;
   border-radius: 2px;
-  background: linear-gradient(90deg, #a12d3a 0%, var(--hol-gold) 50%, #a12d3a 100%);
-  box-shadow: 0 0 10px rgba(226, 197, 138, 0.45);
+  background: linear-gradient(90deg, #7fd4ff 0%, var(--ny-gold) 50%, #7fd4ff 100%);
+  box-shadow: 0 0 10px rgba(240, 212, 138, 0.5);
 }
 
-/* Store buttons: deep holiday cranberry with a gold rim so they pop. */
 .store-btn {
   color: #fff;
-  background: linear-gradient(180deg, #9a2836 0%, var(--hol-cran) 55%, var(--hol-cran-deep) 100%);
-  border: 2px solid var(--hol-gold-deep);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  background: linear-gradient(180deg, #1560c4 0%, var(--ny-sapphire) 55%, var(--ny-sapphire-deep) 100%);
+  border: 2px solid var(--ny-gold-deep);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.16);
 }
 .store-btn:hover,
 .store-btn:focus-visible {
   color: #fff;
-  background: linear-gradient(180deg, #a8323f 0%, #9a2836 55%, #7d1f2b 100%);
-  border-color: #f0dca8;
+  background: linear-gradient(180deg, #1d6fd0 0%, #1560c4 55%, #0d4ea6 100%);
+  border-color: #f6e2a8;
 }
-.store-btn .blurb { color: #f3dfa9; }
+.store-btn .blurb { color: #f6e2a8; }
 
-/* Books and sweater cards: crisp warm cream with soft shadow. */
 .book-card {
-  background: var(--hol-cream);
-  color: #133249;
+  background: var(--ny-cream);
+  color: #10243f;
   border-color: #e6dcc4;
-  border-left-color: var(--hol-gold-deep);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38);
-}
-.book-card:hover,
-.book-card:focus-visible { color: #133249; border-color: var(--hol-gold); }
-.book-card h3 { color: #133249; }
-.book-card p { color: #3f5563; }
-.book-card .where { color: #133249; }
-
-.card {
-  background: var(--hol-cream);
-  color: #133249;
-  border: 1px solid #e6dcc4;
+  border-left-color: var(--ny-gold-deep);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
 }
+.book-card:hover,
+.book-card:focus-visible { color: #10243f; border-color: var(--ny-gold); }
+.book-card h3 { color: #10243f; }
+.book-card p { color: #31485c; }
+.book-card .where { color: #10243f; }
+
+.card {
+  background: var(--ny-cream);
+  color: #10243f;
+  border: 1px solid #e6dcc4;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
+}
 .card:hover,
-.card:focus-visible { color: #133249; border-color: var(--hol-gold); }
-.card .caption { color: #133249; }
+.card:focus-visible { color: #10243f; border-color: var(--ny-gold); }
+.card .caption { color: #10243f; }
+.card .shop-link { color: #0d4ea6; }
 
 .badge {
-  background: var(--hol-cran);
+  background: var(--ny-sapphire);
   color: #fff;
-  border: 1px solid var(--hol-gold-deep);
+  border: 1px solid var(--ny-gold-deep);
 }
 
-/* Footer: deeper midnight with gold top edge. */
 footer {
-  background: #071722;
-  color: var(--hol-snow);
-  border-top: 3px solid var(--hol-gold-deep);
+  background: #030d20;
+  color: var(--ny-snow);
+  border-top: 3px solid var(--ny-gold-deep);
 }
-footer a { color: var(--hol-gold); }
+footer a { color: var(--ny-gold); }
 footer a:hover, footer a:focus-visible { color: #fff; }
-.contact, .copy { color: #d6e0e8; }
+.contact, .copy { color: #d7e6f5; }
 
-/* SEO collections (added Dec 18, 2026) — holiday styling */
 .coll-list a, .coll-current {
-  background: rgba(10, 26, 38, 0.72); color: var(--hol-gold); border-color: var(--hol-gold);
+  background: rgba(4, 18, 44, 0.78); color: var(--ny-gold); border-color: var(--ny-gold);
 }
-.coll-list a:hover, .coll-list a:focus-visible { background: var(--hol-gold); color: #133249; }
-.crumbs, .crumbs span { color: var(--hol-ice); }
-.crumbs a { color: var(--hol-gold); }
-.faq .section-title { color: var(--hol-snow); }
+.coll-list a:hover, .coll-list a:focus-visible { background: var(--ny-gold); color: #10243f; }
+.crumbs, .crumbs span { color: var(--ny-mist); }
+.crumbs a { color: var(--ny-gold); }
+.faq .section-title { color: var(--ny-snow); }
 
-/* Book store buttons: cranberry pills with gold edge, matching the store buttons. */
 .book-buy {
-  background: linear-gradient(180deg, #9a2836 0%, var(--hol-cran) 55%, var(--hol-cran-deep) 100%);
-  border-color: var(--hol-gold);
-  color: #fff6e3;
+  background: linear-gradient(180deg, #1560c4 0%, var(--ny-sapphire) 55%, var(--ny-sapphire-deep) 100%);
+  border-color: var(--ny-gold);
+  color: #fff8e6;
 }
 .book-buy:hover,
 .book-buy:focus-visible {
-  background: var(--hol-gold);
-  color: #133249;
-  border-color: var(--hol-gold);
+  background: var(--ny-gold);
+  color: #10243f;
+  border-color: var(--ny-gold);
 }

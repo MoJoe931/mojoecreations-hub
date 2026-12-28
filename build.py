@@ -226,8 +226,8 @@ def build_index(stores, sweaters, seo=None) -> str:
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=5" />
   <link rel="stylesheet" href="collections.css?v=4" />
-  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="holiday.css?v=4" />
+  <!-- Seasonal theme: New Year's / Winter override. Swap holiday.css for the next season. -->
+  <link rel="stylesheet" href="holiday.css?v=5" />
   <link rel="stylesheet" href="free.css?v=1" />
 
   <script type="application/ld+json">
@@ -243,7 +243,7 @@ def build_index(stores, sweaters, seo=None) -> str:
     <div class="wrap">
       <img class="logo" src="assets/logo.webp?v=3" width="763" height="630" alt="Mojoe Creations" />
       <h1 class="tag sr-only">Funny Trucker, Cryptid &amp; Gamer Shirts by Mojoe Creations</h1>
-      <p class="intro">Art and designs from a Tennessee truck driver. Cryptid and paranormal tees, retro gaming humor, Tennessee field guides, and ugly Christmas sweaters — all in one place.</p>
+      <p class="intro">Art and designs from a Tennessee truck driver. Cryptid and paranormal tees, retro gaming humor, Tennessee field guides, and winter and New Year's shirts — all in one place.</p>
       <p class="byline">Made by <strong>Mojoe D</strong></p>
       <hr class="rule" />
 {hero_collections}    </div>
@@ -277,19 +277,6 @@ def build_index(stores, sweaters, seo=None) -> str:
 {guides_section}
 {featured_section}
 
-    <section id="christmas" aria-labelledby="xmas-title">
-      <div class="wrap-wide">
-        <div class="xmas-head">
-          <span class="badge">Christmas 2026</span>
-          <h2 class="section-title" id="xmas-title">Ugly Christmas sweaters</h2>
-          <p class="section-lede">Live on TeePublic now. Tap a design to shop it.</p>
-        </div>
-        <div class="grid">
-{chr(10).join(cards)}
-        </div>
-{more}
-      </div>
-    </section>
   </main>
 
   <footer>
@@ -322,8 +309,8 @@ def build_404() -> str:
   <title>Page not found | Mojoe Creations</title>
   <meta name="robots" content="noindex" />
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=4" />
+  <!-- Seasonal theme: New Year's / Winter override. Swap holiday.css for the next season. -->
+  <link rel="stylesheet" href="/holiday.css?v=5" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <script>
     (function () {{
@@ -565,8 +552,8 @@ def featured_html(seo: dict) -> str:
     cards = "\n".join(product_card(pid, seo) for pid in seo["homepage_featured"])
     return f"""    <section id="featured" aria-labelledby="featured-title">
       <div class="wrap-wide">
-        <h2 class="section-title" id="featured-title">Featured designs and prints</h2>
-        <p class="section-lede">Popular picks across cryptid, gamer, and trucker shirts, Tennessee folklore, and printable wall art.</p>
+        <h2 class="section-title" id="featured-title">New Year's and winter picks</h2>
+        <p class="section-lede">New Year's and winter picks: cozy cryptid sweaters, snowy Tennessee designs, and cold-weather shirts live in the shops now.</p>
         <div class="grid seo-grid">
 {cards}
         </div>
@@ -766,8 +753,8 @@ def build_collection(c: dict, seo: dict, stores: dict) -> str:
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
   <link rel="stylesheet" href="/collections.css?v=5" />
-  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=4" />
+  <!-- Seasonal theme: New Year's / Winter override. Swap holiday.css for the next season. -->
+  <link rel="stylesheet" href="/holiday.css?v=5" />
   <link rel="stylesheet" href="/free.css?v=3" />
 
   <script type="application/ld+json">
@@ -1160,8 +1147,8 @@ def build_free(stores: dict, seo: dict | None) -> str:
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css?v=5" />
   <link rel="stylesheet" href="/collections.css?v=5" />
-  <!-- Holiday theme: remove this line after the holidays to restore the plain look -->
-  <link rel="stylesheet" href="/holiday.css?v=4" />
+  <!-- Seasonal theme: New Year's / Winter override. Swap holiday.css for the next season. -->
+  <link rel="stylesheet" href="/holiday.css?v=5" />
   <link rel="stylesheet" href="/free.css?v=2" />
 
   <script type="application/ld+json">
