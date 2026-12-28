@@ -30,7 +30,7 @@ DESCRIPTION = (
     "Funny trucker, cryptid and Tennessee folklore tees, gamer and tabletop RPG shirts, "
     "shop and welding humor, printable wall art, and books by Mojoe D."
 )
-TODAY = "2026-12-27"
+TODAY = "2026-12-28"
 STATIC_PAGES = [
     # (file, canonical path, description or None to leave as is)
     ("privacy.html", "/privacy.html", "Privacy policy for the Mojoe Creations website and Zoe, a private home assistant app run by Mojoe D."),

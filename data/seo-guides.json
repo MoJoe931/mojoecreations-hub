@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-28",
  "note": "SEO guide and showcase pages (added Dec 22, 2026). Store links use tracked /go/<slug>/ links. Never use a legal name, never call anything a bestseller or imply sales. Only list items that are live.",
  "products": {
   "winter-guide-gum": {
@@ -46,10 +46,15 @@
    "nav": "Guides",
    "priority": "0.7",
    "title": "Free Tennessee & Winter Trucker Guides | Mojoe Creations",
-   "description": "Free guides by Mojoe D: a haunted Tennessee road trip, winter trucker cab prep, Bigfoot and trucker tees, Android road apps, and a Valentine's gift guide.",
+   "description": "Free guides by Mojoe D: a New Year 2027 winter guide, a haunted Tennessee road trip, winter trucker cab prep, Bigfoot tees, and a Valentine's gift guide.",
    "h1": "Free Guides from Mojoe Creations",
    "intro": "Plain-English guides written around the books, shirts, and apps that Mojoe D makes as a working Tennessee truck driver. Read them for free, then follow the links to the books, free printables, and designs they mention.",
    "cards": [
+    {
+     "href": "/new-year-2027-winter-guide/",
+     "title": "New Year 2027 Winter Guide",
+     "text": "Winter and New Year picks for January and February: a Happy New Year tee, cozy cryptid and Tennessee winter shirts, printable winter wall art, and free winter trucker printables."
+    },
     {
      "href": "/tennessee-haunted-cryptid-road-trip/",
      "title": "Haunted & Cryptid Tennessee Road Trip",
@@ -88,6 +93,10 @@
     [
      "/free/winter-trucker-logs",
      "Free Winter Trucker log pages & checklist"
+    ],
+    [
+     "/new-year-2027-winter-guide/",
+     "New Year 2027 winter guide"
     ]
    ]
   },
@@ -392,6 +401,10 @@
     [
      "/free/winter-trucker-logs",
      "Free Winter Trucker log pages & checklist"
+    ],
+    [
+     "/new-year-2027-winter-guide/",
+     "New Year 2027 winter guide"
     ]
    ],
    "faq": [
@@ -503,6 +516,10 @@
     [
      "/valentines-day-gift-guide/",
      "Valentine's Day gift guide 2027"
+    ],
+    [
+     "/new-year-2027-winter-guide/",
+     "New Year 2027 winter guide"
     ]
    ],
    "faq": [
@@ -748,6 +765,135 @@
     [
      "/free/cryptid-field-notes",
      "Free Cryptid Field Notes printable"
+    ],
+    [
+     "/new-year-2027-winter-guide/",
+     "New Year 2027 winter guide"
+    ]
+   ]
+  },
+  {
+   "slug": "new-year-2027-winter-guide",
+   "type": "collection",
+   "nav": "New Year 2027 Winter Guide",
+   "priority": "0.8",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "title": "New Year 2027 Guide: Winter Shirts & Cozy Wall Art",
+   "description": "Ring in 2027 with winter shirts, a Happy New Year tee, cozy cryptid and Tennessee designs, printable winter wall art, and free winter trucker printables.",
+   "h1": "New Year 2027 Guide: Winter Shirts, Cozy Cryptids & Printable Wall Art",
+   "intro": "The holidays are over, but winter is just getting started. This guide gathers the winter and New Year designs from Mojoe Creations that still make sense in January and February: a Happy New Year knit-look tee, cozy Bigfoot and Tennessee winter shirts, cold-weather space and trades jokes, and printable watercolor wall art for a fresh start. Every design is original artwork by Mojoe D, a Tennessee truck driver, and each card links to the store that prints or delivers it.",
+   "sections": [
+    {
+     "h2": "Happy New Year shirts for the countdown",
+     "text": "A knit-look Happy New Year design with fireworks, snowflakes, pine trees, and a clock at midnight, for New Year's Eve parties, watch parties at home, or a funny first-day-of-the-year photo.",
+     "products": [
+      "happy-new-year-tp"
+     ]
+    },
+    {
+     "h2": "Cozy winter cryptid and Tennessee shirts",
+     "text": "Winter shirts for people who like their cold weather with a little folklore: a cozy Bigfoot in winter, snowy Smoky Mountains scenery, and Krampus, the Alpine winter folklore figure.",
+     "products": [
+      "cozy-squatch-tp",
+      "tn-winter-tp",
+      "krampus-pf",
+      "wendigo-roast-tp"
+     ]
+    },
+    {
+     "h2": "Cold-weather jokes for gamers, trades, and space fans",
+     "text": "Winter humor that works past the holidays: frost giant chiller techs, an orbital snowplow clearing the ecliptic, a cryo-botany research station, and a long rest for anyone who wants to hibernate until spring.",
+     "products": [
+      "chiller-techs-tp",
+      "orbital-snowplow-tp",
+      "glacier-7-tp",
+      "long-rest-tp",
+      "patch-notes-tp"
+     ]
+    },
+    {
+     "h2": "Printable winter wall art for a fresh start",
+     "text": "The Winter, Woodland and Cozy Corners bundle is five printable watercolor prints, an instant download you can print at home or at a print shop and frame. Tennessee back-road and folklore posters also suit a January refresh of a living room or office.",
+     "products": [
+      "winter-woodland-and-cozy-corners-bundle-gum",
+      "landscape-watercolors-bundle-gum",
+      "fog-gum",
+      "ridge-walker-gum",
+      "bundle-gum"
+     ]
+    },
+    {
+     "h2": "Winter on the road: truckers and road trips",
+     "text": "January and February bring the hardest winter driving. Truckers can read the free winter cab prep guide, download the free Winter Trucker log pages and packing checklist, or pick up the 93-page Winter Trucker Survival and Cab Readiness Guide.",
+     "products": [
+      "winter-guide-gum",
+      "winter-checklist",
+      "sleeper-tp",
+      "trucker-tp"
+     ]
+    }
+   ],
+   "prose": [
+    {
+     "h2": "New Year goals that fit a Tennessee winter",
+     "html": "<ul><li><strong>Plan a spring road trip now.</strong> Winter is a good time to map a route. The free <a href=\"/tennessee-haunted-cryptid-road-trip/\">haunted and cryptid Tennessee road trip guide</a> runs from Memphis to the Smokies.</li><li><strong>Keep a journal.</strong> Print the free <a href=\"/free/haunted-tennessee-field-notes\">Haunted Tennessee Field Notes</a> or <a href=\"/free/cryptid-field-notes\">Cryptid Field Notes</a> and log winter hikes and strange sightings.</li><li><strong>Refresh one wall.</strong> Swap holiday decor for printable winter or Tennessee art, printed and framed at home.</li><li><strong>Get the cab ready.</strong> Drivers can use the free <a href=\"/free/winter-trucker-logs\">Winter Trucker log pages and checklist</a> for a monthly winter cab check.</li><li><strong>Look ahead to February.</strong> The <a href=\"/valentines-day-gift-guide/\">Valentine's Day 2027 gift guide</a> has funny shirt and art ideas for February 14.</li></ul>"
+    }
+   ],
+   "faq": [
+    [
+     "When is New Year's Day 2027?",
+     "New Year's Day 2027 is Friday, January 1, 2027."
+    ],
+    [
+     "What should I wear for a New Year's Eve party?",
+     "Anything festive works. The Happy New Year Knit Sweater T-shirt has a knit-look design with fireworks, snowflakes, pine trees, and a clock at midnight."
+    ],
+    [
+     "Are the winter wall art prints instant downloads?",
+     "Yes. The printable watercolor bundles and Tennessee printable posters are digital downloads after checkout, so you can print and frame them yourself."
+    ],
+    [
+     "Is there anything free for truckers this winter?",
+     "Yes. The Winter Trucker log pages and the one-page Winter Cab Packing Checklist are free printables, and the winter trucker cab prep guide is free to read."
+    ],
+    [
+     "Who makes these designs?",
+     "Every design is original artwork by Mojoe D of Mojoe Creations, a Tennessee truck driver who draws cryptids, folklore, gaming humor, and road jokes."
+    ]
+   ],
+   "related": [
+    [
+     "/winter-trucker-cab-prep/",
+     "Winter trucker cab prep guide"
+    ],
+    [
+     "/free/winter-trucker-logs",
+     "Free Winter Trucker log pages & checklist"
+    ],
+    [
+     "/cryptid-shirts/",
+     "Cryptid shirts"
+    ],
+    [
+     "/tennessee-folklore/",
+     "Tennessee folklore gifts"
+    ],
+    [
+     "/printable-wall-art/",
+     "Printable wall art"
+    ],
+    [
+     "/scifi-space-shirts/",
+     "Sci-fi & space shirts"
+    ],
+    [
+     "/valentines-day-gift-guide/",
+     "Valentine's Day gift guide 2027"
+    ],
+    [
+     "/guides/",
+     "All free guides"
     ]
    ]
   }
