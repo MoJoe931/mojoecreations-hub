@@ -1,0 +1,1350 @@
+{
+ "_about": "Social preview (og:/twitter:) data for /go/<slug>/ redirect pages, written into static HTML by go/sync_pages.py. Added Dec 29, 2026 so Bluesky and other link previews show the product name and picture. Pages stay noindex, nofollow.",
+ "pages": {
+  "home": {
+   "title": "Mojoe Creations",
+   "description": "Funny shirts, cryptid and Tennessee designs, printable wall art, books and free printables by Mojoe D, a working Tennessee truck driver.",
+   "image": "/assets/og-image.jpg"
+  },
+  "store-teepublic": {
+   "title": "Mojoe Creations shirt designs",
+   "description": "Funny cryptid, gamer, tabletop RPG, sci-fi, trucker and blue-collar shirt designs by Mojoe Creations.",
+   "image": "/assets/og-image.jpg"
+  },
+  "store-printify": {
+   "title": "Mojoe Creations merch shop",
+   "description": "Shirts, hoodies, mugs, posters and accessories with original Mojoe Creations designs.",
+   "image": "/assets/og-image.jpg"
+  },
+  "store-shop": {
+   "title": "Mojoe Creations merch shop",
+   "description": "Shirts, hoodies, mugs, posters and accessories with original Mojoe Creations designs.",
+   "image": "/assets/og-image.jpg"
+  },
+  "store-printful": {
+   "title": "Mojoe Creations print shop",
+   "description": "Original Mojoe Creations shirts, sweaters and gifts.",
+   "image": "/assets/og-image.jpg"
+  },
+  "store-gumroad": {
+   "title": "Mojoe Creations printable downloads",
+   "description": "Printable wall art, posters, journals and guides by Mojoe D of Mojoe Creations.",
+   "image": "/assets/og-image.jpg"
+  },
+  "store-payhip": {
+   "title": "Mojoe Creations digital downloads",
+   "description": "Printable wall art, journals and Tennessee guides by Mojoe D of Mojoe Creations.",
+   "image": "/assets/og-image.jpg"
+  },
+  "store-amazon": {
+   "title": "Haunted Tennessee paperback",
+   "description": "Haunted Tennessee by Mojoe D: ghost stories, legends and cryptid lore from across Tennessee.",
+   "image": "/assets/products/haunted-amazon.webp"
+  },
+  "store-google-play": {
+   "title": "Haunted Tennessee ebook",
+   "description": "Haunted Tennessee by Mojoe D: ghost stories, legends and cryptid lore from across Tennessee.",
+   "image": "/assets/products/haunted-gplay-og.webp"
+  },
+  "store-apple-books": {
+   "title": "Haunted Tennessee ebook",
+   "description": "Haunted Tennessee by Mojoe D: ghost stories, legends and cryptid lore from across Tennessee.",
+   "image": "/assets/products/haunted-amazon.webp"
+  },
+  "store-lulu": {
+   "title": "Mojoe D books",
+   "description": "Books by Mojoe D, including Tennessee guides from Mojoe Creations.",
+   "image": "/assets/og-image.jpg"
+  },
+  "ridge-walker": {
+   "title": "Ridge Walker printable poster",
+   "description": "A vintage-style travel poster of a large, furred ridge walker standing among the pines at dusk, looking out over layered Tennessee mountains and a valley full of fog.",
+   "image": "/assets/products/ridge-walker-gum.webp"
+  },
+  "ridge-walker-gumroad": {
+   "title": "Ridge Walker printable poster",
+   "description": "A vintage-style travel poster of a large, furred ridge walker standing among the pines at dusk, looking out over layered Tennessee mountains and a valley full of fog.",
+   "image": "/assets/products/ridge-walker-gum.webp"
+  },
+  "ridge-walker-printify": {
+   "title": "Ridge Walker physical matte poster",
+   "description": "A vintage-style travel poster of a large, furred ridge walker standing among the pines at dusk, looking over layered Tennessee mountains and a valley full of fog.",
+   "image": "/assets/products/ridge-walker-poster-printify.webp"
+  },
+  "ridge-walker-teepublic": {
+   "title": "Ridge Walker Tennessee poster",
+   "description": "A vintage-style travel poster of a large, furred ridge walker standing among the pines at dusk, looking over layered Tennessee mountains and a valley full of fog.",
+   "image": "/assets/products/ridge-walker-poster-tp.webp"
+  },
+  "ridge-walker-shirt-teepublic": {
+   "title": "Ridge Walker T-shirt",
+   "description": "A vintage-style travel poster of a large, furred ridge walker standing among the pines at dusk, looking out over layered Tennessee mountains and a valley full of fog.",
+   "image": "/assets/products/ridge-walker-shirt.webp"
+  },
+  "bell-witch": {
+   "title": "The Bell Witch printable poster",
+   "description": "A moonlit vintage poster of the Bell Witch legend: a log house with warm windows, a limestone cave in the hillside, a split-rail fence, and a pale figure in the mist.",
+   "image": "/assets/products/bell-witch-gum.webp"
+  },
+  "bell-witch-gumroad": {
+   "title": "The Bell Witch printable poster",
+   "description": "A moonlit vintage poster of the Bell Witch legend: a log house with warm windows, a limestone cave in the hillside, a split-rail fence, and a pale figure in the mist.",
+   "image": "/assets/products/bell-witch-gum.webp"
+  },
+  "bell-witch-printify": {
+   "title": "The Bell Witch physical matte poster",
+   "description": "A moonlit vintage-style poster of the Bell Witch legend: a log house with warm windows, a limestone cave in the hillside, a split-rail fence, and a pale figure in the mist.",
+   "image": "/assets/products/bell-witch-poster-printify.webp"
+  },
+  "bell-witch-shirt-teepublic": {
+   "title": "The Bell Witch T-shirt",
+   "description": "A moonlit vintage poster of the Bell Witch legend: a log house with warm windows, a limestone cave in the hillside, a split-rail fence, and a pale figure in the mist.",
+   "image": "/assets/products/bell-witch-shirt.webp"
+  },
+  "chapel-hill-lights": {
+   "title": "The Chapel Hill Lights printable poster",
+   "description": "A starry vintage poster of one of Middle Tennessee's best-known local legends: a warm lantern-like light hovering over the old railroad in Chapel Hill, Marshall County.",
+   "image": "/assets/products/chapel-hill-gum.webp"
+  },
+  "chapel-hill-lights-gumroad": {
+   "title": "The Chapel Hill Lights printable poster",
+   "description": "A starry vintage poster of one of Middle Tennessee's best-known local legends: a warm lantern-like light hovering over the old railroad in Chapel Hill, Marshall County.",
+   "image": "/assets/products/chapel-hill-gum.webp"
+  },
+  "chapel-hill-lights-printify": {
+   "title": "The Chapel Hill Lights physical matte poster",
+   "description": "A starry vintage-style poster of one of Middle Tennessee's best-known local legends: a warm lantern-like light hovering over the old railroad in Chapel Hill, Marshall County.",
+   "image": "/assets/products/chapel-hill-poster-printify.webp"
+  },
+  "back-roads": {
+   "title": "Tennessee Back Roads printable poster",
+   "description": "A warm vintage travel poster of a winding Tennessee two-lane at golden hour: a rust-red barn, a white country church in the hills, oak trees, and long late-day shadows.",
+   "image": "/assets/products/back-roads-gum.webp"
+  },
+  "back-roads-gumroad": {
+   "title": "Tennessee Back Roads printable poster",
+   "description": "A warm vintage travel poster of a winding Tennessee two-lane at golden hour: a rust-red barn, a white country church in the hills, oak trees, and long late-day shadows.",
+   "image": "/assets/products/back-roads-gum.webp"
+  },
+  "back-roads-printify": {
+   "title": "Tennessee Back Roads physical matte poster",
+   "description": "A warm vintage-style travel poster of a winding Tennessee two-lane at golden hour: a rust-red barn, a white country church in the hills, oak trees, and long late-day shadows.",
+   "image": "/assets/products/back-roads-printify.webp"
+  },
+  "fog-two-lane": {
+   "title": "Fog on the Two-Lane printable poster",
+   "description": "A moody vintage travel poster of a Tennessee two-lane curving into blue fog at twilight. Kudzu crowds the shoulders, a red barn sits in the mist, and something tall and still is waiting at the bend.",
+   "image": "/assets/products/fog-gum.webp"
+  },
+  "fog-two-lane-gumroad": {
+   "title": "Fog on the Two-Lane printable poster",
+   "description": "A moody vintage travel poster of a Tennessee two-lane curving into blue fog at twilight. Kudzu crowds the shoulders, a red barn sits in the mist, and something tall and still is waiting at the bend.",
+   "image": "/assets/products/fog-gum.webp"
+  },
+  "fog-two-lane-printify": {
+   "title": "Fog on the Two-Lane physical matte poster",
+   "description": "A moody vintage travel poster of a Tennessee two-lane curving into blue fog at twilight, with kudzu on the shoulders, a red barn in the mist, and something tall waiting at the bend.",
+   "image": "/assets/products/fog-poster-printify.webp"
+  },
+  "field-prints-bundle": {
+   "title": "Tennessee Field Prints - 5 Vintage Digital Posters",
+   "description": "Five original 18 × 24 inch vintage travel posters from Mojoe Creations, ready to print: 1. Ridge Walker — a Tennessee cryptid on a mountain ridge at dusk 2.",
+   "image": "/assets/products/bundle-gum.webp"
+  },
+  "cryptid-journal": {
+   "title": "Cryptid Country Sighting Journal",
+   "description": "Up in the Tennessee hills and all along the Appalachian chain, people have passed down stories of things glimpsed at the edge of the lamplight: a tall shape on a ridge at dusk, a scream rolling out…",
+   "image": "/assets/products/cryptid-journal-og.webp"
+  },
+  "cryptid-journal-payhip": {
+   "title": "Cryptid Country Sighting Journal",
+   "description": "Up in the Tennessee hills and all along the Appalachian chain, people have passed down stories of things glimpsed at the edge of the lamplight: a tall shape on a ridge at dusk, a scream rolling out…",
+   "image": "/assets/products/cryptid-journal-og.webp"
+  },
+  "cryptid-journal-gumroad": {
+   "title": "Cryptid Country Sighting Journal",
+   "description": "Up in the Tennessee hills and all along the Appalachian chain, people have passed down stories of things glimpsed at the edge of the lamplight: a tall shape on a ridge at dusk, a scream rolling out…",
+   "image": "/assets/products/cryptid-journal-og.webp"
+  },
+  "adopt-a-mimic": {
+   "title": "Adopt a Mimic",
+   "description": "A cute treasure-chest monster sitting on a cozy braided rug, ready for adoption and home security duty. Adopt a Mimic: house-trained, eats burglars.",
+   "image": "/assets/products/mimic-pf.webp"
+  },
+  "adopt-a-mimic-printify": {
+   "title": "Adopt a Mimic",
+   "description": "A cute treasure-chest monster sitting on a cozy braided rug, ready for adoption and home security duty. Adopt a Mimic: house-trained, eats burglars.",
+   "image": "/assets/products/mimic-pf.webp"
+  },
+  "adopt-a-mimic-teepublic": {
+   "title": "Adopt a Mimic",
+   "description": "A cute treasure-chest monster sitting on a cozy braided rug, ready for adoption and home security duty. Adopt a Mimic: house-trained, eats burglars.",
+   "image": "/assets/products/mimic-pf.webp"
+  },
+  "adopt-a-mimic-printful": {
+   "title": "Adopt a Mimic RPG Tee",
+   "description": "A cute treasure-chest monster sitting on a cozy braided rug, ready for adoption and home security duty. Adopt a Mimic: house-trained, eats burglars.",
+   "image": "/assets/products/mimic-pf.webp"
+  },
+  "light-up-the-dark": {
+   "title": "Light Up the Dark goblin shirt",
+   "description": "A grinning goblin charges through a foggy forest with a burning torch, lighting the path as he goes. Funny fantasy shirt for anyone who brings their own fire to a dark trail.",
+   "image": "/assets/products/light-up-dark-tp.webp"
+  },
+  "light-up-the-dark-teepublic": {
+   "title": "Light Up the Dark goblin shirt",
+   "description": "A grinning goblin charges through a foggy forest with a burning torch, lighting the path as he goes. Funny fantasy shirt for anyone who brings their own fire to a dark trail.",
+   "image": "/assets/products/light-up-dark-tp.webp"
+  },
+  "light-up-the-dark-printify": {
+   "title": "Light Up the Dark goblin shirt",
+   "description": "A grinning goblin charges through a foggy forest with a burning torch, lighting the path as he goes. Funny fantasy shirt for anyone who brings their own fire to a dark trail.",
+   "image": "/assets/products/light-up-dark-tp.webp"
+  },
+  "adapt-to-change": {
+   "title": "Intelligence Is the Ability to Adapt to Change",
+   "description": "A leetspeak typography quote about intelligence and adapting to change.",
+   "image": "/assets/products/adapt-to-change-tp.webp"
+  },
+  "adapt-to-change-teepublic": {
+   "title": "Intelligence Is the Ability to Adapt to Change",
+   "description": "A leetspeak typography quote about intelligence and adapting to change.",
+   "image": "/assets/products/adapt-to-change-tp.webp"
+  },
+  "give-yourself-time": {
+   "title": "Give Yourself Time",
+   "description": "A minimal caterpillar and butterfly reminder that growth takes patience.",
+   "image": "/assets/products/give-yourself-time-tp.webp"
+  },
+  "give-yourself-time-teepublic": {
+   "title": "Give Yourself Time",
+   "description": "A minimal caterpillar and butterfly reminder that growth takes patience.",
+   "image": "/assets/products/give-yourself-time-tp.webp"
+  },
+  "chaotic-stupid": {
+   "title": "Chaotic Stupid Alignment",
+   "description": "Not chaotic good. Not chaotic evil. Just chaotic stupid, and honest about it. Funny tabletop shirt for the player who always opens the cursed chest.",
+   "image": "/assets/products/chaotic-stupid-tp.webp"
+  },
+  "chaotic-stupid-teepublic": {
+   "title": "Chaotic Stupid Alignment",
+   "description": "Not chaotic good. Not chaotic evil. Just chaotic stupid, and honest about it. Funny tabletop shirt for the player who always opens the cursed chest.",
+   "image": "/assets/products/chaotic-stupid-tp.webp"
+  },
+  "skunk-ape": {
+   "title": "Florida Skunk Ape Everglades Field Unit",
+   "description": "A vintage travel-poster look at the Florida skunk ape standing in moonlit Everglades water, marked as an Everglades Field Unit. See it. Don't feed it.",
+   "image": "/assets/products/skunk-ape-tp.webp"
+  },
+  "skunk-ape-teepublic": {
+   "title": "Florida Skunk Ape Everglades Field Unit",
+   "description": "A vintage travel-poster look at the Florida skunk ape standing in moonlit Everglades water, marked as an Everglades Field Unit. See it. Don't feed it.",
+   "image": "/assets/products/skunk-ape-tp.webp"
+  },
+  "skunk-ape-printify": {
+   "title": "Florida Skunk Ape Everglades Field Unit",
+   "description": "A vintage travel-poster look at the Florida skunk ape standing in moonlit swamp water, marked FLORIDA SKUNK APE and EVERGLADES FIELD UNIT. Folklore art for cryptid fans, by Mojoe D.",
+   "image": "/assets/products/skunk-ape-pf.webp"
+  },
+  "skunk-ape-printful": {
+   "title": "Florida Skunk Ape Cryptid Tee",
+   "description": "A vintage travel-poster look at the Florida skunk ape standing in moonlit swamp water, marked FLORIDA SKUNK APE and EVERGLADES FIELD UNIT. Folklore art for cryptid fans, by Mojoe D.",
+   "image": "/assets/products/skunk-ape-pf.webp"
+  },
+  "im-a-trucker": {
+   "title": "I'm a Trucker We've Seen It All",
+   "description": "A vintage comic-book scene of a long-haul semi rolling down a tree-lined two-lane at dusk, with Bigfoot watching from the hill.",
+   "image": "/assets/products/trucker-tp.webp"
+  },
+  "im-a-trucker-teepublic": {
+   "title": "I'm a Trucker We've Seen It All",
+   "description": "A vintage comic-book scene of a long-haul semi rolling down a tree-lined two-lane at dusk, with Bigfoot watching from the hill.",
+   "image": "/assets/products/trucker-tp.webp"
+  },
+  "im-a-trucker-printify": {
+   "title": "I'm a Trucker We've Seen It All",
+   "description": "A vintage comic-book scene of a long-haul semi rolling down a tree-lined two-lane at dusk, with Bigfoot watching from the hill.",
+   "image": "/assets/products/trucker-pf.webp"
+  },
+  "im-a-trucker-printful": {
+   "title": "I'm a Trucker Tee",
+   "description": "A vintage comic-book scene of a long-haul semi rolling down a tree-lined two-lane at dusk, with Bigfoot watching from the hill.",
+   "image": "/assets/products/trucker-pf.webp"
+  },
+  "merry-cryptid": {
+   "title": "Merry Cryptid ugly Christmas sweater",
+   "description": "A navy ugly Christmas sweater with Bigfoot in a Santa hat strolling past pine trees and footprints. Says MERRY CRYPTID at the top and bottom. Funny cryptid holiday shirt from Mojoe Creations.",
+   "image": "/assets/products/merry-cryptid-tp.webp"
+  },
+  "merry-cryptid-teepublic": {
+   "title": "Merry Cryptid ugly Christmas sweater",
+   "description": "A navy ugly Christmas sweater with Bigfoot in a Santa hat strolling past pine trees and footprints. Says MERRY CRYPTID at the top and bottom. Funny cryptid holiday shirt from Mojoe Creations.",
+   "image": "/assets/products/merry-cryptid-tp.webp"
+  },
+  "merry-cryptid-printify": {
+   "title": "Merry Cryptid",
+   "description": "A navy ugly Christmas sweater with Bigfoot in a Santa hat strolling past pine trees and footprints. Says MERRY CRYPTID at the top and bottom. Funny cryptid holiday shirt from Mojoe Creations.",
+   "image": "/assets/products/merry-cryptid-tp.webp"
+  },
+  "haunted-tennessee": {
+   "title": "Haunted Tennessee paperback",
+   "description": "A roadside field guide to twenty real, well-known haunted places in Tennessee, from the Bell Witch of Adams and the Chapel Hill ghost light to Memphis theaters, Franklin battlefield houses, and more…",
+   "image": "/assets/products/haunted-amazon.webp"
+  },
+  "haunted-tennessee-amazon": {
+   "title": "Haunted Tennessee paperback",
+   "description": "A roadside field guide to twenty real, well-known haunted places in Tennessee, from the Bell Witch of Adams and the Chapel Hill ghost light to Memphis theaters, Franklin battlefield houses, and more…",
+   "image": "/assets/products/haunted-amazon.webp"
+  },
+  "haunted-tennessee-hardcover-amazon": {
+   "title": "Haunted Tennessee Expanded Edition hardcover",
+   "description": "Haunted Tennessee: A Field Guide, Expanded Edition, in hardcover. Famous ghosts, legends, and historic places across Tennessee, from west to east, separating documented history from folklore, with…",
+   "image": "/assets/products/haunted-hardcover.webp"
+  },
+  "haunted-tennessee-kindle": {
+   "title": "Haunted Tennessee Kindle ebook",
+   "description": "A roadside field guide to twenty real, well-known haunted places in Tennessee, from the Bell Witch of Adams and the Chapel Hill ghost light to Memphis theaters, Franklin battlefield houses, and more…",
+   "image": "/assets/products/haunted-amazon.webp"
+  },
+  "haunted-tennessee-google-play": {
+   "title": "Haunted Tennessee ebook",
+   "description": "Haunted Tennessee: A Field Guide ebook by Mojoe D. Famous ghosts, legends, and historic places across Tennessee, from west to east.",
+   "image": "/assets/products/haunted-gplay-og.webp"
+  },
+  "haunted-tennessee-apple": {
+   "title": "Haunted Tennessee ebook",
+   "description": "A roadside field guide to twenty real, well-known haunted places in Tennessee, from the Bell Witch of Adams and the Chapel Hill ghost light to Memphis theaters, Franklin battlefield houses, and more…",
+   "image": "/assets/products/haunted-amazon.webp"
+  },
+  "haunted-tennessee-lulu": {
+   "title": "Haunted Tennessee paperback",
+   "description": "A roadside field guide to twenty real, well-known haunted places in Tennessee, from the Bell Witch of Adams and the Chapel Hill ghost light to Memphis theaters, Franklin battlefield houses, and more…",
+   "image": "/assets/products/haunted-hardcover.webp"
+  },
+  "haunted-tennessee-gumroad": {
+   "title": "Haunted Tennessee: A Field Guide (printable PDF)",
+   "description": "A 46-page printable field guide to 20 real, publicly known haunted places across Tennessee, from west to east.",
+   "image": "/assets/products/haunted-gum.webp"
+  },
+  "beautiful-tennessee": {
+   "title": "Beautiful Tennessee digital guide",
+   "description": "The Expanded Edition of Beautiful Tennessee: a field guide and reflection journal to thirty-eight real, beautiful places, eighteen more than the shorter 20-place edition, arranged from west to east…",
+   "image": "/assets/products/beautiful-gum.webp"
+  },
+  "beautiful-tennessee-payhip": {
+   "title": "Beautiful Tennessee digital guide",
+   "description": "The Expanded Edition of Beautiful Tennessee: a field guide and reflection journal to thirty-eight real, beautiful places, eighteen more than the shorter 20-place edition, arranged from west to east…",
+   "image": "/assets/products/beautiful-gum.webp"
+  },
+  "beautiful-tennessee-kindle": {
+   "title": "Beautiful Tennessee Kindle ebook",
+   "description": "The Expanded Edition of Beautiful Tennessee: a field guide and reflection journal to thirty-eight real, beautiful places, eighteen more than the shorter 20-place edition, arranged from west to east…",
+   "image": "/assets/products/beautiful-gum.webp"
+  },
+  "beautiful-tennessee-google-play": {
+   "title": "Beautiful Tennessee ebook",
+   "description": "The Expanded Edition of Beautiful Tennessee: a field guide and reflection journal to thirty-eight real, beautiful places, eighteen more than the shorter 20-place edition, arranged from west to east…",
+   "image": "/assets/products/beautiful-gum.webp"
+  },
+  "beautiful-tennessee-apple": {
+   "title": "Beautiful Tennessee ebook",
+   "description": "The Expanded Edition of Beautiful Tennessee: a field guide and reflection journal to thirty-eight real, beautiful places, eighteen more than the shorter 20-place edition, arranged from west to east…",
+   "image": "/assets/products/beautiful-gum.webp"
+  },
+  "beautiful-tennessee-lulu": {
+   "title": "Beautiful Tennessee paperback",
+   "description": "The Expanded Edition of Beautiful Tennessee: a field guide and reflection journal to thirty-eight real, beautiful places, eighteen more than the shorter 20-place edition, arranged from west to east…",
+   "image": "/assets/products/beautiful-gum.webp"
+  },
+  "beautiful-tennessee-gumroad": {
+   "title": "Beautiful Tennessee Expanded Edition printable PDF",
+   "description": "The Expanded Edition of Beautiful Tennessee: a field guide and reflection journal to thirty-eight real, beautiful places, eighteen more than the shorter 20-place edition, arranged from west to east…",
+   "image": "/assets/products/beautiful-gum.webp"
+  },
+  "deep-space-cartography-printful": {
+   "title": "Deep-Space Cartography: Here Be Black Holes and Uncharted Wormholes",
+   "description": "An antique astrolabe, a compass rose, tall ships sailing toward a black hole: Deep-Space Cartography, here be black holes and uncharted wormholes.",
+   "image": "/assets/products/deep-space-cartography-tp.webp"
+  },
+  "life-patch-notes-2026-teepublic": {
+   "title": "Life Patch Notes 2026",
+   "description": "This year's personal update notes, written like a software patch: bugs remain, a few features shipped, please restart your life. Funny tech shirt for anyone still waiting on the fix.",
+   "image": "/assets/products/patch-notes-tp.webp"
+  },
+  "bell-witch-ugly-sweater-printful": {
+   "title": "Bell Witch Ugly Sweater Tee",
+   "description": "Black ugly Christmas sweater tee showing the Bell Witch in a cloak with holly, standing before a Tennessee cabin under the moon, with festive sweater-pattern borders.",
+   "image": "/assets/products/bell-witch-ugly-pf.webp"
+  },
+  "tabletop-rules-lawyer-teepublic": {
+   "title": "Tabletop Rules Lawyer I'm The Man",
+   "description": "A powdered-wig rules lawyer holds the core rulebook open on the bench, a twenty-sided die in one scale pan and a goblin in the other.",
+   "image": "/assets/products/rules-lawyer-tp.webp"
+  },
+  "galactic-hoa-dyson-sphere-printful": {
+   "title": "Galactic HOA - Dyson Sphere Violation Notice Tee",
+   "description": "A vintage-style galactic homeowners association citation for an unpermitted Dyson Sphere that's blocking sunlight to three neighboring star systems.",
+   "image": "/assets/products/galactic-hoa-tp.webp"
+  },
+  "bell-witch-coming-to-town-teepublic": {
+   "title": "The Bell Witch Is Coming to Town ugly Christmas sweater",
+   "description": "Dark green ugly Christmas sweater of a mean old woman in a cloak with holly, standing before a Tennessee cabin under the moon. Says THE BELL WITCH IS COMING TO TOWN and ADAMS TENNESSEE.",
+   "image": "/assets/products/bell-witch-coming-tp.webp"
+  },
+  "chapel-hill-lights-shirt-teepublic": {
+   "title": "The Chapel Hill Lights T-shirt",
+   "description": "A starry vintage poster of a Middle Tennessee legend: a warm lantern-like light hovering over the old railroad in Chapel Hill, Marshall County.",
+   "image": "/assets/products/chapel-hill-shirt-tp.webp"
+  },
+  "fog-two-lane-shirt-teepublic": {
+   "title": "Fog on the Two-Lane T-shirt",
+   "description": "A moody vintage travel poster of a Tennessee two-lane curving into blue fog at twilight, with kudzu on the shoulders, a red barn in the mist, and something tall waiting at the bend.",
+   "image": "/assets/products/fog-shirt-tp.webp"
+  },
+  "bigfoot-too-hard-to-hide-teepublic": {
+   "title": "Bigfoot It's Too Hard To Hide When You're This Fat",
+   "description": "Just the Bigfoot, the stump, and the wood sign: \"It's too hard to hide when you're this fat.\" The forest is gone so he sits on the shirt color itself.",
+   "image": "/assets/products/bigfoot-tp.webp"
+  },
+  "mothman-joy-to-the-world-teepublic": {
+   "title": "Mothman Joy to the World ugly Christmas sweater",
+   "description": "Burgundy ugly Christmas sweater of Mothman with glowing red eyes, a red scarf, and wide wings, like a dark Christmas angel. Says JOY TO THE WORLD and MOTHMAN CHRISTMAS.",
+   "image": "/assets/products/mothman-joy-tp.webp"
+  },
+  "krampus-and-chill-printful": {
+   "title": "Krampus and Chill: Alpine Winter Folklore Society",
+   "description": "Krampus in a cozy Nordic sweater, sipping cocoa by a crackling fire: Krampus and Chill, Alpine Winter Folklore Society.",
+   "image": "/assets/products/krampus-pf.webp"
+  },
+  "cryptid-hunter-86-teepublic": {
+   "title": "Cryptid Hunter 86",
+   "description": "A retro 8-bit forest scene of a flashlight-wielding hunter, scored like a 1986 arcade cabinet: Cryptid Hunter '86, press start to believe. A nostalgic gift for cryptid fans and retro gamers.",
+   "image": "/assets/products/cryptid-hunter-tp.webp"
+  },
+  "respect-the-local-cryptids-teepublic": {
+   "title": "Respect the Local Cryptids",
+   "description": "A field-guide reminder to treat the local legends with manners. Funny cryptid shirt for hikers, campers, and anyone who knows these woods have residents.",
+   "image": "/assets/products/respect-cryptids-tp.webp"
+  },
+  "cryptids-hide-and-seek-tour-teepublic": {
+   "title": "Cryptids Hide and Seek Tour",
+   "description": "A rolling tour poster for the creatures that never quite show up on camera. Funny cryptid shirt for road-trippers, hikers, and weekend monster hunters.",
+   "image": "/assets/products/hide-seek-tp.webp"
+  },
+  "1974-sasquatch-trail-recovery-teepublic": {
+   "title": "1974 Sasquatch Trail Recovery",
+   "description": "A vintage 1974 trail-recovery badge, ready to winch a 900-pound sasquatch out of a muddy logging creek. A funny gift for hikers, off-roaders, truck people, and weekend search teams.",
+   "image": "/assets/products/sasquatch-1974-tp.webp"
+  },
+  "sasquatch-your-step-printful": {
+   "title": "Sasquatch Your Step Ugly Sweater Tee",
+   "description": "Navy ugly Christmas sweater tee of Bigfoot mid-step, tangled in a string of Christmas lights, among pine trees. Says SASQUATCH YOUR STEP at the top and bottom. Funny cryptid holiday shirt by Mojoe D.",
+   "image": "/assets/products/sasquatch-step-pf.webp"
+  },
+  "nessie-the-season-teepublic": {
+   "title": "Nessie the Season ugly Christmas sweater",
+   "description": "Teal-navy ugly Christmas sweater of the Loch Ness Monster in a Santa hat, Christmas lights on her back, a castle on the shore. Says NESSIE THE SEASON and LOCH CHRISTMAS.",
+   "image": "/assets/products/nessie-tp.webp"
+  },
+  "michigan-dogman-teepublic": {
+   "title": "Michigan Dogman Manistee River Watch",
+   "description": "A vintage travel-poster illustration of the Michigan Dogman at the edge of a pine forest and river under a full moon. Manistee River Watch: if you hear howling, keep walking.",
+   "image": "/assets/products/dogman-tp.webp"
+  },
+  "pennsylvania-squonk-teepublic": {
+   "title": "Pennsylvania Squonk Too Shy To Be Seen",
+   "description": "The Pennsylvania Squonk, a lumpy, shy forest cryptid famous for dissolving into tears, weeps into a plaid handkerchief among the ferns. Too shy to be seen, just here for a cry.",
+   "image": "/assets/products/squonk-tp.webp"
+  },
+  "dice-jail-printful": {
+   "title": "Dice Jail: Serving Life Without Parole",
+   "description": "A sad d20 sits behind bars holding a 'Crit Fail #001' booking sign: Dice Jail, serving life without parole for consecutive natural ones.",
+   "image": "/assets/products/dice-jail-pf.webp"
+  },
+  "natural-1-pet-the-cat-printful": {
+   "title": "Natural 1 - I Just Wanted to Pet the Cat Tee",
+   "description": "A paladin in armor reaches out to pet a cat, with the words NATURAL 1 and I just wanted to pet the cat. Funny tabletop RPG tee for players and cat lovers who have definitely been there.",
+   "image": "/assets/products/natural-1-cat-pf.webp"
+  },
+  "forever-game-master-teepublic": {
+   "title": "Forever Game Master Local 20",
+   "description": "A union-style badge for Forever Game Master Local 20: unpaid world-building since 1999, hard hat and d20 included. A perfect gift for the friend who always runs the game. Original artwork by Mojoe D.",
+   "image": "/assets/products/forever-gm-tp.webp"
+  },
+  "roll-for-holly-printful": {
+   "title": "Roll for Holly Ugly Sweater Tee",
+   "description": "Navy ugly Christmas sweater tee with tabletop dice hanging like ornaments among snowflakes and trees. Says ROLL FOR HOLLY and GAMER YULE. A funny holiday shirt for game night, by Mojoe D.",
+   "image": "/assets/products/roll-holly-pf.webp"
+  },
+  "critical-hit-printful": {
+   "title": "Critical Hit Ugly Sweater Tee",
+   "description": "Forest green ugly Christmas sweater tee with a big twenty-sided die showing 20, flanked by two dragons. Says CRITICAL HIT twice. Funny holiday shirt for tabletop fans, by Mojoe D.",
+   "image": "/assets/products/critical-hit-pf.webp"
+  },
+  "game-over-printful": {
+   "title": "Game Over Ugly Sweater Tee",
+   "description": "Navy ugly Christmas sweater tee with a retro GAME OVER panel, pixel hearts, pixel skulls, and a row of trees. Says YOU HAVE DIED. Funny holiday shirt for gamers, by Mojoe D.",
+   "image": "/assets/products/game-over-pf.webp"
+  },
+  "natural-1-ugly-roll-printful": {
+   "title": "Natural 1 Ugly Sweater Tee",
+   "description": "Red ugly Christmas sweater tee with a big red twenty-sided die showing a 1, crossed swords, and holly. Says NATURAL 1 and UGLY ROLL. For anyone whose holiday luck is trash.",
+   "image": "/assets/products/natural-1-ugly-pf.webp"
+  },
+  "i-need-a-long-rest-teepublic": {
+   "title": "I Need a Long Rest",
+   "description": "A campfire, a spell book, a sleeping hero, and the official request: I Need a Long Rest. Eight hours of sleep. No ambushes.",
+   "image": "/assets/products/long-rest-tp.webp"
+  },
+  "protected-by-plot-armor-teepublic": {
+   "title": "Protected by Plot Armor",
+   "description": "A knight in a stained-glass crest, officially protected by plot armor. A funny gift for tabletop players, story fans, and the friend who somehow never dies in the campaign.",
+   "image": "/assets/products/plot-armor-tp.webp"
+  },
+  "support-your-local-cleric-teepublic": {
+   "title": "Support Your Local Cleric",
+   "description": "A healing potion with holly on it, because the party's cleric has been carrying this group all year. Tip your healer this Christmas.",
+   "image": "/assets/products/cleric-tp.webp"
+  },
+  "cryptids-dont-scare-me-teepublic": {
+   "title": "Cryptids Don't Scare Me Scratching on the Sleeper",
+   "description": "A vintage comic-book scene of a trucker sleeping peacefully in the cab while a mothman-like cryptid and a big hairy hand scratch at the window. Cryptids don't scare me.",
+   "image": "/assets/products/sleeper-tp.webp"
+  },
+  "cryptids-dont-scare-me-printify": {
+   "title": "Cryptids Don't Scare Me",
+   "description": "A vintage comic-book scene of a trucker sleeping peacefully in the cab while a mothman-like cryptid and a big hairy hand scratch at the window.",
+   "image": "/assets/products/sleeper-sh.webp"
+  },
+  "heavy-equipment-operator-printful": {
+   "title": "Heavy Equipment Operator: The Hole Was Fine Until You Helped",
+   "description": "A yellow excavator and a perfectly good hole inside a diamond-plate gear: Heavy Equipment Operator, the hole was fine until you helped.",
+   "image": "/assets/products/heavy-equip-pf.webp"
+  },
+  "driving-away-from-my-problems-teepublic": {
+   "title": "Driving Away From My Problems",
+   "description": "A minimal line art muscle car driving off into the distance.",
+   "image": "/assets/products/driving-away-tp.webp"
+  },
+  "classically-trained-teepublic": {
+   "title": "Classically Trained",
+   "description": "A distressed retro graphic of car pedals for the driver who learned on a stick shift.",
+   "image": "/assets/products/classically-tp.webp"
+  },
+  "winter-trucker-guide-gumroad": {
+   "title": "The Winter Trucker Survival & Cab Readiness Guide (PDF)",
+   "description": "A 93-page winter survival handbook for working truck drivers by Mojoe D: pre-winter rig and cab inspection, a 72-hour stranded-in-the-cab kit, cold-weather gear, staying warm safely, winter driving…",
+   "image": "/assets/products/winter-trucker-guide.webp"
+  },
+  "winter-cab-checklist-gumroad": {
+   "title": "Winter Cab Packing Checklist (Free 1-Page Printable)",
+   "description": "A free one-page printable checklist to pack a truck cab before the freeze and check it monthly all winter.",
+   "image": "/assets/products/winter-cab-checklist-preview.webp"
+  },
+  "driving-away-mug-printify": {
+   "title": "Driving Away From My Problems Color-Changing Mug",
+   "description": "A minimal line art muscle car driving off into the distance.",
+   "image": "/assets/products/driving-away-tp.webp"
+  },
+  "classically-trained-hoodie-printify": {
+   "title": "Classically Trained Manual Transmission Hoodie",
+   "description": "A distressed retro graphic of car pedals for the driver who learned on a stick shift.",
+   "image": "/assets/products/classically-tp.webp"
+  },
+  "check-engine-light-fourthwall": {
+   "title": "This Little Light of Mine Check Engine Light Tee",
+   "description": "A glowing check engine light inside a vintage tin-sign design with the words This little light of mine, I'm gonna let it shine.",
+   "image": "/assets/products/check-engine-tp.webp"
+  },
+  "sexy-mow-it-cap-printify": {
+   "title": "I'm Sexy and I Mow It Trucker Cap",
+   "description": "I'm Sexy and I Mow It mesh-back snapback trucker cap: backyard grit and a grin for every sunny lawn chore. Original design by Mojoe D.",
+   "image": "/assets/products/sexy-mow-it-cap-printify.webp"
+  },
+  "happy-hunting-stag-fourthwall": {
+   "title": "Happy Hunting Stag Winter Deer Apparel",
+   "description": "Peak rut, cold morning, big stag. A winter deer hunting design for everyone spending December in the stand instead of the mall.",
+   "image": "/assets/products/happy-hunting-stag-fw.webp"
+  },
+  "winter-hunting-campfire-fourthwall": {
+   "title": "Winter Hunting Campfire Sweater Design",
+   "description": "Cold woods, warm fire, good stories. A cozy winter hunting design for deer camp, the cabin, and everyone who'd rather be in the trees than at the mall.",
+   "image": "/assets/products/winter-hunting-campfire-fw.webp"
+  },
+  "christmas-trail-turkey-fourthwall": {
+   "title": "Christmas Trail 847 Pounds of Turkey Apparel",
+   "description": "You have died of dysentery — but first, Christmas dinner. A retro trail-game parody for gamers who survived the wagon and still overpacked the turkey.",
+   "image": "/assets/products/christmas-trail-turkey-fw.webp"
+  },
+  "michigan-dogman-poster-printify": {
+   "title": "Michigan Dogman Manistee River Watch — Vintage Cryptid Poster",
+   "description": "A vintage travel-poster illustration of the Michigan Dogman at the edge of a pine forest and river under a full moon. Manistee River Watch: if you hear howling, keep walking.",
+   "image": "/assets/products/dogman-tp.webp"
+  },
+  "bigfoot-forest-mug-fourthwall": {
+   "title": "Bigfoot Forest Scene Ceramic Mug",
+   "description": "A chubby, smiling Bigfoot sits on a stump in a sunny pine forest, holding his belly, with a wood sign at his feet: \"It's too hard to hide when you're this fat.\" Funny cryptid and camping shirt for…",
+   "image": "/assets/products/bigfoot-forest-tp.webp"
+  },
+  "measure-once-mug-fourthwall": {
+   "title": "Measure Once Cuss Twice Ceramic Mug",
+   "description": "A distressed workshop enamel sign packed with carpenter tools, a short-cut board, and the shop rule every tradesperson already knows: measure once, cuss twice.",
+   "image": "/assets/products/measure-once-tp.webp"
+  },
+  "lizard-man-poster-printify": {
+   "title": "Lizard Man of Scape Ore Swamp — Vintage Cryptid Poster",
+   "description": "A vintage travel-poster look at the Lizard Man of Scape Ore Swamp, wading through cypress and palmetto under lantern light. South Carolina folklore art with a simple warning: he was here first.",
+   "image": "/assets/products/lizard-man-tp.webp"
+  },
+  "fix-stuff-poster-printify": {
+   "title": "I Fix Stuff and I Know Things — Rolled Workshop Poster",
+   "description": "A distressed retro graphic of tools for the handy person who fixes everything.",
+   "image": "/assets/products/fix-stuff-tp.webp"
+  },
+  "gatlinburg-bear-black-shirt-teepublic": {
+   "title": "Gatlinburg Bear Christmas - Black Shirt Edition T-shirt",
+   "description": "A Smokies black bear wrapped in Christmas lights, standing tall in the snow. For Gatlinburg lovers, Smoky Mountain cabin folks, and anyone whose Christmas decor includes wildlife.",
+   "image": "/assets/products/gatlinburg-bear-tp.webp"
+  },
+  "possum-drop-black-shirt-teepublic": {
+   "title": "Annual Possum Drop Nashville - Black Shirt Edition T-shirt",
+   "description": "Forget the ball — Nashville drops a possum. A possum in a Santa hat descending over the skyline for the Annual Possum Drop. For Tennessee folks who ring in the holidays their own way.",
+   "image": "/assets/products/possum-drop-tp.webp"
+  },
+  "barn-find-mimic-teepublic": {
+   "title": "1973 Barn Find Mimic Pickup T-shirt",
+   "description": "A barn-find pickup that might also be hungry. Funny fantasy-and-garage shirt for gearheads, dungeon crawlers, and anyone who has bought a project sight unseen.",
+   "image": "/assets/products/barn-find-mimic-tp.webp"
+  },
+  "pennsylvania-squonk-printify": {
+   "title": "Pennsylvania Squonk: Too Shy To Be Seen T-shirt",
+   "description": "The Pennsylvania Squonk, a lumpy, shy forest cryptid famous for dissolving into tears, weeps into a plaid handkerchief among the ferns. Too shy to be seen, just here for a cry.",
+   "image": "/assets/products/squonk-tp.webp"
+  },
+  "dice-jail-printify": {
+   "title": "Dice Jail: Serving Life Without Parole T-shirt",
+   "description": "A sad d20 sits behind bars holding a 'Crit Fail #001' booking sign: Dice Jail, serving life without parole for consecutive natural ones.",
+   "image": "/assets/products/dice-jail-pf.webp"
+  },
+  "sasquatch-your-step-fourthwall": {
+   "title": "Sasquatch Your Step Christmas Bigfoot T-shirt",
+   "description": "Navy ugly Christmas sweater tee of Bigfoot mid-step, tangled in a string of Christmas lights, among pine trees. Says SASQUATCH YOUR STEP at the top and bottom. Funny cryptid holiday shirt by Mojoe D.",
+   "image": "/assets/products/sasquatch-step-pf.webp"
+  },
+  "bigfoot-too-hard-to-hide-fourthwall": {
+   "title": "Bigfoot It's Too Hard To Hide When You're This Fat Tee",
+   "description": "Just the Bigfoot, the stump, and the wood sign: \"It's too hard to hide when you're this fat.\" The forest is gone so he sits on the shirt color itself.",
+   "image": "/assets/products/bigfoot-tp.webp"
+  },
+  "you-cannot-fast-travel-printify": {
+   "title": "You Cannot Fast Travel When Enemies Are Nearby Tee",
+   "description": "A facepalming knight stopped in his tracks by a tiny level one crab hiding behind a rock. Every open-world gamer has been there.",
+   "image": "/assets/products/fast-travel-tp.webp"
+  },
+  "i-need-a-long-rest-printify": {
+   "title": "I Need a Long Rest Tee",
+   "description": "A campfire, a spell book, a sleeping hero, and the official request: I Need a Long Rest. Eight hours of sleep. No ambushes.",
+   "image": "/assets/products/long-rest-tp.webp"
+  },
+  "natural-1-pet-the-cat-printify": {
+   "title": "Natural 1: I Just Wanted to Pet the Cat Tee",
+   "description": "A paladin in armor reaches out to pet a cat, with the words NATURAL 1 and I just wanted to pet the cat. Funny tabletop RPG tee for players and cat lovers who have definitely been there.",
+   "image": "/assets/products/natural-1-cat-pf.webp"
+  },
+  "kelly-hopkinsville-printify": {
+   "title": "Kelly-Hopkinsville Farmhouse Watch Tee",
+   "description": "A metallic, glowing-eyed visitor hovers on a Kentucky farmhouse porch in 1955 while a shotgun flashes from the doorway.",
+   "image": "/assets/products/kelly-tp.webp"
+  },
+  "no-limit-brake-parts-printify": {
+   "title": "No Limit Brake Parts Cleaner Tee",
+   "description": "A shop-can tribute to the only solvent some of us trust: brake parts cleaner, no limit, no questions. Funny mechanic shirt for garage lifers and anyone who has cleaned a part in the parking lot.",
+   "image": "/assets/products/brake-cleaner-tp.webp"
+  },
+  "winter-trucker-guide-payhip": {
+   "title": "The Winter Trucker Survival & Cab Readiness Guide (PDF)",
+   "description": "The same 93-page winter survival handbook for working truck drivers by Mojoe D, sold as a digital PDF on Payhip.",
+   "image": "/assets/products/winter-trucker-guide.webp"
+  },
+  "side-quest-addict-teepublic": {
+   "title": "Side Quest Addict: Main Story Can Wait",
+   "description": "A snowy signpost, a backpack, and a d20 pointing anywhere but the main quest. For tabletop RPG players who have never once gone straight to the objective. Original artwork by Mojoe D.",
+   "image": "/assets/products/side-quest-tp.webp"
+  },
+  "check-engine-light-teepublic": {
+   "title": "This Little Light of Mine Check Engine Light",
+   "description": "A glowing check engine light inside a vintage tin-sign design with the words This little light of mine, I'm gonna let it shine.",
+   "image": "/assets/products/check-engine-tp.webp"
+  },
+  "tired-afraid-out-of-spell-slots-teepublic": {
+   "title": "Tired, Afraid, and Out of Spell Slots",
+   "description": "A worn-out caster at the end of a long session: tired, a little scared, and completely out of spells. Funny tabletop shirt for players and game masters who know that feeling.",
+   "image": "/assets/products/spell-slots-tp.webp"
+  },
+  "chaotic-trash-alignment-teepublic": {
+   "title": "Chaotic Trash Alignment",
+   "description": "The alignment chart nobody wants to admit they belong on: chaotic trash. Funny tabletop shirt for raccoons at heart and players who loot every barrel.",
+   "image": "/assets/products/chaotic-trash-tp.webp"
+  },
+  "please-do-not-pet-the-luggage-teepublic": {
+   "title": "Please Do Not Pet the Luggage Until It Settles",
+   "description": "A official-looking rescue badge for a sanctuary that trains hungry treasure chests and coffee mugs. Fantasy humor for dungeon crawlers who have learned the hard way not to pet the luggage.",
+   "image": "/assets/products/pet-luggage-tp.webp"
+  },
+  "potion-sellers-liability-waiver-teepublic": {
+   "title": "Potion Seller's Liability Waiver",
+   "description": "An ornate apothecary certificate warning that the seller is not liable for gills, glowing, fireballs, curses, or falling in love with a goat. No refunds. Drink at your own risk.",
+   "image": "/assets/products/potion-waiver-tp.webp"
+  },
+  "royal-wizard-capital-gains-audit-teepublic": {
+   "title": "Royal Wizard Capital Gains Audit",
+   "description": "The kingdom's wizard is under audit, and the gold from that last quest is suddenly a problem. Funny fantasy shirt for tax season, tabletop nights, and anyone whose treasure hoard needs a receipt.",
+   "image": "/assets/products/wizard-audit-tp.webp"
+  },
+  "esoteric-sacred-geometry-d20-teepublic": {
+   "title": "Esoteric Sacred Geometry D20",
+   "description": "A twenty-sided die drawn like a sacred geometry emblem, equal parts mystic and game night. Shirt for tabletop players, geometry fans, and anyone who trusts the dice a little too much.",
+   "image": "/assets/products/geometry-d20-tp.webp"
+  },
+  "emotional-support-skeletons-teepublic": {
+   "title": "Emotional Support Skeletons: They Don't Judge",
+   "description": "A tabletop-fantasy tea party where a wizard and his floral-crowned skeleton choir offer permanent emotional support and unlimited calcium. Cozy dark-humor art for dungeon masters and introverts.",
+   "image": "/assets/products/support-skeletons-tp.webp"
+  },
+  "order-of-the-unpainted-army-teepublic": {
+   "title": "Order of the Unpainted Army",
+   "description": "A proud fellowship of miniatures still in bare plastic, waiting for a rainy weekend and a steady hand. Funny hobby shirt for painters who have a backlog and a dream.",
+   "image": "/assets/products/unpainted-army-tp.webp"
+  },
+  "royal-weaponsmith-frying-pan-teepublic": {
+   "title": "Royal Weaponsmith Shop: Plus Three Fire Damage Frying Pan",
+   "description": "A grim royal weaponsmith forges a rusty cast-iron frying pan on the anvil while an adventurer shows up with a coin purse, asking for +3 fire damage. That'll be 400 gold and three weeks.",
+   "image": "/assets/products/weaponsmith-tp.webp"
+  },
+  "fantasy-artificer-more-gears-teepublic": {
+   "title": "Fantasy Artificer: If It Ain't Broke, Add More Gears",
+   "description": "A raccoon artificer with a workbench full of bad ideas and good tools. If it ain't broke, it just needs more gears.",
+   "image": "/assets/products/artificer-tp.webp"
+  },
+  "off-to-dilly-dally-teepublic": {
+   "title": "Off To Dilly Dally: Side Quests & Snacks Only",
+   "description": "A frog knight on a snail, in no hurry whatsoever. For players whose campaign pace is measured in snack breaks.",
+   "image": "/assets/products/dilly-dally-tp.webp"
+  },
+  "adopt-dont-conjure-familiars-teepublic": {
+   "title": "Adopt Don't Conjure: Retired Familiars Sanctuary",
+   "description": "A greenhouse sanctuary for winged cats, celestial owls, and horned jackalopes. Soft fantasy art with a simple adoption rule: spayed, neutered, and soul-bound.",
+   "image": "/assets/products/familiars-tp.webp"
+  },
+  "meowy-critmas-dice-teepublic": {
+   "title": "Meowy Critmas: Knocking Dice Off The Table",
+   "description": "A cat in a Santa hat, a Christmas tree, and a d20 that never stood a chance. For tabletop players whose holiday campaign has a furry final boss.",
+   "image": "/assets/products/meowy-critmas-tp.webp"
+  },
+  "festive-squad-teepublic": {
+   "title": "Festive Squad: Roll for Initiative ugly Christmas sweater",
+   "description": "Dark green ugly Christmas sweater with four adventurer silhouettes — warrior, wizard, rogue, and cleric. Says FESTIVE SQUAD and ROLL FOR INITIATIVE.",
+   "image": "/assets/products/festive-squad-tp.webp"
+  },
+  "potion-of-eggnog-teepublic": {
+   "title": "Potion of Eggnog ugly Christmas sweater",
+   "description": "Forest green ugly Christmas sweater of a fantasy potion bottle filled with eggnog, cinnamon, holly, and a wooden mug. Says POTION OF EGGNOG and DRINK RESPONSIBLY.",
+   "image": "/assets/products/eggnog-tp.webp"
+  },
+  "definitely-just-a-normal-squirrel-teepublic": {
+   "title": "Definitely Just a Normal Squirrel",
+   "description": "A red squirrel with a leather satchel full of acorns and one glowing rune acorn: definitely just a normal squirrel, pay no attention to the glowing acorn.",
+   "image": "/assets/products/normal-squirrel-tp.webp"
+  },
+  "you-cannot-fast-travel-teepublic": {
+   "title": "You Cannot Fast Travel When Enemies Are Nearby",
+   "description": "A facepalming knight stopped in his tracks by a tiny level one crab hiding behind a rock. Every open-world gamer has been there.",
+   "image": "/assets/products/fast-travel-tp.webp"
+  },
+  "rage-quit-alt-f4-teepublic": {
+   "title": "I Don't Rage Quit, I Strategically Execute Alt F4",
+   "description": "A technical diagram of a smoking keyboard with the emergency Alt and F4 keys highlighted. Gamer humor for anyone who has preserved their sanity with a tactical exit.",
+   "image": "/assets/products/alt-f4-tp.webp"
+  },
+  "sorry-im-late-save-point-teepublic": {
+   "title": "Sorry I'm Late, I Had To Get To A Save Point",
+   "description": "A dungeon knight ducks out to hit the save point, floppy disk and all, while his watch says he's already 15 minutes late for dinner. You can't just pause a 45-minute dungeon boss.",
+   "image": "/assets/products/save-point-tp.webp"
+  },
+  "locked-in-touch-grass-teepublic": {
+   "title": "Locked In: I'll Touch Grass In The Next Patch",
+   "description": "Grass.exe is missing and the skeleton at the keyboard is fine with that. For gamers who will absolutely go outside — right after this patch.",
+   "image": "/assets/products/touch-grass-tp.webp"
+  },
+  "1986-group-b-arcade-checkpoint-teepublic": {
+   "title": "1986 Group B Arcade Checkpoint",
+   "description": "A wild 1980s rally-inspired arcade checkpoint, all grit, dust, and high-score energy. Funny retro gaming and motorsport shirt for anyone who still plays like it is 1986.",
+   "image": "/assets/products/arcade-checkpoint-tp.webp"
+  },
+  "click-clack-roll-initiative-teepublic": {
+   "title": "Click Clack Roll Initiative",
+   "description": "An exploded diagram of the perfect turn: tactile switches and natural twenties. For keyboard nerds who roll initiative before they type a word.",
+   "image": "/assets/products/click-clack-tp.webp"
+  },
+  "merry-christmas-final-boss-teepublic": {
+   "title": "Merry Christmas Final Boss ugly Christmas sweater",
+   "description": "Red ugly Christmas sweater of a pixel dragon facing a tiny knight, with FINAL BOSS health bars. Says MERRY CHRISTMAS and BOSS FIGHT.",
+   "image": "/assets/products/final-boss-tp.webp"
+  },
+  "achievement-unlocked-holidays-teepublic": {
+   "title": "Achievement Unlocked: Survived the Holidays ugly Christmas sweater",
+   "description": "Navy ugly Christmas sweater with a gold trophy wrapped in a holly wreath and a red bow. Says ACHIEVEMENT UNLOCKED and SURVIVED THE HOLIDAYS. Generic gamer humor, no brand logos.",
+   "image": "/assets/products/achievement-tp.webp"
+  },
+  "still-looking-for-the-any-key-teepublic": {
+   "title": "Still Looking for the Any Key",
+   "description": "A retro beige computer and CRT screen that says Press Any Key To Continue, with a magnifying glass hunting for the missing Any key.",
+   "image": "/assets/products/any-key-tp.webp"
+  },
+  "need-all-these-keyboards-teepublic": {
+   "title": "Yes, I Really Do Need All These Keyboards",
+   "description": "Each one has different switches, and that is a complete sentence. For keyboard collectors who are out of desk and out of excuses.",
+   "image": "/assets/products/keyboards-tp.webp"
+  },
+  "survived-monday-litrpg-teepublic": {
+   "title": "Survived Monday, LitRPG Edition",
+   "description": "A slightly battered hero who made it through Monday like it was a boss fight. Funny book-and-game shirt for readers and players who treat the workweek like a campaign.",
+   "image": "/assets/products/litrpg-monday-tp.webp"
+  },
+  "welder-tarot-card-teepublic": {
+   "title": "The Welder Tarot Card",
+   "description": "A tradesman's tarot card for The Welder: sparks, hood, and a future that needs a good bead. Funny welding shirt for fabricators, shop rats, and anyone who reads the puddle better than the cards.",
+   "image": "/assets/products/welder-tarot-tp.webp"
+  },
+  "no-limit-brake-parts-cleaner-teepublic": {
+   "title": "No Limit Brake Parts Cleaner",
+   "description": "A shop-can tribute to the only solvent some of us trust: brake parts cleaner, no limit, no questions. Funny mechanic shirt for garage lifers and anyone who has cleaned a part in the parking lot.",
+   "image": "/assets/products/brake-cleaner-tp.webp"
+  },
+  "whisker-works-garage-teepublic": {
+   "title": "Whisker Works Garage: Shop Cat Supervisor",
+   "description": "A coverall-wearing tuxedo cat with a socket in his mouth sits inside a wrench horseshoe: Whisker Works Garage, Shop Cat Supervisor, purr-formance tuning.",
+   "image": "/assets/products/whisker-garage-tp.webp"
+  },
+  "measure-once-cuss-twice-teepublic": {
+   "title": "Measure Once Cuss Twice",
+   "description": "A distressed workshop enamel sign packed with carpenter tools, a short-cut board, and the shop rule every tradesperson already knows: measure once, cuss twice.",
+   "image": "/assets/products/measure-once-tp.webp"
+  },
+  "i-fix-stuff-and-i-know-things-teepublic": {
+   "title": "That's What I Do, I Fix Stuff and I Know Things",
+   "description": "A distressed retro graphic of tools for the handy person who fixes everything.",
+   "image": "/assets/products/fix-stuff-tp.webp"
+  },
+  "cnc-machinist-g28-teepublic": {
+   "title": "CNC Machinist Philosophy: There's No Place Like G28",
+   "description": "A vertical mill chews a workpiece while coolant flies, framed like a machine-shop emblem: there's no place like G28 X0 Y0 Z0.",
+   "image": "/assets/products/cnc-tp.webp"
+  },
+  "boilermaker-union-heavy-steel-teepublic": {
+   "title": "Boilermaker Union: Built For Heavy Steel",
+   "description": "Pressure tested, heat treated, built for heavy steel. For boilermakers and tradespeople who earn every weld.",
+   "image": "/assets/products/boilermaker-tp.webp"
+  },
+  "zip-tie-engineering-teepublic": {
+   "title": "High-Tensile Structural Zip-Tie Engineering",
+   "description": "A cracked engine mount held together with a serious lattice of zip ties, drawn like a technical schematic and rated for whatever, probably.",
+   "image": "/assets/products/zip-tie-tp.webp"
+  },
+  "lean-on-it-inspection-teepublic": {
+   "title": "That's Not Going Anywhere: Lean-On-It Inspection",
+   "description": "A tradesman's structural certification badge for the official double-slap test. If it survives two slaps and a lean, it is not going anywhere. Funny carpenter and handyman art.",
+   "image": "/assets/products/lean-on-it-tp.webp"
+  },
+  "project-car-jack-stands-teepublic": {
+   "title": "Project Car Status: On Jack Stands Since 2023",
+   "description": "A skeleton mechanic sits on a stack of tires, still waiting on backordered parts and a weekend without rain, while the project car rusts on jack stands.",
+   "image": "/assets/products/project-car-tp.webp"
+  },
+  "boost-therapy-turbo-teepublic": {
+   "title": "Boost Therapy: No Therapist Needed When The Turbo Spools",
+   "description": "A turbo, a boost gauge, and a treatment plan that starts at full spool. For gearheads who do their healing at highway speed.",
+   "image": "/assets/products/boost-therapy-tp.webp"
+  },
+  "abyssal-steamfitters-teepublic": {
+   "title": "Abyssal Steamfitters Local 99",
+   "description": "Deep-sea steamfitters keep the pipes tight in a place sunlight never reaches. Funny trades and sea-monster humor for pipefitters, welders, and anyone who has worked a shift in the dark.",
+   "image": "/assets/products/steamfitters-tp.webp"
+  },
+  "frost-giant-chiller-techs-teepublic": {
+   "title": "Frost Giant Chiller Techs Local 404",
+   "description": "Two techs and a frost giant pull a deep vacuum on sub-zero ammonia coils inside a glacial fortress. Union-hall energy, ice-cave setting.",
+   "image": "/assets/products/chiller-techs-tp.webp"
+  },
+  "1973-barn-find-mimic-pickup-teepublic": {
+   "title": "1973 Barn Find Mimic Pickup",
+   "description": "A barn-find pickup that might also be hungry. Funny fantasy-and-garage shirt for gearheads, dungeon crawlers, and anyone who has bought a project sight unseen.",
+   "image": "/assets/products/barn-find-mimic-tp.webp"
+  },
+  "wizards-faithful-steed-teepublic": {
+   "title": "A Wizard's Faithful Steed",
+   "description": "A patched-up, rust-spotted old car that has survived more magic than any car should. For fantasy fans who know the best ride is the one that keeps running.",
+   "image": "/assets/products/wizard-steed-tp.webp"
+  },
+  "deep-space-cartography-teepublic": {
+   "title": "Deep-Space Cartography: Here Be Black Holes",
+   "description": "An antique astrolabe, a compass rose, tall ships sailing toward a black hole: Deep-Space Cartography, here be black holes and uncharted wormholes.",
+   "image": "/assets/products/deep-space-cartography-tp.webp"
+  },
+  "galactic-hoa-dyson-sphere-teepublic": {
+   "title": "Galactic HOA: Dyson Sphere Violation Notice",
+   "description": "A vintage-style galactic homeowners association citation for an unpermitted Dyson Sphere that's blocking sunlight to three neighboring star systems.",
+   "image": "/assets/products/galactic-hoa-tp.webp"
+  },
+  "martian-colony-hoa-violation-teepublic": {
+   "title": "Martian Colony HOA Violation",
+   "description": "Even on Mars, the homeowners association has a notice for you. Funny sci-fi shirt for anyone who has ever opened a letter about their lawn, rover, or habitat paint color.",
+   "image": "/assets/products/martian-hoa-tp.webp"
+  },
+  "orbital-heavy-lift-teepublic": {
+   "title": "Orbital Heavy Lift: No Gravity Required",
+   "description": "A tower crane on an asteroid lifts a space station module while a thumbs-up astronaut in a hard hat supervises: Orbital Heavy Lift, no load too high, no gravity required.",
+   "image": "/assets/products/orbital-heavy-lift-tp.webp"
+  },
+  "beltway-orbital-diner-teepublic": {
+   "title": "Beltway Orbital Diner",
+   "description": "A late-night diner in orbit around the beltway, coffee always on and the view is traffic. Funny space-and-commute shirt for night-shift folks, truckers, and anyone who has eaten breakfast at 2 a.m.",
+   "image": "/assets/products/beltway-diner-tp.webp"
+  },
+  "event-horizon-cruise-line-teepublic": {
+   "title": "Event Horizon Cruise Line: All-Inclusive One-Way Trip",
+   "description": "Time dilation included, return ticket not. For sci-fi fans who read the fine print and booked anyway.",
+   "image": "/assets/products/event-horizon-tp.webp"
+  },
+  "exoplanet-overland-club-teepublic": {
+   "title": "Exoplanet Overland Club 1965 Camper Bus",
+   "description": "A 1965 camper bus is parked beside a glowing crater lake on a distant world, solar panels on the roof and an astronaut pouring campfire coffee. Zero neighbors for 12 light-years.",
+   "image": "/assets/products/exoplanet-bus-tp.webp"
+  },
+  "forgot-about-time-dilation-teepublic": {
+   "title": "Forgot About Time Dilation: Arrived 400 Years Late",
+   "description": "A retro rocket finally docks at a crumbling space station where a skeleton is still waiting with a pocket watch.",
+   "image": "/assets/products/time-dilation-tp.webp"
+  },
+  "deep-space-heavy-haulers-teepublic": {
+   "title": "Deep Space Heavy Haulers Local 66",
+   "description": "The long-haul union of deep space, still making on-time deliveries between stars. Funny trucker and sci-fi shirt for drivers, dock hands, and space nerds.",
+   "image": "/assets/products/deep-space-haulers-tp.webp"
+  },
+  "orbital-belt-mining-corp-teepublic": {
+   "title": "Orbital Belt Mining Corp: Day 04 Without A Hull Breach",
+   "description": "An astronaut welds the hull on day 04 without a breach, collecting hazard pay for dodging micro-meteorites at 22,000 mph — and bringing his own oxygen.",
+   "image": "/assets/products/belt-mining-tp.webp"
+  },
+  "zero-g-riggers-teepublic": {
+   "title": "International Brotherhood of Zero-G Riggers",
+   "description": "A vintage union-badge illustration of an astronaut welder hanging steel in low Earth orbit. Space-trades humor for ironworkers, welders, and anyone who takes pride in work 400 km above sea level.",
+   "image": "/assets/products/zero-g-riggers-tp.webp"
+  },
+  "orbital-debris-sanitation-teepublic": {
+   "title": "Orbital Debris Sanitation Local 500",
+   "description": "Retro space-age mission patch for the crew that keeps low orbit clean. A space garbage truck nets a dead satellite. We pick up at 17,500 MPH.",
+   "image": "/assets/products/debris-sanitation-tp.webp"
+  },
+  "olympus-atmosphere-scrubber-teepublic": {
+   "title": "Olympus Region Atmosphere Scrubber Facility",
+   "description": "A Mars terraforming plant built like an old industrial badge, complete with pressure gauges and the reminder to wear your breathing mask until 2150.",
+   "image": "/assets/products/mars-scrubber-tp.webp"
+  },
+  "glacier-7-cryo-botany-teepublic": {
+   "title": "Glacier-7 Cryo-Botany Research Station",
+   "description": "A research dome buried in blue ice, growing who-knows-what at Glacier-7. For sci-fi fans, winter people, and anyone whose houseplants are thriving out of spite.",
+   "image": "/assets/products/glacier-7-tp.webp"
+  },
+  "hyperspace-holidays-teepublic": {
+   "title": "Hyperspace Holidays ugly Christmas sweater",
+   "description": "Dark navy ugly Christmas sweater of a retro rocket with reindeer antlers, a Santa hat, and Christmas lights, flying past Earth. Says HYPERSPACE HOLIDAYS and SANTA'S EN ROUTE.",
+   "image": "/assets/products/hyperspace-holidays-tp.webp"
+  },
+  "orbital-snowplow-teepublic": {
+   "title": "Orbital Snowplow: Clear The Ecliptic",
+   "description": "Somebody has to plow the space lanes. For snowplow drivers, road crews, and sci-fi fans who know winter doesn't care what orbit you're in.",
+   "image": "/assets/products/orbital-snowplow-tp.webp"
+  },
+  "certified-bionic-salvage-teepublic": {
+   "title": "Certified Bionic Salvage and Aftermarket",
+   "description": "A technical diagram of a gently used prosthetic arm from a back-alley chrome shop. Cyberpunk salvage humor with the shop promise: no questions asked, all wiping verified.",
+   "image": "/assets/products/bionic-salvage-tp.webp"
+  },
+  "interstellar-golden-broadcasting-teepublic": {
+   "title": "Interstellar Golden Broadcasting Co",
+   "description": "A gold phonograph record aimed at the stars, complete with vacuum tubes, pulsar coordinates, and a late-night DJ promise: if anyone is out there, keep on groovin. Vintage deep-space radio art.",
+   "image": "/assets/products/golden-broadcast-tp.webp"
+  },
+  "chrono-dispatch-helpdesk-teepublic": {
+   "title": "Chrono Dispatch Helpdesk",
+   "description": "When your ticket is late because it arrived before you opened it, call chrono dispatch. Funny time-travel and IT shirt for helpdesk folks and sci-fi fans.",
+   "image": "/assets/products/chrono-helpdesk-tp.webp"
+  },
+  "lizard-man-scape-ore-swamp-teepublic": {
+   "title": "Lizard Man of Scape Ore Swamp",
+   "description": "A vintage travel-poster look at the Lizard Man of Scape Ore Swamp, wading through cypress and palmetto under lantern light. South Carolina folklore art with a simple warning: he was here first.",
+   "image": "/assets/products/lizard-man-tp.webp"
+  },
+  "lake-champlain-champ-teepublic": {
+   "title": "Lake Champlain Watch: Champ the Lake Monster",
+   "description": "A folklore field-guide badge for Champ, the lake monster of Lake Champlain and a famous American cousin of the Loch Ness legend. Vermont cryptid art for hikers, boaters, and monster fans.",
+   "image": "/assets/products/champ-tp.webp"
+  },
+  "pine-barrens-wildlife-sanctuary-teepublic": {
+   "title": "Pine Barrens Wildlife Sanctuary",
+   "description": "A vintage sanctuary badge for the Pine Barrens: a winged silhouette over the pines, with the reminder to respect the 13th kid, established 1735.",
+   "image": "/assets/products/pine-barrens-tp.webp"
+  },
+  "kelly-hopkinsville-farmhouse-watch-teepublic": {
+   "title": "Kelly-Hopkinsville Farmhouse Watch",
+   "description": "A metallic, glowing-eyed visitor hovers on a Kentucky farmhouse porch in 1955 while a shotgun flashes from the doorway.",
+   "image": "/assets/products/kelly-tp.webp"
+  },
+  "wendigos-roast-coffee-teepublic": {
+   "title": "Wendigo's Roast: Do Not Summon Before Coffee",
+   "description": "A wendigo skull, a crescent moon, and one rule: coffee first, summoning later. For cryptid fans who are not morning people.",
+   "image": "/assets/products/wendigo-roast-tp.webp"
+  },
+  "paranormal-investigator-night-shift-teepublic": {
+   "title": "Paranormal Investigator Night Shift",
+   "description": "A night-vision hallway, a polite little ghost, and the line: I talk to ghosts because living people are exhausting.",
+   "image": "/assets/products/paranormal-tp.webp"
+  },
+  "midnight-forest-book-club-teepublic": {
+   "title": "Midnight Forest Book Club: No Talking, Just Reading & Lurking",
+   "description": "Bigfoot and Mothman sharing a lantern and a quiet chapter. The only book club where lurking is the whole point.",
+   "image": "/assets/products/midnight-book-club-tp.webp"
+  },
+  "bigfoot-forest-scene-teepublic": {
+   "title": "Bigfoot: It's Too Hard To Hide When You're This Fat (Forest Scene)",
+   "description": "A chubby, smiling Bigfoot sits on a stump in a sunny pine forest, holding his belly, with a wood sign at his feet: \"It's too hard to hide when you're this fat.\" Funny cryptid and camping shirt for…",
+   "image": "/assets/products/bigfoot-forest-tp.webp"
+  },
+  "silent-night-bigfoot-sighting-teepublic": {
+   "title": "Silent Night Bigfoot Sighting ugly Christmas sweater",
+   "description": "Dark navy ugly Christmas sweater of Bigfoot shushing the viewer under a crescent moon, in a Santa hat, with footprints in the snow. Says SILENT NIGHT and BIGFOOT SIGHTING.",
+   "image": "/assets/products/silent-night-bigfoot-tp.webp"
+  },
+  "cozy-squatch-winter-teepublic": {
+   "title": "Cozy Squatch Winter Edition",
+   "description": "A knit-look ugly winter sweater design of Bigfoot in a red beanie and scarf, sipping hot cocoa among snowy pines and snowflakes. Says COZY SQUATCH and WINTER EDITION.",
+   "image": "/assets/products/cozy-squatch-tp.webp"
+  },
+  "feliz-chupacabra-teepublic": {
+   "title": "Feliz Chupacabra ugly Christmas sweater",
+   "description": "Crimson ugly Christmas sweater of a grinning chupacabra in a Santa hat, walking between cacti and decorated trees. Says FELIZ CHUPACABRA and HAPPY HOLIDAYS.",
+   "image": "/assets/products/feliz-chupacabra-tp.webp"
+  },
+  "holiday-hunt-teepublic": {
+   "title": "Holiday Hunt ugly Christmas sweater",
+   "description": "Dark green ugly Christmas sweater with a jackalope, Mothman in a Santa hat, and a chupacabra under three UFOs. Reads BELIEVE, DON'T SCARE THE CHRISTMAS, and HOLIDAY HUNT.",
+   "image": "/assets/products/holiday-hunt-tp.webp"
+  },
+  "greetings-earthlings-teepublic": {
+   "title": "Greetings Earthlings ugly Christmas sweater",
+   "description": "Forest green ugly Christmas sweater of the Flatwoods Monster wrapped in Christmas lights, a UFO overhead. Says GREETINGS EARTHLINGS and HAPPY HOLIDAYS.",
+   "image": "/assets/products/greetings-earthlings-tp.webp"
+  },
+  "tennessee-back-roads-shirt-teepublic": {
+   "title": "Tennessee Back Roads",
+   "description": "A warm vintage travel poster of a winding Tennessee two-lane at golden hour: a rust-red barn, a white country church in the hills, oak trees, and long late-day shadows.",
+   "image": "/assets/products/tn-back-roads-shirt-tp.webp"
+  },
+  "annual-possum-drop-nashville-teepublic": {
+   "title": "The Annual Possum Drop: Nashville Holiday Eve",
+   "description": "Forget the ball — Nashville drops a possum. A possum in a Santa hat descending over the skyline for the Annual Possum Drop. For Tennessee folks who ring in the holidays their own way.",
+   "image": "/assets/products/possum-drop-tp.webp"
+  },
+  "gatlinburg-bear-christmas-teepublic": {
+   "title": "Gatlinburg Bear Christmas",
+   "description": "A Smokies black bear wrapped in Christmas lights, standing tall in the snow. For Gatlinburg lovers, Smoky Mountain cabin folks, and anyone whose Christmas decor includes wildlife.",
+   "image": "/assets/products/gatlinburg-bear-tp.webp"
+  },
+  "nashville-christmas-ride-teepublic": {
+   "title": "Nashville Christmas Ride",
+   "description": "A raccoon in a cowboy hat taking the sleigh out for a Nashville Christmas ride, critter crew included. For Music City fans and anyone who does Christmas the Tennessee way.",
+   "image": "/assets/products/nashville-ride-tp.webp"
+  },
+  "volunteer-state-holiday-adventure-teepublic": {
+   "title": "Volunteer State Holiday Adventure",
+   "description": "A holiday road trip across Tennessee — Memphis to the Smokies, cabins, music, and mountain snow. For road-trippers and proud Tennesseans who know every mile of it.",
+   "image": "/assets/products/volunteer-state-tp.webp"
+  },
+  "tennessee-merry-mash-teepublic": {
+   "title": "Tennessee Merry Mash",
+   "description": "A Christmas tree built from whiskey barrels with a star on top — Tennessee mash, merry style. For bourbon fans, barrel lovers, and folks who decorate with a little Tennessee spirit.",
+   "image": "/assets/products/tn-merry-mash-tp.webp"
+  },
+  "tennessee-winter-smoky-mountains-teepublic": {
+   "title": "Tennessee Winter Smoky Mountains",
+   "description": "A knit-look ugly winter sweater design of snowy Smoky Mountain ridgelines, frosted pines, a full moon and the three-star Tennessee flag emblem. Says TENNESSEE WINTER and SMOKY MOUNTAINS.",
+   "image": "/assets/products/tn-winter-tp.webp"
+  },
+  "happy-new-year-knit-sweater-teepublic": {
+   "title": "Happy New Year Knit Sweater T-shirt",
+   "description": "A knit-look New Year sweater design with fireworks, snowflakes, pine trees, and a clock at midnight. Says HAPPY NEW YEAR. From Mojoe Creations.",
+   "image": "/assets/products/happy-new-year-tp.webp"
+  },
+  "appalachian-cryptids-field-guide-teepublic": {
+   "title": "Appalachian Cryptids Field Guide",
+   "description": "A vintage field-guide chart of six Appalachian cryptids: Bigfoot, Mothman, the Wampus Cat, the Tailypo, the Not Deer, and the Flatwoods Monster, each in its own labeled panel in a woodcut style.",
+   "image": "/assets/products/appalachian-cryptids-field-guide-tp.webp"
+  },
+  "chicken-hauler-pecking-order-teepublic": {
+   "title": "Chicken Hauler: Top of the Pecking Order",
+   "description": "A proud rooster in sunglasses perched on top of a poultry cage trailer behind a semi cab, sunburst behind him, clearly the boss of the load.",
+   "image": "/assets/products/chicken-hauler-pecking-order-tp.webp"
+  },
+  "toy-hauler-garage-comes-with-us-teepublic": {
+   "title": "Toy Hauler: The Garage Comes With Us",
+   "description": "A pickup truck and toy hauler trailer parked at a mountain campsite, awning out, ramp down, with dirt bikes and an ATV waiting in the garage bay.",
+   "image": "/assets/products/toy-hauler-garage-tp.webp"
+  },
+  "tailypo-something-at-the-cabin-door-teepublic": {
+   "title": "Tailypo: Something's at the Cabin Door",
+   "description": "A wide-eyed critter inside a log cabin at night, frying pan in hand, as something scratches around outside under the crescent moon.",
+   "image": "/assets/products/tailypo-cabin-door-tp.webp"
+  },
+  "dispersed-camping-past-pavement-teepublic": {
+   "title": "Dispersed Camping: Past Where the Pavement Ends",
+   "description": "A camper van and canvas tent tucked into a remote forest clearing off a dirt road, hammock between the pines, campfire going, mountains and stars overhead.",
+   "image": "/assets/products/dispersed-camping-pavement-tp.webp"
+  },
+  "chicken-hauler-feathered-furious-teepublic": {
+   "title": "Chicken Hauler: Feathered and Furious",
+   "description": "A semi truck hauling a tall poultry trailer stacked with chicken cages, every bird poking its head out and looking mad, feathers flying at dawn.",
+   "image": "/assets/products/chicken-hauler-furious-tp.webp"
+  },
+  "dispersed-camping-no-hookups-teepublic": {
+   "title": "Dispersed Camping: No Hookups, No Neighbors, No Problem",
+   "description": "An overlanding truck with a rooftop tent popped open, parked in a forest clearing by a campfire under the Milky Way.",
+   "image": "/assets/products/dispersed-camping-no-hookups-tp.webp"
+  },
+  "tailypo-i-want-my-tailypo-teepublic": {
+   "title": "Tailypo: I Want My Tailypo!",
+   "description": "The Tailypo, the shaggy long-tailed beast from the Appalachian folktale, crouched on a mossy log in a moonlit mountain forest with a little cabin in the distance.",
+   "image": "/assets/products/tailypo-i-want-tp.webp"
+  },
+  "toy-hauler-home-where-we-park-teepublic": {
+   "title": "Toy Hauler: Home Is Where We Park It",
+   "description": "A toy hauler camper trailer with the rear ramp down, an ATV and a dirt bike parked on the ramp, camp chairs and a campfire beside it, and mountains and pines behind at sunset.",
+   "image": "/assets/products/toy-hauler-home-tp.webp"
+  },
+  "classically-trained-mug-fourthwall": {
+   "title": "Classically Trained Ceramic Coffee Mug",
+   "description": "A distressed retro graphic of car pedals for the driver who learned on a stick shift.",
+   "image": "/assets/products/classically-tp.webp"
+  },
+  "check-engine-light-sticker-fourthwall": {
+   "title": "This Little Light of Mine Check Engine Light Sticker",
+   "description": "A glowing check engine light inside a vintage tin-sign design with the words This little light of mine, I'm gonna let it shine.",
+   "image": "/assets/products/check-engine-tp.webp"
+  },
+  "dice-jail-teepublic": {
+   "title": "Dice Jail: Serving Life Without Parole",
+   "description": "A sad d20 sits behind bars holding a 'Crit Fail #001' booking sign: Dice Jail, serving life without parole for consecutive natural ones.",
+   "image": "/assets/products/dice-jail-pf.webp"
+  },
+  "landscape-watercolors-bundle": {
+   "title": "Landscape Watercolors — 5 Printable Wall Art Prints",
+   "description": "Five original landscape watercolors from Mojoe Creations, ready to print: 1. Misty Pine Mountains — Mist drifts through pine-covered mountains in soft watercolor washes. 2.",
+   "image": "/assets/products/landscape-watercolors-bundle-gum.webp"
+  },
+  "landscape-watercolors-bundle-payhip": {
+   "title": "Landscape Watercolors — 5 Printable Wall Art Prints",
+   "description": "Five original landscape watercolors from Mojoe Creations, ready to print: 1. Misty Pine Mountains — Mist drifts through pine-covered mountains in soft watercolor washes. 2.",
+   "image": "/assets/products/landscape-watercolors-bundle-gum.webp"
+  },
+  "portraits-and-figures-bundle": {
+   "title": "Portraits and Figures — 5 Printable Watercolor Wall Art Prints",
+   "description": "Five original portrait and figure artworks in watercolor, charcoal, and sketch styles from Mojoe Creations, ready to print: 1.",
+   "image": "/assets/products/portraits-and-figures-bundle-gum.webp"
+  },
+  "portraits-and-figures-bundle-payhip": {
+   "title": "Portraits and Figures — 5 Printable Watercolor Wall Art Prints",
+   "description": "Five original portrait and figure artworks in watercolor, charcoal, and sketch styles from Mojoe Creations, ready to print: 1.",
+   "image": "/assets/products/portraits-and-figures-bundle-gum.webp"
+  },
+  "florals-and-still-life-bundle": {
+   "title": "Florals and Still Life — 5 Printable Watercolor Wall Art Prints",
+   "description": "Five original floral and still life watercolors from Mojoe Creations, ready to print: 1. Citrus and Figs on a Plate — Sliced citrus and figs arranged on a plate in bright watercolor. 2.",
+   "image": "/assets/products/florals-and-still-life-bundle-gum.webp"
+  },
+  "florals-and-still-life-bundle-payhip": {
+   "title": "Florals and Still Life — 5 Printable Watercolor Wall Art Prints",
+   "description": "Five original floral and still life watercolors from Mojoe Creations, ready to print: 1. Citrus and Figs on a Plate — Sliced citrus and figs arranged on a plate in bright watercolor. 2.",
+   "image": "/assets/products/florals-and-still-life-bundle-gum.webp"
+  },
+  "winter-woodland-cozy-bundle": {
+   "title": "Winter, Woodland and Cozy Corners — 5 Printable Watercolor Wall Art Prints",
+   "description": "Five original winter, woodland, and cozy watercolor artworks from Mojoe Creations, ready to print: 1. Snowy Alpine Village and Peaks — Snow covers an alpine village and the peaks rising behind it. 2.",
+   "image": "/assets/products/winter-woodland-and-cozy-corners-bundle-gum.webp"
+  },
+  "winter-woodland-cozy-bundle-payhip": {
+   "title": "Winter, Woodland and Cozy Corners — 5 Printable Watercolor Wall Art Prints",
+   "description": "Five original winter, woodland, and cozy watercolor artworks from Mojoe Creations, ready to print: 1. Snowy Alpine Village and Peaks — Snow covers an alpine village and the peaks rising behind it. 2.",
+   "image": "/assets/products/winter-woodland-and-cozy-corners-bundle-gum.webp"
+  },
+  "level-2027-unlocked-teepublic": {
+   "title": "Level 2027 Unlocked - Funny Gamer Shirt",
+   "description": "Retro gamer New Year design: LEVEL 2027 UNLOCKED over a floppy-disk save file and game controller with fireworks, captioned NEW SAVE FILE, NO CHEAT CODES. From Mojoe Creations.",
+   "image": "/assets/products/level-2027-unlocked-tp.webp"
+  },
+  "scenic-detour-teepublic": {
+   "title": "Scenic Detour: Stopping for Tacos and Cows - Funny UFO Shirt",
+   "description": "A flying saucer beams down over a desert highway beneath the words Scenic Detour, Stopping for Tacos and Cows. For UFO fans and road-trip lovers. Original artwork by Mojoe D.",
+   "image": "/assets/products/scenic-detour-tp.webp"
+  },
+  "stack-dimes-teepublic": {
+   "title": "Stack Dimes Commit Crimes - Funny Skate Shirt",
+   "description": "A skateboard grinds a rail over a diamond-plate shield, with Stack Dimes Commit Crimes and the small print Commit Crimes, Just Kidding, Inspector. Skate humor. Original artwork by Mojoe D.",
+   "image": "/assets/products/stack-dimes-tp.webp"
+  },
+  "yeti-for-winter-teepublic": {
+   "title": "Yeti for Winter: Hide and Seek Champion - Funny Cryptid Shirt",
+   "description": "A yeti in a striped scarf strides through snowy pines under Yeti for Winter, Hide and Seek Champion, 10,000 ft. A winter cryptid design with no year. Original artwork by Mojoe D.",
+   "image": "/assets/products/yeti-for-winter-tp.webp"
+  },
+  "yeti-for-winter-night-teepublic": {
+   "title": "Yeti for Winter: Hide and Seek Champion at Night - Funny Cryptid Shirt",
+   "description": "A yeti in a striped scarf walks a moonlit snowy forest under Yeti for Winter, Hide and Seek Champion, 10,000 ft. Winter cryptid humor with no year. Original artwork by Mojoe D.",
+   "image": "/assets/products/yeti-for-winter-night-tp.webp"
+  },
+  "trust-the-math-teepublic": {
+   "title": "Trust the Math: 1d20 Plus Chaos Equals Story - Funny Tabletop RPG Shirt",
+   "description": "A twenty-sided die drawn in chalk on a chalkboard, with Trust the Math and 1d20 + Chaos = Story. For tabletop players and dice lovers. Original artwork by Mojoe D.",
+   "image": "/assets/products/trust-the-math-tp.webp"
+  },
+  "works-on-my-machine-prod-teepublic": {
+   "title": "Works on My Machine: Deploying to Prod - Funny Programmer Shirt",
+   "description": "A laptop burns on a wooden desk beside a coffee mug, with Works on My Machine and Deploying to Prod, 100% Fine. For developers who have said it. Original artwork by Mojoe D.",
+   "image": "/assets/products/works-on-my-machine-prod-tp.webp"
+  },
+  "works-on-my-machine-fire-teepublic": {
+   "title": "Works on My Machine: Laptop on Fire - Funny Programmer Shirt",
+   "description": "A laptop on a table is on fire next to a coffee mug, with Works on My Machine and Deploying to Prod, 100% Fine. Programmer humor. Original artwork by Mojoe D.",
+   "image": "/assets/products/works-on-my-machine-fire-tp.webp"
+  },
+  "dirty-hands-clean-money-teepublic": {
+   "title": "Dirty Hands Clean Money - Funny Mechanic Shirt",
+   "description": "Wrenches and a piston frame the words Dirty Hands Clean Money, Earned Not Given. For mechanics and tradespeople. Original artwork by Mojoe D.",
+   "image": "/assets/products/dirty-hands-clean-money-tp.webp"
+  },
+  "well-nevermind-dragon-teepublic": {
+   "title": "Well Nevermind, I Had a Whole Plan for That - Funny Dragon Shirt",
+   "description": "A red dragon shrugs beside a tiny plan, with Well, Nevermind... I Had a Whole Plan for That. Fantasy humor for people whose plans fell apart. Original artwork by Mojoe D.",
+   "image": "/assets/products/well-nevermind-dragon-tp.webp"
+  },
+  "beam-me-up-raccoon-teepublic": {
+   "title": "Beam Me Up, I'm Taking the Trash Too - Funny Raccoon Shirt",
+   "description": "A raccoon rides a retro flying saucer under Beam Me Up, I'm Taking the Trash Too. For raccoon and UFO fans. Original artwork by Mojoe D.",
+   "image": "/assets/products/beam-me-up-raccoon-tp.webp"
+  },
+  "coffee-first-coding-later-teepublic": {
+   "title": "Coffee First Coding Later - Funny Programmer Shirt",
+   "description": "A steaming coffee cup sits over Coffee First, Coding Later. For developers who do not start until the coffee does. Original artwork by Mojoe D.",
+   "image": "/assets/products/coffee-first-coding-later-tp.webp"
+  },
+  "brain-lag-teepublic": {
+   "title": "Brain Lag: Ping 999ms Reconnecting - Funny Gamer Shirt",
+   "description": "A sleepy face buffers under Brain Lag, Ping 999ms, Reconnecting. For gamers and anyone running on a slow connection. Original artwork by Mojoe D.",
+   "image": "/assets/products/brain-lag-tp.webp"
+  },
+  "far-side-of-the-moon-teepublic": {
+   "title": "Wish You Were Here: Far Side of the Moon - Funny Space Shirt",
+   "description": "An astronaut lounges on the moon in a postcard that says Wish You Were Here, Far Side of the Moon, EST. 2126. Space humor. Original artwork by Mojoe D.",
+   "image": "/assets/products/far-side-of-the-moon-tp.webp"
+  },
+  "trust-issues-treasure-chest-teepublic": {
+   "title": "Trust Issues Started with a Treasure Chest - Funny Tabletop RPG Shirt",
+   "description": "A treasure chest bares its teeth under Trust Issues, Started with a Treasure Chest. Tabletop humor. Similar mimic theme to older store designs, but different art. Original artwork by Mojoe D.",
+   "image": "/assets/products/trust-issues-treasure-chest-tp.webp"
+  },
+  "field-guide-north-american-cryptids-teepublic": {
+   "title": "Field Guide to North American Cryptids - Funny Cryptid Shirt",
+   "description": "A vintage field-guide plate of North American cryptids, including a winged moth figure, a bigfoot, and a lake serpent. Similar theme to the Appalachian Cryptids Field Guide, different design.",
+   "image": "/assets/products/field-guide-north-american-cryptids-tp.webp"
+  },
+  "stealth-mode-teepublic": {
+   "title": "Stealth Mode: Evading Random Encounters - Funny Tabletop RPG Shirt",
+   "description": "A corked potion bottle labeled invisibility, with Stealth Mode and Evading Random Encounters. Fantasy humor. Different art from the earlier potion-of-invisibility piece. Original artwork by Mojoe D.",
+   "image": "/assets/products/stealth-mode-tp.webp"
+  },
+  "sleep-is-for-people-without-3d-printers-teepublic": {
+   "title": "Sleep Is for People Without 3D Printers - Funny 3D Printing Shirt",
+   "description": "A 3D printer runs at 3:00 AM under Sleep Is for People Without 3D Printers. For makers who print overnight. Original artwork by Mojoe D.",
+   "image": "/assets/products/sleep-3d-printers-tp.webp"
+  },
+  "millennial-anti-theft-device-teepublic": {
+   "title": "Equipped with Millennial Anti-Theft Device - Funny Car Shirt",
+   "description": "A manual gear-shift pattern sits inside Equipped with Millennial Anti-Theft Device. For people who drive a stick. Original artwork by Mojoe D.",
+   "image": "/assets/products/millennial-anti-theft-tp.webp"
+  },
+  "off-to-make-more-sawdust-teepublic": {
+   "title": "Off to Make More Sawdust - Funny Woodworking Shirt",
+   "description": "Hand tools and wood shavings sit in a round badge under Off to Make More Sawdust, Woodshop Crew. For woodworkers. Original artwork by Mojoe D.",
+   "image": "/assets/products/make-more-sawdust-tp.webp"
+  },
+  "social-battery-1-percent-teepublic": {
+   "title": "Social Battery 1 Percent: Do Not Disturb - Funny Introvert Shirt",
+   "description": "A sleeping cat lies inside a nearly empty battery, with Social Battery: 1% and Do Not Disturb, Recharging. Introvert humor. Different art from the earlier social battery piece.",
+   "image": "/assets/products/social-battery-tp.webp"
+  },
+  "enough-filament-teepublic": {
+   "title": "It'll Be Enough Filament: Famous Last Words - Funny 3D Printing Shirt",
+   "description": "A filament spool and a warning sign under It'll Be Enough Filament, Famous Last Words, 98% Complete. For 3D printing makers. Original artwork by Mojoe D.",
+   "image": "/assets/products/enough-filament-tp.webp"
+  },
+  "out-of-spell-slots-12-gauge-teepublic": {
+   "title": "Out of Spell Slots: Casting 12-Gauge - Funny Fantasy Shirt",
+   "description": "A bearded wizard holds a shotgun under Out of Spell Slots, Casting 12-Gauge. Fantasy humor. Theme is close to live Tired, Afraid, and Out of Spell Slots, but the art and joke differ.",
+   "image": "/assets/products/spell-slots-12-gauge-tp.webp"
+  },
+  "space-sloth-teepublic": {
+   "title": "Space Sloth: In No Rush to Reach Orbit - Funny Sloth Shirt",
+   "description": "A sloth in a spacesuit floats under Space Sloth, In No Rush to Reach Orbit. Original artwork by Mojoe D.",
+   "image": "/assets/products/space-sloth-tp.webp"
+  },
+  "cybernetic-possum-teepublic": {
+   "title": "Cybernetic Possum: Garbage Powered - Funny Possum Shirt",
+   "description": "A possum wired into a retro computer, with Cybernetic Possum, Garbage Powered, Hack the Planet. Original artwork by Mojoe D.",
+   "image": "/assets/products/cybernetic-possum-tp.webp"
+  },
+  "deep-sea-high-five-teepublic": {
+   "title": "Deep Sea High-Five: Harmony at 200 Fathoms - Funny Ocean Shirt",
+   "description": "A diver and an octopus high-five underwater, with Deep Sea High-Five, Harmony at 200 Fathoms. Original artwork by Mojoe D.",
+   "image": "/assets/products/deep-sea-high-five-tp.webp"
+  },
+  "late-night-snack-teepublic": {
+   "title": "Ancient Order of the Late-Night Snack - Funny Snack Shirt",
+   "description": "Raccoons gather around a lantern under Ancient Order of the Late-Night Snack, Est. Midnight, The Refrigerator Raiders. Original artwork by Mojoe D.",
+   "image": "/assets/products/late-night-snack-tp.webp"
+  },
+  "bog-wizard-teepublic": {
+   "title": "Bog Wizard: Spellcasting from the Muck - Funny Frog Shirt",
+   "description": "A frog wizard sits among lily pads under Bog Wizard, Spellcasting from the Muck. Original artwork by Mojoe D.",
+   "image": "/assets/products/bog-wizard-tp.webp"
+  },
+  "alien-abduction-tour-teepublic": {
+   "title": "Alien Abduction Tour - Funny UFO Shirt",
+   "description": "A cow is beamed up over the desert under Alien Abduction Tour, They Took Me to the Stars, But I Preferred the Grass. Original artwork by Mojoe D.",
+   "image": "/assets/products/alien-abduction-tour-tp.webp"
+  },
+  "be-kind-please-rewind-teepublic": {
+   "title": "Be Kind, Please Rewind - Funny Retro VHS Shirt",
+   "description": "A VHS tape with Be Kind, Please Rewind and VHS Archive Society, Est. 1984. Retro nostalgia, not a holiday design. Original artwork by Mojoe D.",
+   "image": "/assets/products/be-kind-rewind-tp.webp"
+  },
+  "certified-turf-whisperer-teepublic": {
+   "title": "Certified Turf Whisperer: Lawnmower Grand Prix - Funny Lawn Shirt",
+   "description": "A riding mower with checkered flags under Certified Turf Whisperer, Lawnmower Grand Prix, Mow Fast Nap Hard. Original artwork by Mojoe D.",
+   "image": "/assets/products/turf-whisperer-tp.webp"
+  },
+  "coffee-and-cryptids-teepublic": {
+   "title": "Coffee and Cryptids - Funny Bigfoot Shirt",
+   "description": "A bigfoot walks a forest trail with a coffee mug and a watering can, under Coffee and Cryptids, Not a Myth, Just Undercaffeinated. Original artwork by Mojoe D.",
+   "image": "/assets/products/coffee-and-cryptids-tp.webp"
+  }
+ }
+}
