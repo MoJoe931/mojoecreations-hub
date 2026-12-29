@@ -1086,7 +1086,7 @@ def build_free(stores: dict, seo: dict | None) -> str:
     title = "Free Stuff & Free Downloads | Mojoe Creations"
     desc = (
         "Free printables by Mojoe D: Winter Cab Packing Checklist, trucker pre-trip card, "
-        "cryptid checklist, RPG session tracker, and field notes pages from his books."
+        "cryptid checklist, RPG session tracker and field notes from his books."
     )
     social = "".join(
         f'<li><a href="{esc(x["url"])}" rel="noopener noreferrer me">{esc(x["name"])}</a></li>'
