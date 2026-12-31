@@ -1628,6 +1628,30 @@
       "store": "TeePublic",
       "url": "https://www.teepublic.com/t-shirt/104576407-coffee-and-cryptids-funny-bigfoot-shirt",
       "group": "stanley-1226"
+    },
+    "snow-big-deal-teepublic": {
+      "item": "Snow Big Deal: Winter Vibes",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103678906-snow-big-deal-funny-christmas-shirt",
+      "group": "snow-big-deal"
+    },
+    "cozy-mothman-winter-watch-teepublic": {
+      "item": "Cozy Mothman Winter Watch",
+      "store": "TeePublic",
+      "url": "https://www.teepublic.com/t-shirt/103679028-cozy-mothman-winter-watch-ugly-christmas-sweater-s",
+      "group": "cozy-mothman-winter-watch"
+    },
+    "yeti-for-winter-printify": {
+      "item": "Yeti for Winter: Hide and Seek Champion",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/36882565/yeti-for-winter-hide-and-seek-champion-funny-cryptid-shirt",
+      "group": "yeti-for-winter"
+    },
+    "yeti-for-winter-night-printify": {
+      "item": "Yeti for Winter: Hide and Seek Champion at Night",
+      "store": "Merch Shop (Printify)",
+      "url": "https://shop.mojoecreations.com/product/36882607/yeti-for-winter-hide-and-seek-champion-at-night-funny-cryptid-shirt",
+      "group": "yeti-for-winter-night"
     }
   }
 }
