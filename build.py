@@ -30,7 +30,8 @@ DESCRIPTION = (
     "Funny trucker, cryptid and Tennessee folklore tees, gamer and tabletop RPG shirts, "
     "shop and welding humor, printable wall art, and books by Mojoe D."
 )
-TODAY = "2026-12-28"
+TODAY = "2026-12-29"
+SITEMAP_UPDATES = {loc: "2026-12-31" for loc in ['https://mojoecreations.com/bigfoot-trucker-shirts/', 'https://mojoecreations.com/cryptid-shirts/', 'https://mojoecreations.com/gamer-shirts/', 'https://mojoecreations.com/new-year-2027-winter-guide/', 'https://mojoecreations.com/scifi-space-shirts/', 'https://mojoecreations.com/tabletop-rpg-shirts/', 'https://mojoecreations.com/tennessee-folklore/']}
 STATIC_PAGES = [
     # (file, canonical path, description or None to leave as is)
     ("privacy.html", "/privacy.html", "Privacy policy for the Mojoe Creations website and Zoe, a private home assistant app run by Mojoe D."),
@@ -1280,10 +1281,17 @@ def main() -> None:
         f = ROOT / fname
         if f.exists():
             f.write_text(upgrade_static_page(f.read_text(encoding="utf-8"), path), encoding="utf-8")
+    previous_lastmod = {}
+    if (ROOT / "sitemap.xml").exists():
+        previous_lastmod = __import__("re").findall(
+            r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>",
+            (ROOT / "sitemap.xml").read_text(encoding="utf-8"),
+        )
+        previous_lastmod = dict(previous_lastmod)
     urls = "".join(
         f"""  <url>
     <loc>{loc}</loc>
-    <lastmod>{TODAY}</lastmod>
+    <lastmod>{SITEMAP_UPDATES.get(loc, previous_lastmod.get(loc, TODAY))}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>{pri}</priority>
   </url>

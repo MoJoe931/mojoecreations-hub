@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "note": "SEO collection pages. Every product links through its tracked https://mojoecreations.com/go/<slug>/ link. Prices were checked live on the store page on Dec 18, 2026. Never add unlisted items or anything on /workspace/marketing/DO-NOT-POST.md.",
  "products": {
   "bell-witch-gum": {
@@ -2678,6 +2678,62 @@
    "w": 630,
    "h": 630,
    "description": "A bigfoot walks a forest trail with a coffee mug and a watering can, under Coffee and Cryptids, Not a Myth, Just Undercaffeinated. Original artwork by Mojoe D."
+  },
+  "tailypo-i-want-tp": {
+   "slug": "tailypo-i-want-my-tailypo-teepublic",
+   "name": "Tailypo: I Want My Tailypo! T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/104447560-tailypo-i-want-my-tailypo-appalachian-folktale-cry",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "meta_key": "tailypo-i-want-my-tailypo-teepublic",
+   "image": "/assets/products/tailypo-i-want-tp.webp",
+   "w": 1200,
+   "h": 630,
+   "description": "The Tailypo, the shaggy long-tailed beast from the Appalachian folktale, crouched on a mossy log in a moonlit mountain forest with a little cabin in the distance."
+  },
+  "tailypo-cabin-door-tp": {
+   "slug": "tailypo-something-at-the-cabin-door-teepublic",
+   "name": "Tailypo: Something's at the Cabin Door T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/104447648",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "meta_key": "tailypo-something-at-the-cabin-door-teepublic",
+   "image": "/assets/products/tailypo-cabin-door-tp.webp",
+   "w": 1200,
+   "h": 630,
+   "description": "A wide-eyed critter inside a log cabin at night, frying pan in hand, as something scratches around outside under the crescent moon."
+  },
+  "appalachian-cryptids-field-guide-tp": {
+   "slug": "appalachian-cryptids-field-guide-teepublic",
+   "name": "Appalachian Cryptids Field Guide T-shirt",
+   "store": "TeePublic",
+   "dest": "https://www.teepublic.com/t-shirt/104447707",
+   "price": 17.0,
+   "kind": "shirt",
+   "format": "T-shirt",
+   "meta_key": "appalachian-cryptids-field-guide-teepublic",
+   "image": "/assets/products/appalachian-cryptids-field-guide-tp.webp",
+   "w": 1200,
+   "h": 630,
+   "description": "A vintage field-guide chart of six Appalachian cryptids: Bigfoot, Mothman, the Wampus Cat, the Tailypo, the Not Deer, and the Flatwoods Monster, each in its own labeled panel in a woodcut style."
+  },
+  "haunted-kindle": {
+   "slug": "haunted-tennessee-kindle",
+   "name": "Haunted Tennessee: A Field Guide (Amazon ebook)",
+   "store": "Amazon",
+   "dest": "https://www.amazon.com/dp/B0HRT8JLRJ",
+   "price": 6.99,
+   "kind": "book",
+   "format": "Ebook",
+   "meta_key": "haunted-tennessee-kindle",
+   "image": "/assets/products/haunted-amazon.webp",
+   "w": 619,
+   "h": 800,
+   "description": "Haunted Tennessee: A Field Guide ebook by Mojoe D. A roadside field guide to twenty real, well-known haunted places in Tennessee, from the Bell Witch of Adams and the Chapel Hill ghost light to Memphis theaters and Franklin battlefield houses."
   }
  },
  "collections": [
@@ -2790,7 +2846,7 @@
    "title": "Gamer Shirts: Video Game & Retro Tees | Mojoe Creations",
    "description": "Funny gamer shirts by Mojoe D: Side Quest Addict, You Cannot Fast Travel, Alt F4 rage quit humor, retro arcade tees, keyboard jokes and RPG shirts.",
    "h1": "Gamer Shirts: Video Game, Side Quest & Retro Gaming Humor",
-   "intro": "Shirts for video gamers, retro arcade fans, keyboard collectors, and tabletop players. Expect side quests, fast travel blocked by enemies, tactical Alt F4 exits, save points, and ugly Christmas sweater designs like Game Over. Tabletop and RPG fans can also browse the dedicated Tabletop & RPG Shirts page.",
+   "intro": "Shirts for video gamers, retro arcade fans, keyboard collectors, and tabletop players. Expect side quests, fast travel blocked by enemies, tactical Alt F4 exits, save points, plus cryptid and haunted Tennessee designs for tabletop fans. Tabletop and RPG fans can also browse the dedicated Tabletop & RPG Shirts page.",
    "sections": [
     {
      "h2": "Tabletop RPG humor shirts",
@@ -2806,13 +2862,13 @@
      ]
     },
     {
-     "h2": "Ugly Christmas sweater gaming tees",
-     "text": "Holiday sweater-style shirts for gamers: Roll for Holly, Critical Hit, Natural 1, and Game Over.",
+     "h2": "Cryptid and haunted Tennessee shirts for gamers",
+     "text": "Cryptid designs and haunted Tennessee reading for players who like a little mystery between game nights.",
      "products": [
-      "roll-holly-pf",
-      "critical-hit-pf",
-      "natural-1-ugly-pf",
-      "game-over-pf"
+      "appalachian-cryptids-field-guide-tp",
+      "tailypo-i-want-tp",
+      "bell-witch-shirt",
+      "cryptid-field-guide-tp"
      ]
     },
     {
@@ -2822,12 +2878,12 @@
       "side-quest-tp",
       "long-rest-tp",
       "plot-armor-tp",
-      "cleric-tp"
+      "haunted-kindle"
      ]
     },
     {
      "h2": "Video game and retro gaming humor",
-     "text": "Fast travel blocked by a level one crab, the tactical Alt F4 exit, saving before dinner, touch grass in the next patch, a 1986 arcade checkpoint, and gamer holiday tees.",
+     "text": "Fast travel blocked by a level one crab, the tactical Alt F4 exit, saving before dinner, touch grass in the next patch, a 1986 arcade checkpoint, and more cryptid picks from the shop.",
      "products": [
       "fast-travel-tp",
       "alt-f4-tp",
@@ -2835,8 +2891,8 @@
       "touch-grass-tp",
       "arcade-checkpoint-tp",
       "click-clack-tp",
-      "final-boss-tp",
-      "achievement-tp",
+      "sleeper-tp",
+      "respect-cryptids-tp",
       "litrpg-monday-tp"
      ]
     },
@@ -2869,8 +2925,8 @@
      "A rules lawyer is a player who knows the rulebook inside out and loves to quote it at the table, which is exactly the joke on the Tabletop Rules Lawyer shirt."
     ],
     [
-     "Are ugly Christmas sweater tees actual sweaters?",
-     "No. They are t-shirts printed with an ugly Christmas sweater style design, so they work for holiday parties without the bulk of a knit sweater."
+     "Are there cryptid designs for gamers?",
+     "Yes. Alongside the gaming shirts, this page features Appalachian cryptid designs and haunted Tennessee picks. You can browse more on the Cryptid Shirts page."
     ]
    ],
    "freebie_callouts": [
@@ -2914,7 +2970,7 @@
    "title": "Tabletop & RPG Shirts: Dice Jail Tees | Mojoe Creations",
    "description": "Funny tabletop and RPG shirts by Mojoe D: Dice Jail, Natural 1, Tabletop Rules Lawyer, Forever Game Master, chaotic alignments, mimics, and clerics.",
    "h1": "Tabletop & RPG Shirts: Dice, Natural 1s & Game Night Humor",
-   "intro": "Shirts for tabletop role-players, dice goblins, game masters, and the friend who always brings the snacks. You will find rules lawyers, mimics up for adoption, dice jail for cursed d20s, natural 1 disasters, chaotic alignments, tired spellcasters, and holiday tees like Roll for Holly and Critical Hit. Every design is original artwork by Mojoe D, a Tennessee truck driver who likes a good campaign.",
+   "intro": "Shirts for tabletop role-players, dice goblins, game masters, and the friend who always brings the snacks. You will find rules lawyers, mimics up for adoption, dice jail for cursed d20s, natural 1 disasters, chaotic alignments, tired spellcasters, and cryptid and haunted Tennessee designs for your next folklore campaign. Every design is original artwork by Mojoe D, a Tennessee truck driver who likes a good campaign.",
    "sections": [
     {
      "h2": "Dice, natural 1s, and dice jail",
@@ -2931,7 +2987,7 @@
      "products": [
       "forever-gm-tp",
       "rules-lawyer-tp",
-      "cleric-tp",
+      "appalachian-cryptids-field-guide-tp",
       "plot-armor-tp",
       "side-quest-tp",
       "long-rest-tp"
@@ -2978,15 +3034,15 @@
      ]
     },
     {
-     "h2": "Tabletop holiday shirts",
-     "text": "Ugly Christmas sweater style tees for game night: Roll for Holly, Critical Hit, Natural 1 Ugly Roll, Festive Squad, Potion of Eggnog, and Meowy Critmas.",
+     "h2": "Cryptid and haunted Tennessee designs for game night",
+     "text": "Folklore and cryptid designs, plus haunted Tennessee reading, for players who bring ghosts and strange creatures into their campaigns.",
      "products": [
-      "roll-holly-pf",
-      "critical-hit-pf",
-      "natural-1-ugly-pf",
-      "festive-squad-tp",
-      "eggnog-tp",
-      "meowy-critmas-tp"
+      "tailypo-i-want-tp",
+      "bell-witch-shirt",
+      "cryptid-field-guide-tp",
+      "haunted-kindle",
+      "sleeper-tp",
+      "respect-cryptids-tp"
      ]
     }
    ],
@@ -3004,8 +3060,8 @@
      "Yes. The free Tabletop RPG Session and Dice Jail Tracker is a one-page sheet with a quest log, NPCs and clues, loot, party notes, and a dice jail box."
     ],
     [
-     "Are ugly Christmas sweater tees actual sweaters?",
-     "No. They are t-shirts printed with an ugly Christmas sweater style design, so they work for holiday game nights without the bulk of a knit sweater."
+     "Are there folklore designs for horror or mystery campaigns?",
+     "Yes. The cryptid and haunted Tennessee section features Appalachian folklore designs and haunted Tennessee picks that can inspire a new encounter or an entire campaign."
     ]
    ],
    "freebie_callouts": [
@@ -3214,10 +3270,10 @@
      ]
     },
     {
-     "h2": "Sci-fi holiday shirts",
-     "text": "Hyperspace Holidays, a retro rocket dressed for Christmas.",
+     "h2": "Strange encounters closer to home",
+     "text": "Appalachian cryptids for fans of unexplained sightings and mysterious creatures.",
      "products": [
-      "hyperspace-holidays-tp"
+      "appalachian-cryptids-field-guide-tp"
      ]
     }
    ],
@@ -3267,9 +3323,9 @@
    "slug": "cryptid-shirts",
    "nav": "Cryptid Shirts",
    "title": "Cryptid Shirts: Bigfoot & Mothman Tees | Mojoe Creations",
-   "description": "Tennessee and cryptid shirts by Mojoe D: Bigfoot, the Bell Witch, Ridge Walker, Florida Skunk Ape, Mothman, Pennsylvania Squonk, and cryptid holiday tees.",
+   "description": "Cryptid shirts by Mojoe D: Bigfoot, the Bell Witch, Ridge Walker, the Tailypo, Florida Skunk Ape, and other Tennessee and Appalachian cryptid designs.",
    "h1": "Tennessee & Cryptid Shirts",
-   "intro": "Shirts for people who believe something is out there in the woods, and for folks who grew up on Tennessee ghost stories. You will find Bigfoot and Sasquatch, the Bell Witch of Adams, Tennessee, Ridge Walker, the Florida Skunk Ape, Mothman, the Pennsylvania Squonk, and a few cryptid holiday tees. Every design is drawn by Mojoe D, a Tennessee truck driver.",
+   "intro": "Shirts for people who believe something is out there in the woods, and for folks who grew up on Tennessee ghost stories. You will find Bigfoot and Sasquatch, the Bell Witch of Adams, Tennessee, Ridge Walker, the Florida Skunk Ape, Mothman, the Pennsylvania Squonk, and more Appalachian cryptids and haunted Tennessee stories. Every design is drawn by Mojoe D, a Tennessee truck driver.",
    "sections": [
     {
      "h2": "Bigfoot, Sasquatch and Skunk Ape shirts",
@@ -3279,29 +3335,29 @@
       "skunk-ape-tp",
       "skunk-ape-pf",
       "sasquatch-1974-tp",
-      "sasquatch-step-pf"
+      "appalachian-cryptids-field-guide-tp"
      ]
     },
     {
      "h2": "Tennessee cryptid and folklore shirts",
-     "text": "Tennessee legends on a tee: the Bell Witch of Adams, the Ridge Walker, and holiday Bell Witch designs.",
+     "text": "Tennessee and Appalachian legends on a tee and in print: the Bell Witch of Adams, the Ridge Walker, and more cryptid stories.",
      "products": [
       "bell-witch-shirt",
       "ridge-walker-shirt",
-      "bell-witch-ugly-pf",
-      "bell-witch-coming-tp"
+      "tailypo-i-want-tp",
+      "haunted-kindle"
      ]
     },
     {
-     "h2": "Mothman, Krampus, Nessie and other cryptids",
-     "text": "Holiday cryptid sweaters and field-unit designs for Mothman, Krampus, Nessie, the Michigan Dogman, and the Squonk.",
+     "h2": "Dogman, Squonk and other Appalachian cryptids",
+     "text": "Field-unit designs for the Michigan Dogman and the Squonk, alongside cryptid and haunted Tennessee picks.",
      "products": [
-      "mothman-joy-tp",
-      "krampus-pf",
-      "nessie-tp",
+      "sleeper-tp",
+      "chapel-hill-shirt-tp",
+      "haunted-amazon",
       "dogman-tp",
       "squonk-tp",
-      "merry-cryptid-tp"
+      "tailypo-cabin-door-tp"
      ]
     },
     {
@@ -3339,14 +3395,14 @@
      ]
     },
     {
-     "h2": "Cryptid winter and holiday shirts",
-     "text": "Ugly-sweater-style cryptid holiday tees: Silent Night Bigfoot Sighting, Cozy Squatch, Feliz Chupacabra, Holiday Hunt, and Greetings Earthlings.",
+     "h2": "Winter shirts and Appalachian folklore",
+     "text": "The Cozy Squatch winter edition, with more Appalachian cryptid designs and haunted Tennessee reading.",
      "products": [
-      "silent-night-bigfoot-tp",
+      "haunted-hardcover",
       "cozy-squatch-tp",
-      "feliz-chupacabra-tp",
-      "holiday-hunt-tp",
-      "greetings-earthlings-tp"
+      "haunted-gum",
+      "haunted-gplay",
+      "haunted-lulu"
      ]
     }
    ],
@@ -3410,17 +3466,17 @@
    "title": "Tennessee Folklore Gifts: Bell Witch & Haunted Books",
    "description": "Tennessee folklore gifts by Mojoe Creations: Bell Witch of Adams posters and tees, Chapel Hill Lights, Ridge Walker and Haunted Tennessee books by Mojoe D.",
    "h1": "Tennessee Folklore: The Bell Witch, Ghost Lights & Haunted Tennessee",
-   "intro": "Tennessee is full of stories that locals still tell on back roads: the Bell Witch haunting in Adams, the mysterious Chapel Hill Lights, and the bigfoot-like Ridge Walker of the hills. Mojoe D, a Tennessee truck driver, turns those legends into vintage-style printable posters, tees, ugly Christmas sweater designs, and his book Haunted Tennessee: A Field Guide.",
+   "intro": "Tennessee is full of stories that locals still tell on back roads: the Bell Witch haunting in Adams, the mysterious Chapel Hill Lights, and the bigfoot-like Ridge Walker of the hills. Mojoe D, a Tennessee truck driver, turns those legends into vintage-style printable posters, tees, Appalachian cryptid designs, and his book Haunted Tennessee: A Field Guide.",
    "sections": [
     {
      "h2": "The Bell Witch of Adams, Tennessee",
-     "text": "Printable and printed Bell Witch posters, the Bell Witch tee, and two Bell Witch ugly Christmas sweater shirts.",
+     "text": "Printable and printed Bell Witch posters, the Bell Witch tee, and more from the world of Appalachian cryptids and haunted Tennessee.",
      "products": [
       "bell-witch-gum",
       "bell-witch-poster-printify",
       "bell-witch-shirt",
-      "bell-witch-ugly-pf",
-      "bell-witch-coming-tp"
+      "appalachian-cryptids-field-guide-tp",
+      "tailypo-i-want-tp"
      ]
     },
     {
@@ -3458,14 +3514,14 @@
     },
     {
      "h2": "More Tennessee shirts",
-     "text": "Tennessee Back Roads, the Annual Possum Drop in Nashville, the Gatlinburg Bear Christmas, Nashville Christmas Ride, Volunteer State Holiday Adventure, Tennessee Merry Mash, and Tennessee Winter Smoky Mountains.",
+     "text": "Tennessee Back Roads, Tennessee Winter Smoky Mountains, and more Tennessee and Appalachian folklore designs.",
      "products": [
       "tn-back-roads-shirt-tp",
-      "possum-drop-tp",
-      "gatlinburg-bear-tp",
-      "nashville-ride-tp",
-      "volunteer-state-tp",
-      "tn-merry-mash-tp",
+      "cryptid-field-guide-tp",
+      "haunted-kindle",
+      "sleeper-tp",
+      "respect-cryptids-tp",
+      "cryptid-journal-gum",
       "tn-winter-tp"
      ]
     }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "note": "SEO guide and showcase pages (added Dec 22, 2026). Store links use tracked /go/<slug>/ links. Never use a legal name, never call anything a bestseller or imply sales. Only list items that are live.",
  "products": {
   "winter-guide-gum": {
@@ -456,9 +456,9 @@
      "products": [
       "bigfoot-tp",
       "sasquatch-1974-tp",
-      "sasquatch-step-pf",
+      "appalachian-cryptids-field-guide-tp",
       "ridge-walker-shirt",
-      "merry-cryptid-tp"
+      "tailypo-i-want-tp"
      ]
     },
     {
@@ -485,7 +485,7 @@
    "prose": [
     {
      "h2": "Gift ideas for truckers, hikers, and cryptid fans",
-     "html": "<ul><li><strong>For the driver who has seen everything:</strong> I'm a Trucker, We've Seen It All, a Bigfoot trucker design.</li><li><strong>For the overnight sleeper-cab crowd:</strong> Cryptids Don't Scare Me: Scratching on the Sleeper.</li><li><strong>For hikers and campers:</strong> Ridge Walker Tennessee, 1974 Sasquatch Trail Recovery, or Respect the Local Cryptids.</li><li><strong>For holiday parties:</strong> Sasquatch Your Step or Merry Cryptid ugly Christmas sweater tees.</li><li><strong>For mechanics and equipment operators:</strong> Heavy Equipment Operator or Classically Trained.</li></ul><p>Ugly Christmas sweater tees are t-shirts printed with a sweater-style design, so they work for holiday parties without the bulk of a knit sweater.</p>"
+     "html": "<ul><li><strong>For the driver who has seen everything:</strong> I'm a Trucker, We've Seen It All, a Bigfoot trucker design.</li><li><strong>For the overnight sleeper-cab crowd:</strong> Cryptids Don't Scare Me: Scratching on the Sleeper.</li><li><strong>For hikers and campers:</strong> Ridge Walker Tennessee, 1974 Sasquatch Trail Recovery, or Respect the Local Cryptids.</li><li><strong>For Appalachian folklore fans:</strong> Appalachian Cryptids Field Guide or Tailypo: I Want My Tailypo!</li><li><strong>For mechanics and equipment operators:</strong> Heavy Equipment Operator or Classically Trained.</li></ul><p>For more folklore designs and books, browse <a href=\"/tennessee-folklore/\">Tennessee folklore</a> and <a href=\"/cryptid-shirts/\">cryptid shirts</a>.</p>"
     }
    ],
    "related": [
@@ -803,11 +803,11 @@
     },
     {
      "h2": "Cozy winter cryptid and Tennessee shirts",
-     "text": "Winter shirts for people who like their cold weather with a little folklore: a cozy Bigfoot in winter, snowy Smoky Mountains scenery, and Krampus, the Alpine winter folklore figure.",
+     "text": "Winter shirts for people who like their cold weather with a little folklore: a cozy Bigfoot in winter, snowy Smoky Mountains scenery, and Appalachian cryptids.",
      "products": [
       "cozy-squatch-tp",
       "tn-winter-tp",
-      "krampus-pf",
+      "appalachian-cryptids-field-guide-tp",
       "wendigo-roast-tp",
       "yeti-winter-tp",
       "yeti-winter-night-tp",
